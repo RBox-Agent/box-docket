@@ -2,7 +2,15 @@ import urllib.parse
 def gn(q): return 'https://news.google.com/rss/search?q=' + urllib.parse.quote(q + ' when:7d') + '&hl=en-US&gl=US&ceid=US:en'
 # (name, lane, url)  lanes: fed | state | local | board | org
 # 'gn' feeds are Google News searches: the source name comes from each headline.
-FEEDS = [
+import geo
+def _sq(n, who): return 'when:7d "' + n + '" (' + who + ') (arrested OR indicted OR investigation OR audit OR charged OR misconduct)'
+def _g(q): return 'https://news.google.com/rss/search?q=' + urllib.parse.quote(q) + '&hl=en-US&gl=US&ceid=US:en'
+STATE_FEEDS = []
+for a, n in geo.STATES.items():
+    if a == 'DC': continue
+    STATE_FEEDS.append((f'State search: {n} (local)', 'st:' + a, _g(_sq(n, 'mayor OR sheriff OR "city council" OR "school board" OR "county commissioner"'))))
+    STATE_FEEDS.append((f'State search: {n} (state)', 'st:' + a, _g(_sq(n, 'governor OR "state senator" OR "state representative" OR "school district" OR "city manager"'))))
+FEEDS0 = [
  ("DOJ press releases","fed","https://www.justice.gov/news/rss?type=press_release&m=1"),
  ("SEC press releases","fed","https://www.sec.gov/news/pressreleases.rss"),
  ("GAO reports","fed","https://www.gao.gov/rss/reports.xml"),
@@ -32,3 +40,5 @@ FEEDS = [
  ("News search: government contractors","org",gn('government contractor fraud OR "false claims" OR indicted OR investigation')),
  ("News search: public funds","org",gn('"misuse of public funds" OR "misappropriation" OR kickbacks OR "bid rigging" government')),
 ]
+
+FEEDS = STATE_FEEDS + FEEDS0

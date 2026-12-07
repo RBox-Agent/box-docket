@@ -6,6 +6,7 @@ from datetime import datetime, timezone, timedelta
 from collections import defaultdict
 from feeds import FEEDS
 import parse as P
+import geo
 E = html.escape
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36'
@@ -30,6 +31,14 @@ def status(t):
     return 'reported'
 STL = {'charged':'CHARGED','convicted':'CONVICTED','investigated':'INVESTIGATED','cleared':'CLEARED','alleged':'ALLEGED','reported':'REPORTED'}
 
+BOARD = re.compile(r'school board|board of (?:education|trustees|supervisors|commissioners)|school district|trustee|planning commission|water district|transit board|open meeting|brown act', re.I)
+FEDR = re.compile(r'u\.s\. (?:senator|rep|attorney|congress)|congress|\bdoj\b|justice department|federal |\bfbi\b|white house|trump|biden', re.I)
+STR = re.compile(r'governor|state (?:senator|rep|lawmaker|auditor|agency|official|legislat)|attorney general|assemblyman|assemblywoman|state house|state department', re.I)
+def infer_lane(t):
+    if BOARD.search(t): return 'board'
+    if FEDR.search(t): return 'fed'
+    if STR.search(t): return 'state'
+    return 'local'
 def fetch(url):
     err = None
     for _ in range(2):
@@ -50,7 +59,8 @@ for name, lane, url in FEEDS:
     tmp = tempfile.mktemp(); open(tmp, 'wb').write(raw)
     items = P.parse(tmp) or []; os.unlink(tmp)
     fstatus.append((name, len(items)))
-    isgn = name.startswith('News search')
+    isgn = name.startswith('News search') or name.startswith('State search')
+    qs = lane[3:] if lane.startswith('st:') else None
     for d in items[:60]:
         title = d['title']; src = name; desc = (d.get('desc') or '')[:300]
         if isgn:
@@ -64,7 +74,8 @@ for name, lane, url in FEEDS:
         nt = norm(title)
         if nt in seen_titles: continue
         seen_titles.add(nt)
-        arch[d['link']] = dict(link=d['link'], title=title, desc=desc, src=src, lane=lane, st=status(blob),
+        if qs: lane = infer_lane(blob)
+        arch[d['link']] = dict(link=d['link'], title=title, desc=desc, src=src, lane=lane, st=status(blob), **({'qs': qs} if qs else {}),
             pub=d['dt'].isoformat() if d.get('dt') else None, seen=now.isoformat(), day=today)
         new += 1
 print('new items', new, 'feeds', fstatus)
@@ -83,6 +94,10 @@ def ago(it):
     return f'{int(s//60)}m ago' if s < 3600 else f'{int(s//3600)}h ago' if s < 86400 else f'{int(s//86400)}d ago'
 allitems = sorted(arch.values(), key=eff, reverse=True)
 recent = [i for i in allitems if now - eff(i) < timedelta(days=10)]
+for it in allitems:
+    it['stt'], it['place'] = geo.locate(it)
+alltime = {k: sum(1 for i in allitems if i['st'] == k) for k in STL}
+geo.score_all(recent, now, eff)
 shown = recent[:90]
 counts = {k: sum(1 for i in recent if i['st'] == k) for k in STL}
 def card(d, day=False):
@@ -112,16 +127,75 @@ def chips():
     l = ''.join(f'<button class="lc" data-v="{k}">{v}</button>' for k, v in LANES.items())
     return f'<div class="chips">{s}</div><div class="chips">{l}</div>'
 warn = f'<p class="small">Feeds with no results on this run: {E(", ".join(failed))}</p>' if failed else ''
-boot = (f'> opening docket... {len(FEEDS)} sources wired\\n> {len(shown)} open files on the desk\\n> charged: {counts["charged"]}  investigated: {counts["investigated"]}  convicted: {counts["convicted"]}  cleared: {counts["cleared"]}\\n> reminder: an allegation is not a verdict\\n> ')
+boot = (f'> opening docket... {len(FEEDS)} sources wired\\n> {len(recent)} open files on the desk\\n> charged: {counts["charged"]}  investigated: {counts["investigated"]}  convicted: {counts["convicted"]}  cleared: {counts["cleared"]}\\n> reminder: an allegation is not a verdict\\n> ')
+DATA = json.dumps([dict(t=i['title'], l=i['link'], s=i['src'], k=i['st'], a=i['lane'], e=int(eff(i).timestamp()), c=i['sc'], n=i['n'], r=1 if i['rep'] else 0, g=i.get('stt') or '', p=i.get('place') or '') for i in recent], ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+STJ = json.dumps(geo.STATES, separators=(',', ':'))
+APP = r"""<script>(function(){
+var D=__DATA__,S=__STATES__,LN={fed:"Federal",state:"State",local:"Local",board:"Boards",org:"Orgs"},KN={charged:"CHARGED",convicted:"CONVICTED",investigated:"INVESTIGATED",cleared:"CLEARED",alleged:"ALLEGED",reported:"REPORTED"};
+var st="",pl="",kd="",ln="",q="",lim=60,now=Date.now()/1000;
+var $=function(i){return document.getElementById(i)};
+function ago(e){var s=now-e;return s<3600?Math.max(1,Math.floor(s/60))+"m ago":s<86400?Math.floor(s/3600)+"h ago":Math.floor(s/86400)+"d ago"}
+function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n}
+function base(){return D.filter(function(i){return (!st||i.g===st)&&(!pl||i.p===pl)&&(!ln||i.a===ln)&&(!q||(i.t+" "+i.s+" "+i.p+" "+(S[i.g]||"")).toLowerCase().indexOf(q)>-1)})}
+function fillStates(){var c={};D.forEach(function(i){if(i.g)c[i.g]=(c[i.g]||0)+1});var s=$("st");var keep=st;s.innerHTML="";var o=el("option","","All states ("+D.length+" files)");o.value="";s.appendChild(o);Object.keys(S).sort(function(a,b){return S[a]<S[b]?-1:1}).forEach(function(a){if(!c[a])return;var x=el("option","",S[a]+" ("+c[a]+")");x.value=a;s.appendChild(x)});s.value=keep}
+function fillPlaces(){var s=$("pl"),c={},mx={};D.forEach(function(i){if(i.g===st&&i.p){c[i.p]=(c[i.p]||0)+1;mx[i.p]=Math.max(mx[i.p]||0,i.c)}});s.innerHTML="";var o=el("option","",st?"Whole state / any city":"Pick a state first");o.value="";s.appendChild(o);s.disabled=!st;Object.keys(c).sort(function(a,b){return mx[b]-mx[a]}).forEach(function(p){var x=el("option","",p+" ("+c[p]+")");x.value=p;s.appendChild(x)});s.value=pl}
+function render(){
+ var all=base(),cnt={charged:0,convicted:0,investigated:0,cleared:0,alleged:0,reported:0};all.forEach(function(i){cnt[i.k]++});
+ ["investigated","charged","convicted","cleared"].forEach(function(k){$("n-"+k).textContent=cnt[k]});
+ document.querySelectorAll(".sc").forEach(function(b){b.firstChild.textContent=KN[b.dataset.v]+" "+cnt[b.dataset.v]+"";b.classList.toggle("on",b.dataset.v===kd)});
+ document.querySelectorAll(".lc").forEach(function(b){b.classList.toggle("on",b.dataset.v===ln)});
+ var f=all.filter(function(i){return i.r&&(!kd||i.k===kd)});
+ var maj=f.slice().sort(function(a,b){return b.c-a.c}).slice(0,st||pl?6:8);
+ var ids={};maj.forEach(function(i){ids[i.l]=1});
+ var rest=f.filter(function(i){return !ids[i.l]}).sort(function(a,b){return b.e-a.e});
+ var where=pl?pl+", "+S[st]:st?S[st]:"the whole country";
+ $("where").textContent="Showing "+f.length+" files for "+where+(kd?" ("+KN[kd].toLowerCase()+" only)":"");
+ var m=$("major"),r=$("rest");m.innerHTML="";r.innerHTML="";
+ maj.forEach(function(i){m.appendChild(card(i,true))});
+ $("majp").style.display=(maj.length&&q.length<2)?"":"none";
+ rest.slice(0,lim).forEach(function(i){r.appendChild(card(i,false))});
+ $("more").style.display=rest.length>lim?"":"none";
+ if(!f.length){r.appendChild(el("p","small","No files match. Try a wider area, or the whole state. A place only shows up when a headline names it."))}
+}
+function card(i,big){var a=el("article","item st-"+i.k+(big?" major":""));var m=el("div","meta");m.appendChild(el("span","tag s-"+i.k,KN[i.k]));m.appendChild(document.createTextNode(" "));m.appendChild(el("span","lane","["+LN[i.a]+"]"));m.appendChild(document.createTextNode(" "+i.s+" "+ago(i.e)));if(i.g){m.appendChild(document.createTextNode(" \u00b7 "+(i.p?i.p+", ":"")+i.g))}if(i.n>1){m.appendChild(document.createTextNode(" \u00b7 "));m.appendChild(el("span","multi","+"+(i.n-1)+" more outlet"+(i.n>2?"s":"")))}
+ a.appendChild(m);var h=el("h3");var l=el("a","",i.t);l.href=i.l;l.target="_blank";l.rel="noopener noreferrer";h.appendChild(l);a.appendChild(h);return a}
+$("st").addEventListener("change",function(){st=this.value;pl="";fillPlaces();lim=60;render()});
+$("pl").addEventListener("change",function(){pl=this.value;lim=60;render()});
+var SJ=null,SL=0,slim=60,lastq="";
+function lev(a,b){var m=a.length,n=b.length,p=[],i,j;for(j=0;j<=n;j++)p[j]=j;for(i=1;i<=m;i++){var c=[i];for(j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]}
+function hit(qt,ws){for(var k=0;k<ws.length;k++){var w=ws[k];if(w.indexOf(qt)===0)return 1;if(qt.length>=5&&w.length>=4){var d=qt.length>=8?2:1;if(lev(qt,w)<=d||lev(qt,w.slice(0,qt.length))<=d)return 1}}return 0}
+function sfind(v){var qts=v.split(/\s+/).filter(function(x){return x.length>=2});if(!qts.length)return[];return SJ.filter(function(i){var ws=(i.t+" "+i.s+" "+i.p+" "+(S[i.g]||"")).toLowerCase().match(/[a-z0-9']+/g)||[];for(var k=0;k<qts.length;k++){if(!hit(qts[k],ws))return 0}return 1}).sort(function(a,b){return b.d<a.d?-1:b.d>a.d?1:0})}
+function scard(i){var a=el("article","item st-"+i.k);var m=el("div","meta");m.appendChild(el("span","tag s-"+i.k,KN[i.k]));m.appendChild(document.createTextNode(" "+i.s+" \u00b7 "+i.d));if(i.g)m.appendChild(document.createTextNode(" \u00b7 "+(i.p?i.p+", ":"")+i.g));a.appendChild(m);var h=el("h3");var l=el("a","",i.t);l.href=i.l;l.target="_blank";l.rel="noopener noreferrer";h.appendChild(l);a.appendChild(h);return a}
+function runSearch(){var on=q.length>=2;$("sres").style.display=on?"":"none";$("majp").style.display=on?"none":$("majp").style.display;$("latp").style.display=on?"none":"";if(!on){render();return}
+ function go(){var r=sfind(q);$("scount").textContent="("+r.length+" match"+(r.length==1?"":"es")+" across "+SJ.length+" files)";var b=$("sbody");b.innerHTML="";r.slice(0,slim).forEach(function(i){b.appendChild(scard(i))});$("smore").style.display=r.length>slim?"":"none";if(!r.length)b.appendChild(el("p","small","Nothing in the archive matches that. Try fewer letters of the name."))}
+ if(SJ)return go();$("scount").textContent="(loading archive...)";fetch("history/search.json").then(function(x){return x.json()}).then(function(j){SJ=j;go()})}
+$("smore").addEventListener("click",function(){slim+=60;runSearch()});
+$("q").addEventListener("input",function(){q=this.value.toLowerCase().trim();lim=60;slim=60;if(q.length>=2)runSearch();else{$("sres").style.display="none";$("latp").style.display="";render()}});
+$("q").addEventListener("keydown",function(e){if(e.key==="Enter"&&/^(clear|reset)$/i.test(this.value.trim())){this.value="";q=st=pl=kd=ln="";$("st").value="";fillPlaces();$("sres").style.display="none";$("latp").style.display="";render()}});
+$("more").addEventListener("click",function(){lim+=60;render()});
+document.querySelectorAll(".sc").forEach(function(b){b.addEventListener("click",function(){kd=kd===b.dataset.v?"":b.dataset.v;render()})});
+document.querySelectorAll(".lc").forEach(function(b){b.addEventListener("click",function(){ln=ln===b.dataset.v?"":b.dataset.v;render()})});
+fillStates();fillPlaces();render();
+var hm=location.hash.match(/^#q=(.+)$/);if(hm){var v=decodeURIComponent(hm[1]);$("q").value=v;q=v.toLowerCase().trim();if(q.length>=2)runSearch()}
+})();</script>"""
+APP = APP.replace('__DATA__', DATA).replace('__STATES__', STJ)
+hasgeo = sum(1 for i in recent if i.get('stt'))
 main = (head('The Box Docket // Accountability news', '') +
  f'<div class="tape"></div><header class="panel hero"><div><p class="eyebrow">CASE FILE // auto-refreshing</p><h1>THE BOX DOCKET</h1><p class="tagline">Accountability news. Arrests, investigations and the people and offices behind them. Follow the file.</p></div>'
- f'<div class="status-card"><p>PULLED: <span>{stamp}</span></p><p>OPEN FILES: <span>{len(shown)}</span></p><p>IN THE ARCHIVE: <span>{len(arch)}</span></p><p>CLEARANCE: <span class="redact">LEVEL 5</span></p></div></header>'
+ f'<div class="status-card"><p>PULLED: <span>{stamp}</span></p><p>OPEN FILES: <span>{len(recent)}</span></p><p>PLACED ON MAP: <span>{hasgeo}</span></p><p>IN THE ARCHIVE: <span>{len(arch)}</span></p><p>CLEARANCE: <span class="redact">LEVEL 5</span></p></div></header>'
  f'<div class="term"><div class="bar">detective@box-docket:~# ./docket --open all</div><pre id="t"></pre>'
  f'<div class="prompt"><label for="q">docket&gt;</label><input id="q" class="srch" placeholder="type a name, city or agency. type clear to reset" autocomplete="off"></div></div>'
- f'<section class="panel"><p class="stamp">EVIDENCE BOARD</p><p class="small">Open files, last 10 days:</p>{strip()}<p class="small"><span class="tag s-charged">CHARGED</span> arrested, indicted or sued. <span class="tag s-convicted">CONVICTED</span> guilty verdict, plea or sentence. <span class="tag s-investigated">INVESTIGATED</span> probe, audit or subpoena. <span class="tag s-cleared">CLEARED</span> dropped, dismissed or acquitted. <span class="tag s-alleged">ALLEGED</span> accused of wrongdoing, no formal action seen. <span class="tag s-reported">REPORTED</span> in the news, status unclear. Tags come from headline keywords. Click one to filter. Older files: <a href="history/">History</a>.</p>{chips()}{warn}</section>'
- f'<section class="panel"><h2>Latest filings <span class="small">(both parties, federal, state, local and public boards)</span></h2><div class="cols">{"".join(card(d) for d in shown)}</div></section>'
+ f'<section class="panel"><p class="stamp">EVIDENCE BOARD</p><p class="small" id="where"></p>'
+ f'<div class="strip"><div class="cell s-investigated"><b id="n-investigated">0</b><span>INVESTIGATED</span><i>all-time {alltime["investigated"]}</i></div><div class="cell s-charged"><b id="n-charged">0</b><span>CHARGED</span><i>all-time {alltime["charged"]}</i></div><div class="cell s-convicted"><b id="n-convicted">0</b><span>CONVICTED</span><i>all-time {alltime["convicted"]}</i></div><div class="cell s-cleared"><b id="n-cleared">0</b><span>CLEARED</span><i>all-time {alltime["cleared"]}</i></div></div>'
+ f'<div class="geo"><label>STATE <select id="st"></select></label><label>CITY / COUNTY <select id="pl"></select></label></div>'
+ f'<div class="chips">' + ''.join(f'<button class="sc" data-v="{k}"><span>{STL[k]}</span></button>' for k in ('charged','convicted','investigated','cleared','alleged')) + '</div>'
+ f'<div class="chips">' + ''.join(f'<button class="lc" data-v="{k}">{v}</button>' for k, v in LANES.items()) + '</div>'
+ f'<p class="small"><span class="tag s-charged">CHARGED</span> arrested or indicted. <span class="tag s-convicted">CONVICTED</span> guilty verdict, plea or sentence. <span class="tag s-investigated">INVESTIGATED</span> probe, audit or subpoena. <span class="tag s-cleared">CLEARED</span> dropped, dismissed or acquitted. <span class="tag s-alleged">ALLEGED</span> accused, no formal action seen. Tags and places come from headline keywords, so some are wrong or missing: a place only appears when the headline names it. Older files: <a href="history/">History</a>.</p>{warn}</section>'
+ f'<section class="panel" id="sres" style="display:none"><h2>Search results <span class="small" id="scount"></span></h2><p class="small">Searches every file in the archive, not just the current view. Close misspellings still match.</p><div class="cols" id="sbody"></div><p><button id="smore" class="button-link">Show more</button></p></section>'
+ f'<section class="panel" id="majp"><h2>Major files <span class="small">(ranked: how serious the status, how senior the office, how many outlets cover it, how fresh)</span></h2><div class="cols" id="major"></div></section>'
+ f'<section class="panel" id="latp"><h2>Latest filings</h2><div class="cols" id="rest"></div><p><button id="more" class="button-link">Show more</button></p><noscript><p class="small">This page needs JavaScript to list files. The History page works without it.</p></noscript></section>'
  f'<section class="panel"><p class="small"><a href="sources.html">Where the files come from</a></p></section>' + FOOT +
- f'<script>(function(){{var s="{boot}";var el=document.getElementById("t"),i=0;(function n(){{el.textContent=s.slice(0,i)+(i%2?"_":"");if(i<s.length){{i++;setTimeout(n,16)}}else el.innerHTML=el.textContent.replace(/_$/,"")+\'<span class="cursor">_</span>\'}})()}})();</script>' + FILT + '</body></html>')
+ f'<script>(function(){{var s="{boot}";var el=document.getElementById("t"),i=0;(function n(){{el.textContent=s.slice(0,i)+(i%2?"_":"");if(i<s.length){{i++;setTimeout(n,16)}}else el.innerHTML=el.textContent.replace(/_$/,"")+\'<span class="cursor">_</span>\'}})()}})();</script>' + APP + '</body></html>')
 files = {'index.html': main}
 days = sorted(byday, reverse=True)
 for day in days:
@@ -146,7 +220,7 @@ for k, v in LANES.items():
 files['sources.html'] = (head('Box Docket // Sources', '', '<meta name="robots" content="noindex,nofollow">') +
   '<header class="panel"><p class="eyebrow">DOCKET // INTERNAL</p><h1>SOURCES</h1><p class="small">"News search" lines are news searches that pick up local papers, TV stations and boards across the country. The source name on each file is the outlet that published it.</p></header>'
   f'<section class="panel">{sl}</section>' + FOOT + '</body></html>')
-files['history/search.json'] = json.dumps([dict(t=i['title'], s=i['src'], l=i['link'], d=i['day'], k=i['st']) for i in allitems], ensure_ascii=False, separators=(',', ':'))
+files['history/search.json'] = json.dumps([dict(t=i['title'], s=i['src'], l=i['link'], d=i['day'], k=i['st'], g=i.get('stt') or '', p=i.get('place') or '', a=i['lane']) for i in allitems], ensure_ascii=False, separators=(',', ':'))
 out = sys.argv[1] if len(sys.argv) > 1 else 'site'
 os.makedirs(os.path.join(out, 'assets'), exist_ok=True); shutil.copy('assets/style.css', os.path.join(out, 'assets/style.css'))
 for p, c in files.items():
