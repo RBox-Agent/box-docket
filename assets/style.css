@@ -32,3 +32,4 @@ h2,h3{margin-top:0;color:#fff}.tagline{color:var(--muted);font-style:italic}
 .geo{display:flex;flex-wrap:wrap;gap:14px;margin:8px 0}.geo label{font-family:"Courier New",monospace;font-size:.8rem;color:var(--paper);display:flex;flex-direction:column;gap:4px;flex:1;min-width:200px}.geo select{background:#000;color:var(--green);border:1px solid var(--green);border-radius:6px;padding:8px;font-family:"Courier New",monospace;font-size:.9rem}
 .item.major{border-left-width:5px;background:rgba(255,176,0,.07)}.multi{color:var(--green)}
 .cell i{display:block;font-style:normal;font-size:.7rem;color:var(--muted);margin-top:4px;letter-spacing:.05em}
+.s-covid{color:#c6ff6a;border-color:#c6ff6a}.chips button.cvb{border-color:#c6ff6a;color:#c6ff6a}.chips button.cvb.on{background:#1b2a07}

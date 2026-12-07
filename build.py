@@ -18,7 +18,7 @@ LANES = {'fed':'Federal','state':'State','local':'Local','board':'Boards','org':
 ACC = re.compile(r'arrest|indict|\bcharged\b|charges|\bplead|guilty|convict|sentenc|investigat|\bprobe|subpoena|audit|corrupt|brib|embezzl|fraud|misconduct|ethics|impeach|censure|raid|search warrant|violat|illegal|unlawful|kickback|misus|misappropriat|inspector general|whistleblow|acquit|dismiss|cleared|resign|ousted|lawsuit|sued|grand jury|\bfbi\b|\bdoj\b|scandal|cover-?up|bid.rigging|false claims|open meeting|brown act|public records', re.I)
 GOV = re.compile(r'senator|congress|\brep\.|representative|governor|mayor|council|commission|sheriff|school board|board of|trustee|district|county|\bcity\b|state |official|agency|department|administration|white house|trump|biden|\bjudge|attorney general|\bdoj\b|\bfbi\b|police|nonprofit|\bngo\b|lawmaker|legislat|clerk|treasurer|superintendent|prosecutor|senate|\bhouse\b|\bgop\b|democrat|republican|pentagon|\bice\b|\birs\b|\bsec\b|contractor|public funds|taxpayer|\bgao\b|inspector', re.I)
 NOISE = re.compile(r'\bNFL\b|\bNBA\b|\bMLB\b|\bNHL\b|pitcher|quarterback|rapper|\bactor\b|actress|singer|celebrity|football|basketball|baseball|hollywood|\bgrammy|reality star|youtuber|influencer|horoscope|recipe', re.I)
-FOREIGN = re.compile(r'brazil|mexican|mexico|philippin|\bindia|hong kong|nigeria|pakistan|kenya|\bUK\b|british|canad|australia|south africa|ghana|bangladesh|malaysia|indonesia|korea|china|russia|ukrain|israel|turkey|france|german|spain|italy|argentin|colombia|peru\b|venezuela|zimbabwe|uganda|nepal|sri lanka|\bEU\b|europe|zelensky|netanyahu|\bsenator (?:robin|padilla)|duterte|bolsonaro', re.I)
+FOREIGN = re.compile(r'brazil|mexican|mexico|philippin|\bindia|hong kong|nigeria|pakistan|kenya|\bUK\b|british|canad|australia|south africa|ghana|bangladesh|malaysia|indonesia|korea|china|russia|ukrain|israel|turkey|france|german|spain|italy|argentin|colombia|peru\b|venezuela|zimbabwe|uganda|nepal|sri lanka|\bEU\b|europe|zelensky|netanyahu|\bsenator (?:robin|padilla)|duterte|bolsonaro|mpumalanga|kwazulu|\bKZN\b|\bR\d+m\b|\brand\b|pandemic lawsuit hill', re.I)
 BADSRC = re.compile(r'facebook|youtube|x\.com|reddit|tiktok|ndtv|\(hk\)|times of india|hindustan|dawn|punch|vanguard|abs-cbn|gma network|inquirer|rappler|mary sue|seyfarth|law firm|llp|canada|cambsnews|\(uk\)', re.I)
 ST = [('convicted', re.compile(r'convicted|found guilty|pleaded guilty|pleads guilty|pled guilty|sentenced|guilty plea|jailed for', re.I)),
       ('cleared', re.compile(r'acquitt|cleared of|exonerat|charges (?:dropped|dismissed)|dismissed charges|case dismissed|no charges|not guilty|charges? (?:were )?dropped', re.I)),
@@ -46,6 +46,7 @@ def fetch(url):
         except Exception as e: err = e
     print('FEED FAIL', url[:80], err); return None
 
+COVID = re.compile(r'covid|coronavirus|sars-cov|pandemic|ppp loan|paycheck protection|eidl|lockdown|vaccine mandate|mask mandate|operation warp speed|gain.of.function|wuhan', re.I)
 def norm(t): return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()[:70]
 
 os.makedirs('archive', exist_ok=True)
@@ -68,7 +69,8 @@ for name, lane, url in FEEDS:
             desc = ''
         blob = title + ' ' + desc[:200]
         if not re.match(r'https?://', d['link']) or d['link'] in arch: continue
-        if NOISE.search(blob) or FOREIGN.search(blob) or BADSRC.search(src) or not ACC.search(blob) or not GOV.search(blob): continue
+        cv = bool(COVID.search(blob))
+        if NOISE.search(blob) or FOREIGN.search(blob) or BADSRC.search(src) or not ACC.search(blob) or not (GOV.search(blob) or cv): continue
         if d.get('dt') and now - d['dt'] > timedelta(days=14): continue
         if status(blob) == 'reported' and lane not in ('fed',): continue
         nt = norm(title)
@@ -128,22 +130,22 @@ def chips():
     return f'<div class="chips">{s}</div><div class="chips">{l}</div>'
 warn = f'<p class="small">Feeds with no results on this run: {E(", ".join(failed))}</p>' if failed else ''
 boot = (f'> opening docket... {len(FEEDS)} sources wired\\n> {len(recent)} open files on the desk\\n> charged: {counts["charged"]}  investigated: {counts["investigated"]}  convicted: {counts["convicted"]}  cleared: {counts["cleared"]}\\n> reminder: an allegation is not a verdict\\n> ')
-DATA = json.dumps([dict(t=i['title'], l=i['link'], s=i['src'], k=i['st'], a=i['lane'], e=int(eff(i).timestamp()), c=i['sc'], n=i['n'], r=1 if i['rep'] else 0, g=i.get('stt') or '', p=i.get('place') or '') for i in recent], ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+DATA = json.dumps([dict(t=i['title'], l=i['link'], s=i['src'], k=i['st'], a=i['lane'], e=int(eff(i).timestamp()), c=i['sc'], n=i['n'], r=1 if i['rep'] else 0, g=i.get('stt') or '', p=i.get('place') or '', v=1 if COVID.search(i['title'] + ' ' + (i.get('desc') or '')) else 0) for i in recent], ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 STJ = json.dumps(geo.STATES, separators=(',', ':'))
 APP = r"""<script>(function(){
 var D=__DATA__,S=__STATES__,LN={fed:"Federal",state:"State",local:"Local",board:"Boards",org:"Orgs"},KN={charged:"CHARGED",convicted:"CONVICTED",investigated:"INVESTIGATED",cleared:"CLEARED",alleged:"ALLEGED",reported:"REPORTED"};
-var st="",pl="",kd="",ln="",q="",lim=60,now=Date.now()/1000;
+var st="",pl="",kd="",ln="",cv=0,q="",lim=60,now=Date.now()/1000;
 var $=function(i){return document.getElementById(i)};
 function ago(e){var s=now-e;return s<3600?Math.max(1,Math.floor(s/60))+"m ago":s<86400?Math.floor(s/3600)+"h ago":Math.floor(s/86400)+"d ago"}
 function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n}
-function base(){return D.filter(function(i){return (!st||i.g===st)&&(!pl||i.p===pl)&&(!ln||i.a===ln)&&(!q||(i.t+" "+i.s+" "+i.p+" "+(S[i.g]||"")).toLowerCase().indexOf(q)>-1)})}
+function base(){return D.filter(function(i){return (!st||i.g===st)&&(!pl||i.p===pl)&&(!ln||i.a===ln)&&(!cv||i.v)&&(!q||(i.t+" "+i.s+" "+i.p+" "+(S[i.g]||"")).toLowerCase().indexOf(q)>-1)})}
 function fillStates(){var c={};D.forEach(function(i){if(i.g)c[i.g]=(c[i.g]||0)+1});var s=$("st");var keep=st;s.innerHTML="";var o=el("option","","All states ("+D.length+" files)");o.value="";s.appendChild(o);Object.keys(S).sort(function(a,b){return S[a]<S[b]?-1:1}).forEach(function(a){if(!c[a])return;var x=el("option","",S[a]+" ("+c[a]+")");x.value=a;s.appendChild(x)});s.value=keep}
 function fillPlaces(){var s=$("pl"),c={},mx={};D.forEach(function(i){if(i.g===st&&i.p){c[i.p]=(c[i.p]||0)+1;mx[i.p]=Math.max(mx[i.p]||0,i.c)}});s.innerHTML="";var o=el("option","",st?"Whole state / any city":"Pick a state first");o.value="";s.appendChild(o);s.disabled=!st;Object.keys(c).sort(function(a,b){return mx[b]-mx[a]}).forEach(function(p){var x=el("option","",p+" ("+c[p]+")");x.value=p;s.appendChild(x)});s.value=pl}
 function render(){
  var all=base(),cnt={charged:0,convicted:0,investigated:0,cleared:0,alleged:0,reported:0};all.forEach(function(i){cnt[i.k]++});
  ["investigated","charged","convicted","cleared"].forEach(function(k){$("n-"+k).textContent=cnt[k]});
  document.querySelectorAll(".sc").forEach(function(b){b.firstChild.textContent=KN[b.dataset.v]+" "+cnt[b.dataset.v]+"";b.classList.toggle("on",b.dataset.v===kd)});
- document.querySelectorAll(".lc").forEach(function(b){b.classList.toggle("on",b.dataset.v===ln)});
+ document.querySelectorAll(".lc").forEach(function(b){b.classList.toggle("on",b.dataset.v===ln)});$("cvb").classList.toggle("on",!!cv);$("cvb").textContent="COVID "+D.filter(function(i){return i.v&&i.r&&(!st||i.g===st)&&(!pl||i.p===pl)}).length;
  var f=all.filter(function(i){return i.r&&(!kd||i.k===kd)});
  var maj=f.slice().sort(function(a,b){return b.c-a.c}).slice(0,st||pl?6:8);
  var ids={};maj.forEach(function(i){ids[i.l]=1});
@@ -157,7 +159,7 @@ function render(){
  $("more").style.display=rest.length>lim?"":"none";
  if(!f.length){r.appendChild(el("p","small","No files match. Try a wider area, or the whole state. A place only shows up when a headline names it."))}
 }
-function card(i,big){var a=el("article","item st-"+i.k+(big?" major":""));var m=el("div","meta");m.appendChild(el("span","tag s-"+i.k,KN[i.k]));m.appendChild(document.createTextNode(" "));m.appendChild(el("span","lane","["+LN[i.a]+"]"));m.appendChild(document.createTextNode(" "+i.s+" "+ago(i.e)));if(i.g){m.appendChild(document.createTextNode(" \u00b7 "+(i.p?i.p+", ":"")+i.g))}if(i.n>1){m.appendChild(document.createTextNode(" \u00b7 "));m.appendChild(el("span","multi","+"+(i.n-1)+" more outlet"+(i.n>2?"s":"")))}
+function card(i,big){var a=el("article","item st-"+i.k+(big?" major":""));var m=el("div","meta");m.appendChild(el("span","tag s-"+i.k,KN[i.k]));m.appendChild(document.createTextNode(" "));m.appendChild(el("span","lane","["+LN[i.a]+"]"));if(i.v){m.appendChild(document.createTextNode(" "));m.appendChild(el("span","tag s-covid","COVID"))}m.appendChild(document.createTextNode(" "+i.s+" "+ago(i.e)));if(i.g){m.appendChild(document.createTextNode(" \u00b7 "+(i.p?i.p+", ":"")+i.g))}if(i.n>1){m.appendChild(document.createTextNode(" \u00b7 "));m.appendChild(el("span","multi","+"+(i.n-1)+" more outlet"+(i.n>2?"s":"")))}
  a.appendChild(m);var h=el("h3");var l=el("a","",i.t);l.href=i.l;l.target="_blank";l.rel="noopener noreferrer";h.appendChild(l);a.appendChild(h);return a}
 $("st").addEventListener("change",function(){st=this.value;pl="";fillPlaces();lim=60;render()});
 $("pl").addEventListener("change",function(){pl=this.value;lim=60;render()});
@@ -171,9 +173,10 @@ function runSearch(){var on=q.length>=2;$("sres").style.display=on?"":"none";$("
  if(SL===2)return go();if(SL===1){go();return}SL=1;SJ=[];$("scount").textContent="(loading archive...)";fetch("history/search/index.json").then(function(x){return x.json()}).then(function(ix){var k=0;(function nx(){if(k>=ix.length){SL=2;go();return}fetch("history/search/"+ix[k].m+".json").then(function(x){return x.json()}).then(function(j){SJ=SJ.concat(j);k++;go();nx()})})()})}
 $("smore").addEventListener("click",function(){slim+=60;runSearch()});
 $("q").addEventListener("input",function(){q=this.value.toLowerCase().trim();lim=60;slim=60;if(q.length>=2)runSearch();else{$("sres").style.display="none";$("latp").style.display="";render()}});
-$("q").addEventListener("keydown",function(e){if(e.key==="Enter"&&/^(clear|reset)$/i.test(this.value.trim())){this.value="";q=st=pl=kd=ln="";$("st").value="";fillPlaces();$("sres").style.display="none";$("latp").style.display="";render()}});
+$("q").addEventListener("keydown",function(e){if(e.key==="Enter"&&/^(clear|reset)$/i.test(this.value.trim())){this.value="";q=st=pl=kd=ln="";cv=0;$("st").value="";fillPlaces();$("sres").style.display="none";$("latp").style.display="";render()}});
 $("more").addEventListener("click",function(){lim+=60;render()});
 document.querySelectorAll(".sc").forEach(function(b){b.addEventListener("click",function(){kd=kd===b.dataset.v?"":b.dataset.v;render()})});
+$("cvb").addEventListener("click",function(){cv=cv?0:1;render()});
 document.querySelectorAll(".lc").forEach(function(b){b.addEventListener("click",function(){ln=ln===b.dataset.v?"":b.dataset.v;render()})});
 fillStates();fillPlaces();render();
 var hm=location.hash.match(/^#q=(.+)$/);if(hm){var v=decodeURIComponent(hm[1]);$("q").value=v;q=v.toLowerCase().trim();if(q.length>=2)runSearch()}
@@ -189,7 +192,7 @@ main = (head('The Box Docket // Accountability news', '') +
  f'<div class="strip"><div class="cell s-investigated"><b id="n-investigated">0</b><span>INVESTIGATED</span><i>all-time {alltime["investigated"]}</i></div><div class="cell s-charged"><b id="n-charged">0</b><span>CHARGED</span><i>all-time {alltime["charged"]}</i></div><div class="cell s-convicted"><b id="n-convicted">0</b><span>CONVICTED</span><i>all-time {alltime["convicted"]}</i></div><div class="cell s-cleared"><b id="n-cleared">0</b><span>CLEARED</span><i>all-time {alltime["cleared"]}</i></div></div>'
  f'<div class="geo"><label>STATE <select id="st"></select></label><label>CITY / COUNTY <select id="pl"></select></label></div>'
  f'<div class="chips">' + ''.join(f'<button class="sc" data-v="{k}"><span>{STL[k]}</span></button>' for k in ('charged','convicted','investigated','cleared','alleged')) + '</div>'
- f'<div class="chips">' + ''.join(f'<button class="lc" data-v="{k}">{v}</button>' for k, v in LANES.items()) + '</div>'
+ f'<div class="chips">' + ''.join(f'<button class="lc" data-v="{k}">{v}</button>' for k, v in LANES.items()) + '<button id="cvb" class="cvb">COVID</button></div>'
  f'<p class="small"><span class="tag s-charged">CHARGED</span> arrested or indicted. <span class="tag s-convicted">CONVICTED</span> guilty verdict, plea or sentence. <span class="tag s-investigated">INVESTIGATED</span> probe, audit or subpoena. <span class="tag s-cleared">CLEARED</span> dropped, dismissed or acquitted. <span class="tag s-alleged">ALLEGED</span> accused, no formal action seen. Tags and places come from headline keywords, so some are wrong or missing: a place only appears when the headline names it. Older files: <a href="history/">History</a>.</p>{warn}</section>'
  f'<section class="panel" id="sres" style="display:none"><h2>Search results <span class="small" id="scount"></span></h2><p class="small">Searches every file in the archive, not just the current view. Close misspellings still match.</p><div class="cols" id="sbody"></div><p><button id="smore" class="button-link">Show more</button></p></section>'
  f'<section class="panel" id="majp"><h2>Major files <span class="small">(ranked: how serious the status, how senior the office, how many outlets cover it, how fresh)</span></h2><div class="cols" id="major"></div></section>'

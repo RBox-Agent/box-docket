@@ -41,4 +41,9 @@ FEEDS0 = [
  ("News search: public funds","org",gn('"misuse of public funds" OR "misappropriation" OR kickbacks OR "bid rigging" government')),
 ]
 
-FEEDS = STATE_FEEDS + FEEDS0
+COVID_FEEDS = [
+ ("News search: COVID relief fraud","fed",gn('(COVID OR pandemic) (relief OR PPP OR "unemployment" OR "EIDL" OR "Medicaid") fraud OR charged OR sentenced OR indicted')),
+ ("News search: COVID investigations","fed",gn('COVID (investigation OR probe OR lawsuit OR subpoena OR "inspector general" OR "origins" OR "cover-up" OR audit)')),
+ ("News search: COVID mandates and officials","state",gn('COVID (mandate OR vaccine OR lockdown OR "nursing home" OR "public health") (lawsuit OR investigation OR charged OR ruling OR "violated")')),
+]
+FEEDS = STATE_FEEDS + FEEDS0 + COVID_FEEDS
