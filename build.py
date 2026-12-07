@@ -168,7 +168,7 @@ function sfind(v){var qts=v.split(/\s+/).filter(function(x){return x.length>=2})
 function scard(i){var a=el("article","item st-"+i.k);var m=el("div","meta");m.appendChild(el("span","tag s-"+i.k,KN[i.k]));m.appendChild(document.createTextNode(" "+i.s+" \u00b7 "+i.d));if(i.g)m.appendChild(document.createTextNode(" \u00b7 "+(i.p?i.p+", ":"")+i.g));a.appendChild(m);var h=el("h3");var l=el("a","",i.t);l.href=i.l;l.target="_blank";l.rel="noopener noreferrer";h.appendChild(l);a.appendChild(h);return a}
 function runSearch(){var on=q.length>=2;$("sres").style.display=on?"":"none";$("majp").style.display=on?"none":$("majp").style.display;$("latp").style.display=on?"none":"";if(!on){render();return}
  function go(){var r=sfind(q);$("scount").textContent="("+r.length+" match"+(r.length==1?"":"es")+" across "+SJ.length+" files)";var b=$("sbody");b.innerHTML="";r.slice(0,slim).forEach(function(i){b.appendChild(scard(i))});$("smore").style.display=r.length>slim?"":"none";if(!r.length)b.appendChild(el("p","small","Nothing in the archive matches that. Try fewer letters of the name."))}
- if(SJ)return go();$("scount").textContent="(loading archive...)";fetch("history/search.json").then(function(x){return x.json()}).then(function(j){SJ=j;go()})}
+ if(SL===2)return go();if(SL===1){go();return}SL=1;SJ=[];$("scount").textContent="(loading archive...)";fetch("history/search/index.json").then(function(x){return x.json()}).then(function(ix){var k=0;(function nx(){if(k>=ix.length){SL=2;go();return}fetch("history/search/"+ix[k].m+".json").then(function(x){return x.json()}).then(function(j){SJ=SJ.concat(j);k++;go();nx()})})()})}
 $("smore").addEventListener("click",function(){slim+=60;runSearch()});
 $("q").addEventListener("input",function(){q=this.value.toLowerCase().trim();lim=60;slim=60;if(q.length>=2)runSearch();else{$("sres").style.display="none";$("latp").style.display="";render()}});
 $("q").addEventListener("keydown",function(e){if(e.key==="Enter"&&/^(clear|reset)$/i.test(this.value.trim())){this.value="";q=st=pl=kd=ln="";$("st").value="";fillPlaces();$("sres").style.display="none";$("latp").style.display="";render()}});
@@ -212,7 +212,7 @@ files['history/index.html'] = (head('Box Docket // History', '../') +
   f'<section class="panel"><h2>Days</h2><ul class="days">{rows}</ul></section>' + FOOT +
   '''<script>(function(){var D=null,q=document.getElementById("sq"),r=document.getElementById("sr"),c=document.getElementById("sc");function esc(s){return s.replace(/[&<>"]/g,function(x){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[x]})}
 function run(){var v=q.value.toLowerCase().trim();if(v.length<2){r.innerHTML="";c.textContent="";return}var out=D.filter(function(i){return(i.t+" "+i.s).toLowerCase().indexOf(v)>-1});c.textContent=out.length+" match"+(out.length==1?"":"es")+(out.length>150?" (showing 150)":"");r.innerHTML=out.slice(0,150).map(function(i){return '<article class="item"><div class="meta"><span class="tag s-'+i.k+'">'+i.k.toUpperCase()+'</span> <span>'+esc(i.s)+'</span> <a href="'+i.d+'.html">'+i.d+'</a></div><h3><a href="'+esc(i.l)+'" target="_blank" rel="noopener noreferrer">'+esc(i.t)+'</a></h3></article>'}).join("")}
-q.addEventListener("input",function(){if(D)return run();fetch("search.json").then(function(x){return x.json()}).then(function(j){D=j;run()})})})();</script></body></html>''')
+var ld=0;q.addEventListener("input",function(){if(ld===2)return run();if(ld===1){return}ld=1;D=[];c.textContent="loading archive...";fetch("search/index.json").then(function(x){return x.json()}).then(function(ix){var k=0;(function nx(){if(k>=ix.length){ld=2;run();return}fetch("search/"+ix[k].m+".json").then(function(x){return x.json()}).then(function(j){D=D.concat(j);k++;run();nx()})})()})})})();</script></body></html>''')
 def base(u): return re.match(r'https?://[^/]+', u).group(0)
 sl = ''
 for k, v in LANES.items():
@@ -220,7 +220,11 @@ for k, v in LANES.items():
 files['sources.html'] = (head('Box Docket // Sources', '', '<meta name="robots" content="noindex,nofollow">') +
   '<header class="panel"><p class="eyebrow">DOCKET // INTERNAL</p><h1>SOURCES</h1><p class="small">"News search" lines are news searches that pick up local papers, TV stations and boards across the country. The source name on each file is the outlet that published it.</p></header>'
   f'<section class="panel">{sl}</section>' + FOOT + '</body></html>')
-files['history/search.json'] = json.dumps([dict(t=i['title'], s=i['src'], l=i['link'], d=i['day'], k=i['st'], g=i.get('stt') or '', p=i.get('place') or '', a=i['lane']) for i in allitems], ensure_ascii=False, separators=(',', ':'))
+shards = defaultdict(list)
+for i in allitems: shards[i['day'][:7]].append(dict(t=i['title'], s=i['src'], l=i['link'], d=i['day'], k=i['st'], g=i.get('stt') or '', p=i.get('place') or '', a=i['lane']))
+months = sorted(shards, reverse=True)
+for m in months: files[f'history/search/{m}.json'] = json.dumps(shards[m], ensure_ascii=False, separators=(',', ':'))
+files['history/search/index.json'] = json.dumps([dict(m=m, n=len(shards[m])) for m in months], separators=(',', ':'))
 out = sys.argv[1] if len(sys.argv) > 1 else 'site'
 os.makedirs(os.path.join(out, 'assets'), exist_ok=True); shutil.copy('assets/style.css', os.path.join(out, 'assets/style.css'))
 for p, c in files.items():
