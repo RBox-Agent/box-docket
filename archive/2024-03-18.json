@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-pr/pr/puerto-rico-police-officer-and-two-other-individuals-charged-conspiracy-possess-intent",
+"title": "Puerto Rico Police Officer and Two Other Individuals Charged with Conspiracy to Possess with Intent to Distribute Controlled Substances",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-03-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.473398+00:00",
+"day": "2024-03-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/atlanta-man-sentenced-prison-fraudulently-obtaining-covid-19-small-business-relief",
+"title": "Atlanta man sentenced to prison for fraudulently obtaining COVID-19 small-business relief funding",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.344487+00:00",
+"day": "2024-03-18",
+"bf": 1
+}
+]

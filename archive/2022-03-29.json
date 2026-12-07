@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/man-convicted-27-million-ppp-fraud-scheme",
+"title": "Man Convicted for $27 Million PPP Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.561157+00:00",
+"day": "2022-03-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/michigan-man-pleads-guilty-unemployment-fraud-and-identity-theft-related-covid-19",
+"title": "Michigan Man Pleads Guilty to Unemployment Fraud and Identity Theft Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.561232+00:00",
+"day": "2022-03-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/brooklyn-company-admits-price-gouging-kn95-masks-during-covid-19-pandemic",
+"title": "Brooklyn Company Admits Price Gouging KN95 Masks During COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2022-03-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.563402+00:00",
+"day": "2022-03-29",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-northville-public-schools-assistant-superintendent-pleads-guilty-obstructing",
+"title": "Former Northville Public Schools Assistant Superintendent Pleads Guilty to Obstructing a Federal Investigation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-04-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.590693+00:00",
+"day": "2021-04-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-police-officer-pleads-guilty-overtime-fraud",
+"title": "Former Boston Police Officer Pleads Guilty to Overtime Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-04-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.590731+00:00",
+"day": "2021-04-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/clayton-county-sheriff-victor-hill-indicted-federal-civil-rights-violations",
+"title": "Clayton County Sheriff Victor Hill indicted for federal civil rights violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-04-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.590583+00:00",
+"day": "2021-04-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/two-paterson-police-officers-charged-assaulting-victim-and-filing-false-police-report",
+"title": "Two Paterson Police Officers Charged with Assaulting Victim and Filing False Police Report",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-04-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.590649+00:00",
+"day": "2021-04-27",
+"bf": 1
+}
+]

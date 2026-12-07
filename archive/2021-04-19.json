@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-reaches-settlement-arizona-school-district-protect-english-learner",
+"title": "Justice Department Reaches Settlement with Arizona School District to Protect English Learner Students",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2021-04-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.337647+00:00",
+"day": "2021-04-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/texas-woman-arrested-unemployment-fraud-related-covid-19-pandemic",
+"title": "Texas Woman Arrested for Unemployment Fraud Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-04-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.502798+00:00",
+"day": "2021-04-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/us-attorney-s-office-files-fair-housing-lawsuit-against-chicopee-housing-authority-and",
+"title": "U.S. Attorney’s Office Files Fair Housing Lawsuit Against Chicopee Housing Authority and Its Executive Director",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2021-04-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.337813+00:00",
+"day": "2021-04-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ri/pr/providence-man-indicted-cares-act-fraud",
+"title": "Providence Man Indicted for CARES Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-04-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.533485+00:00",
+"day": "2021-04-19",
+"bf": 1
+}
+]

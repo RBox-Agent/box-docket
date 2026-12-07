@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-finds-civil-rights-violations-trenton-police-department-and-city-trenton",
+"title": "Justice Department Finds Civil Rights Violations by the Trenton Police Department and the City of Trenton, New Jersey",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.468068+00:00",
+"day": "2024-11-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/us-trustee-program-prevails-motion-dismiss-nine-related-cases-lack-good-faith",
+"title": "U.S. Trustee Program Prevails on Motion to Dismiss Nine Related Cases for Lack of Good Faith",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2024-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.468282+00:00",
+"day": "2024-11-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ct/pr/former-bridgeport-city-councilman-sentenced-civil-rights-violation-related-2017-and-2018",
+"title": "Former Bridgeport City Councilman Sentenced for Civil Rights Violation Related to 2017 and 2018 Primaries and Election",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.468187+00:00",
+"day": "2024-11-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/us-attorneys-office-district-new-jersey-and-justice-departments-civil-rights-division-0",
+"title": "U.S. Attorney’s Office for the District of New Jersey and Justice Department’s Civil Rights Division Find Civil Rights Violations by Trenton Police Department and City of Trenton",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.467967+00:00",
+"day": "2024-11-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdil/pr/former-southern-illinois-police-chief-facing-federal-charges-accused-public-corruption",
+"title": "Former Southern Illinois Police Chief Facing Federal Charges, Accused of Public Corruption",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.468373+00:00",
+"day": "2024-11-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/new-york-state-police-officer-charged-obstructing-justice-and-lying-federal",
+"title": "New York State Police Officer Charged With Obstructing Justice And Lying To Federal Investigators",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.468126+00:00",
+"day": "2024-11-21",
+"bf": 1
+}
+]

@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-texas-state-representative-pleads-guilty-tax-evasion",
+"title": "Former Texas State Representative Pleads Guilty to Tax Evasion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2022-10-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.534989+00:00",
+"day": "2022-10-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-former-pike-county-ohio-sheriff-s-deputies-indicted-using-excessive-force",
+"title": "Two Former Pike County, Ohio, Sheriff’s Deputies Indicted for Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-10-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.442995+00:00",
+"day": "2022-10-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndal/pr/tuscaloosa-man-sentenced-seven-years-covid-19-program-fraud-charges",
+"title": "Tuscaloosa Man Sentenced to Seven Years on COVID-19 Program Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-10-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.443045+00:00",
+"day": "2022-10-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/former-charter-school-board-president-sentenced-40-months-prison-embezzlement-and-wire",
+"title": "Former Charter School Board President Sentenced to 40 Months in Prison for Embezzlement and Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2022-10-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.414230+00:00",
+"day": "2022-10-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/north-bay-village-city-commissioner-who-pretended-be-law-firm-s-paralegal-see-lover-ice",
+"title": "North Bay Village City Commissioner Who Pretended to be Law Firm’s Paralegal to See Lover at ICE Detention Center Convicted of Federal Crime",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-10-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.414203+00:00",
+"day": "2022-10-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmi/pr/2022_1027_Beaty_et_al",
+"title": "Six Defendants Charged In $1 Million Covid Fraud Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-10-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.443095+00:00",
+"day": "2022-10-27",
+"bf": 1
+}
+]

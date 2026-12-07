@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-detroit-police-lieutenant-charge-integrity-unit-sentenced-2-years-prison-taking",
+"title": "Former Detroit Police Lieutenant in Charge of Integrity Unit Sentenced to 2 ½ Years in Prison for Taking Bribes Connected to Towing",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-04-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.369494+00:00",
+"day": "2023-04-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/brooklyn-federal-correctional-officer-charged-bribery",
+"title": "Brooklyn Federal Correctional Officer Charged with Bribery",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-04-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.573440+00:00",
+"day": "2023-04-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/former-federal-correctional-officer-pleads-guilty-federal-civil-rights-charge",
+"title": "Former Federal Correctional Officer Pleads Guilty to Federal Civil Rights Charge",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-04-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.369420+00:00",
+"day": "2023-04-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/two-fraudsters-sent-prison-covid-19-fraud-scheme",
+"title": "Two fraudsters sent to prison for COVID-19 fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-04-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.573506+00:00",
+"day": "2023-04-18",
+"bf": 1
+}
+]

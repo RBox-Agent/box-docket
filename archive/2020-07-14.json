@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/tulare-county-man-indicted-falsely-marketing-herbal-mixtures-fda-approved-treatment",
+"title": "Tulare County Man Indicted for Falsely Marketing Herbal Mixtures as FDA-Approved Treatment for COVID-19",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-07-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.551680+00:00",
+"day": "2020-07-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/former-state-senator-sentenced-making-false-statement",
+"title": "Former State Senator Sentenced For Making False Statement",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2020-07-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.551710+00:00",
+"day": "2020-07-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-supervisor-dekalb-county-s-tax-commissioner-s-office-pleads-guilty-bribery-and",
+"title": "Former supervisor in DeKalb County’s Tax Commissioner’s Office pleads guilty to bribery and blackmail",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-07-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.552085+00:00",
+"day": "2020-07-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/another-houston-man-charged-covid-relief-fraud",
+"title": "Another Houston man charged with COVID relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-07-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.551608+00:00",
+"day": "2020-07-14",
+"bf": 1
+}
+]

@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/arkansas-sheriff-charged-assaulting-three-individuals-custody",
+"title": "Arkansas Sheriff Charged with Assaulting Three Individuals in Custody",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2019-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.462571+00:00",
+"day": "2019-12-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/honolulu-police-officer-pleads-guilty-civil-rights-offenses",
+"title": "Honolulu Police Officer Pleads Guilty to Civil Rights Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2019-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.462513+00:00",
+"day": "2019-12-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/former-suffolk-county-district-attorney-thomas-j-spota-and-government-corruption-bureau",
+"title": "Former Suffolk County District Attorney Thomas J. Spota and Government Corruption Bureau Chief Christopher McPartland Convicted of Obstructing a Federal Civil Rights Investigation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2019-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.462679+00:00",
+"day": "2019-12-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-vi/pr/virgin-islands-department-licensing-and-consumer-affairs-officer-convicted-bribery-and",
+"title": "Virgin Islands Department of Licensing and Consumer Affairs Officer Convicted of Bribery and Solicitation of a Bribe by a Public Employee Following Trial in Federal Court",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2019-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.518002+00:00",
+"day": "2019-12-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdar/pr/franklin-county-arkansas-sheriff-charged-assaulting-three-individuals-custody",
+"title": "Franklin County Arkansas Sheriff Charged With Assaulting Three Individuals In Custody",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2019-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.462743+00:00",
+"day": "2019-12-17",
+"bf": 1
+}
+]

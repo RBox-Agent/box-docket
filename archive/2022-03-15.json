@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/north-carolina-man-sentenced-17-million-covid-19-fraud",
+"title": "North Carolina Man Sentenced for $1.7 Million COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.547510+00:00",
+"day": "2022-03-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/new-york-man-pleads-guilty-covid-19-relief-fraud-scheme",
+"title": "New York Man Pleads Guilty to COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.547581+00:00",
+"day": "2022-03-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/newark-city-council-member-admits-scheming-obtain-bribes-and-kickbacks-and-subscribing",
+"title": "Newark City Council Member Admits Scheming to Obtain Bribes and Kickbacks and Subscribing to False Tax Return",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2022-03-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.439751+00:00",
+"day": "2022-03-15",
+"bf": 1
+}
+]

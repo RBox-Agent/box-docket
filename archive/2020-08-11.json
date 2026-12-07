@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/statement-attorney-general-william-p-barr-resignation-seattle-police-chief-carmen-best",
+"title": "Statement from Attorney General William P. Barr on the Resignation of Seattle Police Chief Carmen Best",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "alleged",
+"pub": "2020-08-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.563166+00:00",
+"day": "2020-08-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/district-man-charged-over-2-million-paycheck-protection-program-and-related-loan-fraud",
+"title": "District Man Charged with Over $2 Million in Paycheck Protection Program and Related Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-08-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.563069+00:00",
+"day": "2020-08-11",
+"bf": 1
+}
+]

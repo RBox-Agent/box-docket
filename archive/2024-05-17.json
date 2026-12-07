@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-san-diego-sheriffs-deputy-charged-civil-rights-violation-fatally-shooting-unarmed-man",
+"title": "Former San Diego Sheriff’s Deputy Charged with Civil Rights Violation for Fatally Shooting Unarmed Man",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-05-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.594274+00:00",
+"day": "2024-05-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/west-roxbury-man-pleads-guilty-fraudulently-obtaining-covid-relief-funds",
+"title": "West Roxbury Man Pleads Guilty to Fraudulently Obtaining COVID-Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-05-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.487446+00:00",
+"day": "2024-05-17",
+"bf": 1
+}
+]

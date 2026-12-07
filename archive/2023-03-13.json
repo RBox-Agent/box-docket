@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/us-customs-and-border-protection-officer-indicted-using-excessive-force-and-obstruction",
+"title": "U.S. Customs and Border Protection Officer Indicted for Using Excessive Force and Obstruction of Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-03-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.338597+00:00",
+"day": "2023-03-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/suburban-chicago-man-indicted-covid-19-testing-fraud-scheme",
+"title": "Suburban Chicago Man Indicted for COVID-19 Testing Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-03-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.338322+00:00",
+"day": "2023-03-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ne/pr/georgia-couple-sentenced-paycheck-protection-program-fraud",
+"title": "Georgia Couple Sentenced for Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-03-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.338657+00:00",
+"day": "2023-03-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/statement-us-attorney-damian-williams-conviction-former-congressman-stephen-buyer",
+"title": "Statement Of U.S. Attorney Damian Williams On The Conviction Of Former Congressman Stephen Buyer For Insider Trading",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2023-03-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.338455+00:00",
+"day": "2023-03-13",
+"bf": 1
+}
+]

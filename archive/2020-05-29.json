@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/department-justice-files-statement-interest-support-businesses-suffering-arbitrary-and",
+"title": "Department of Justice Files Statement of Interest in Support of Businesses Suffering from Arbitrary and Irrational Restrictions of Michigan Governor&#039;s COVID-19 Orders",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "reported",
+"pub": "2020-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.463306+00:00",
+"day": "2020-05-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/georgia-woman-pleads-guilty-covid-19-related-federal-offense-selling-unregistered-pesticides",
+"title": "Georgia Woman Pleads Guilty to COVID-19 Related Federal Offense for Selling Unregistered Pesticides on eBay",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.516773+00:00",
+"day": "2020-05-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/man-indicted-covid-19-related-loan-fraud",
+"title": "Man Indicted for COVID-19 Related Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.463109+00:00",
+"day": "2020-05-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/fayetteville-woman-pleads-guilty-covid-19-related-federal-offense-selling-unregistered",
+"title": "Fayetteville woman pleads guilty to COVID-19 related federal offense for selling unregistered pesticides on eBay",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.516734+00:00",
+"day": "2020-05-29",
+"bf": 1
+}
+]

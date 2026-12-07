@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-puerto-rico-mayor-pleads-guilty-bribery-scheme",
+"title": "Former Puerto Rico Mayor Pleads Guilty to Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-04-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.550500+00:00",
+"day": "2023-04-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndia/pr/felon-who-took-cedar-rapids-police-department-vehicle-and-foot-chase-sentenced-federal",
+"title": "Felon Who Took Cedar Rapids Police Department on Vehicle and Foot Chase Sentenced to Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-04-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.550456+00:00",
+"day": "2023-04-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/former-erie-county-deputy-sheriff-pleads-guilty-using-excessive-force",
+"title": "Former Erie County Deputy Sheriff Pleads Guilty to Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-04-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.550549+00:00",
+"day": "2023-04-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/south-florida-resident-sentenced-prison-covid-19-paycheck-protection-program-fraud",
+"title": "South Florida Resident Sentenced to Prison for COVID-19 Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-04-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.550407+00:00",
+"day": "2023-04-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/all-defendants-plead-guilty-drug-trafficking-covid-fraud-operation-tied-savannah-strip",
+"title": "All defendants plead guilty in drug trafficking, COVID fraud operation tied to Savannah strip clubs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-04-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.430232+00:00",
+"day": "2023-04-12",
+"bf": 1
+}
+]

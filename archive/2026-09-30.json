@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/former-state-official-sentenced-7-years-federal-prison-school-construction-extortion-and",
+"title": "Former State Official Sentenced to 7 Years in Federal Prison for School Construction Extortion and Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-09-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.487996+00:00",
+"day": "2026-09-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/three-fraudsters-sentenced-combined-235-months-federal-prison-16m-student-loan-ppp",
+"title": "Three Fraudsters Sentenced to Combined 235 Months in Federal Prison for $16M Student Loan, PPP Fraud Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-09-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.488035+00:00",
+"day": "2026-09-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/former-new-york-city-police-department-sergeant-pleads-guilty-impersonating-ice",
+"title": "Former New York City Police Department Sergeant Pleads Guilty to Impersonating ICE Official",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-09-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.487942+00:00",
+"day": "2026-09-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/homeowners-associations-and-private-club-pay-over-26m-resolve-allegations-fraudulently",
+"title": "Homeowners’ associations and private club pay over $2.6M to resolve allegations of fraudulently obtaining pandemic-era loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-09-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.487889+00:00",
+"day": "2026-09-30",
+"bf": 1
+}
+]

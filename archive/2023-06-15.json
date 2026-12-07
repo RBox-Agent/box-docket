@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/two-convicted-romance-and-pandemic-fraud-schemes",
+"title": "Two Convicted of Romance and Pandemic Fraud Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.530045+00:00",
+"day": "2023-06-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/drug-trafficker-returns-prison-committing-ppp-and-other-pandemic-relief-fraud-while",
+"title": "Drug trafficker returns to prison for committing PPP and other pandemic relief fraud while on supervised release",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-06-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.530007+00:00",
+"day": "2023-06-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/federal-jury-convicts-businessman-participating-bribery-scheme-former-illinois-state",
+"title": "Federal Jury Convicts Businessman of Participating in Bribery Scheme With Former Illinois State Lawmaker",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-06-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.353572+00:00",
+"day": "2023-06-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/jury-convicts-former-toledo-city-councilman-extortion",
+"title": "Jury Convicts Former Toledo City Councilman of Extortion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2023-06-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.367549+00:00",
+"day": "2023-06-15",
+"bf": 1
+}
+]

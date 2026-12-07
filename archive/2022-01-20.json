@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edky/pr/former-greenup-county-sheriff-indicted-fraudulent-use-law-enforcement-funding",
+"title": "Former Greenup County Sheriff Indicted for Fraudulent Use of Law Enforcement Funding",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-01-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.437702+00:00",
+"day": "2022-01-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/appeals-court-affirms-conviction-sentence-former-newark-police-officer",
+"title": "Appeals Court Affirms Conviction, Sentence, of Former Newark Police Officer",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2022-01-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.437630+00:00",
+"day": "2022-01-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/smuggler-led-police-chase-sentenced-significant-prison-term",
+"title": "Smuggler that led police on chase sentenced to significant prison term",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-01-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.437505+00:00",
+"day": "2022-01-20",
+"bf": 1
+}
+]

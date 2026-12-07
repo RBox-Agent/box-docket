@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-kentucky-sheriffs-deputy-sentenced-abusing-arrestees",
+"title": "Former Kentucky Sheriff’s Deputy Sentenced for Abusing Arrestees",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-06-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.431892+00:00",
+"day": "2024-06-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/two-virginia-prisoners-sentenced-pandemic-unemployment-scam",
+"title": "Two Virginia prisoners sentenced for pandemic unemployment scam",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.378023+00:00",
+"day": "2024-06-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-police-officer-sentenced-overtime-fraud-scheme",
+"title": "Former Boston Police Officer Sentenced for Overtime Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-06-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.377976+00:00",
+"day": "2024-06-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/haverhill-man-indicted-allegedly-filing-fraudulent-pandemic-unemployment-assistance",
+"title": "Haverhill Man Indicted for Allegedly Filing Fraudulent Pandemic Unemployment Assistance Claim for Brazilian Resident",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-06-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.431847+00:00",
+"day": "2024-06-20",
+"bf": 1
+}
+]

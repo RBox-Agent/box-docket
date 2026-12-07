@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/grady-county-oklahoma-jail-officer-pleads-guilty-using-excessive-force",
+"title": "Grady County, Oklahoma Jail Officer Pleads Guilty to Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-01-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.539402+00:00",
+"day": "2022-01-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/detroit-city-councilman-andre-spivey-sentenced-prison-bribery-conspiracy",
+"title": "Detroit City Councilman Andre Spivey Sentenced To Prison For Bribery Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-01-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.539218+00:00",
+"day": "2022-01-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/philadelphia-man-charged-stealing-nearly-200000-ppp-funds",
+"title": "Philadelphia Man Charged with Stealing Nearly $200,000 in PPP Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-01-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.539502+00:00",
+"day": "2022-01-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/needham-police-officer-and-two-others-arrested-insider-trading-scheme",
+"title": "Needham Police Officer and Two Others Arrested for Insider Trading Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-01-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.539294+00:00",
+"day": "2022-01-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/former-bureau-prisons-chaplain-sentenced-bribery",
+"title": "Former Bureau Of Prisons Chaplain Sentenced For Bribery",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-01-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.539443+00:00",
+"day": "2022-01-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/defendant-charged-19-million-covid-19-fraud-scheme",
+"title": "Defendant Charged In $1.9 Million Covid-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-01-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.539350+00:00",
+"day": "2022-01-19",
+"bf": 1
+}
+]

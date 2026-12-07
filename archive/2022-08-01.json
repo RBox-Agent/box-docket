@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/former-louisiana-state-senator-and-chair-state-political-party-pleads-guilty-role",
+"title": "Former Louisiana State Senator and Chair of a State Political Party Pleads Guilty for Role in Nearly Seven-Year Scheme to Defraud Campaign Entity, Donors, And Political Party Organization",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2022-08-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.356171+00:00",
+"day": "2022-08-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edwa/pr/department-justice-awards-480000-spokane-county-sheriff-s-office-rapid-dna-testing",
+"title": "Department of Justice Awards $480,000 to Spokane County Sheriff’s Office for Rapid DNA Testing",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2022-08-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.396764+00:00",
+"day": "2022-08-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/tampa-man-sentenced-over-5-years-conspiracy-commit-access-device-fraud-and-aggravated",
+"title": "Tampa Man Sentenced To Over 5 Years For Conspiracy To Commit Access Device Fraud And Aggravated Identity Theft Related To COVID Unemployment Insurance Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.356067+00:00",
+"day": "2022-08-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/former-greene-county-commissioner-revenue-sentenced-federal-witness-tampering-charge",
+"title": "Former Greene County Commissioner of Revenue Sentenced on Federal Witness Tampering Charge",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.396802+00:00",
+"day": "2022-08-01",
+"bf": 1
+}
+]

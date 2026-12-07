@@ -1,0 +1,86 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/west-haven-city-employee-charged-covid-relief-funds-fraud-scheme",
+"title": "West Haven City Employee Charged in COVID Relief Funds Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.416373+00:00",
+"day": "2021-11-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-police-officer-pleads-guilty-overtime-fraud-scheme-2",
+"title": "Former Boston Police Officer Pleads Guilty to Overtime Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.416553+00:00",
+"day": "2021-11-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/lawrence-woman-sentenced-prison-identity-theft-and-unemployment-fraud-related-covid-19",
+"title": "Lawrence Woman Sentenced to Prison for Identity Theft and Unemployment Fraud Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.416628+00:00",
+"day": "2021-11-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/rhode-island-man-arrested-unemployment-fraud-scheme-related-covid-19-pandemic",
+"title": "Rhode Island Man Arrested for Unemployment Fraud Scheme Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.581482+00:00",
+"day": "2021-11-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/monroe-county-man-charged-450000-covid-relief-fraud",
+"title": "Monroe County Man Charged With $450,000 In Covid-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.416425+00:00",
+"day": "2021-11-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/portland-man-pleads-guilty-fraud-charges-after-stealing-covid-relief-funds",
+"title": "Portland Man Pleads Guilty to Fraud Charges After Stealing Covid-Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.581533+00:00",
+"day": "2021-11-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/former-correction-officer-charged-using-excessive-force-against-inmate-green-haven",
+"title": "Former Correction Officer Charged With Using Excessive Force Against Inmate At Green Haven Correctional Facility",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.416511+00:00",
+"day": "2021-11-04",
+"bf": 1
+}
+]

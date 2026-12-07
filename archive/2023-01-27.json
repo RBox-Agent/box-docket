@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/new-york-woman-sentenced-92-million-covid-19-relief-fraud",
+"title": "New York Woman Sentenced for $9.2 Million COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-01-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.407631+00:00",
+"day": "2023-01-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/maryland-felon-sentenced-18-months-federal-prison-fraudulently-obtaining-more-419000",
+"title": "Maryland Felon Sentenced to 18 Months in Federal Prison for Fraudulently Obtaining More Than $419,000 in COVID-19 CARES Act Loans While on Probation for a Previous Federal Conviction",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-01-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.407686+00:00",
+"day": "2023-01-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdky/pr/former-louisville-kentucky-department-corrections-officer-sentenced-36-months-prison",
+"title": "Former Louisville, Kentucky Department of Corrections Officer Sentenced to 36 Months in Prison for Violent Assault on Pretrial Detainee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-01-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.460989+00:00",
+"day": "2023-01-27",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/us-attorneys-office-concludes-investigation-armed-individual-fatally-shot-police-0",
+"title": "U.S. Attorney’s Office Concludes Investigation Into An Armed Individual Fatally Shot By Police",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2025-05-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470711+00:00",
+"day": "2025-05-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/former-picc-correctional-officer-and-two-co-conspirators-plead-guilty-scheme-smuggle",
+"title": "Former PICC Correctional Officer and Two Co-Conspirators Plead Guilty to Scheme to Smuggle Contraband Into the Prison Facility",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-05-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470812+00:00",
+"day": "2025-05-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-massachusetts-state-police-sergeant-convicted-bribery-and-extortion-conspiracy",
+"title": "Former Massachusetts State Police Sergeant Convicted of Bribery and Extortion Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-05-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470645+00:00",
+"day": "2025-05-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/lakeland-man-sentenced-federal-prison-370000-covid-relief-fraud-scheme",
+"title": "Lakeland Man Sentenced To Federal Prison For $370,000 COVID Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-05-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470594+00:00",
+"day": "2025-05-02",
+"bf": 1
+}
+]

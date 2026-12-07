@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/former-norfolk-sheriff-sentenced-public-corruption",
+"title": "Former Norfolk Sheriff Sentenced for Public Corruption",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-05-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.544394+00:00",
+"day": "2022-05-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/maryland-man-sentenced-over-seven-years-federal-prison-covid-19-unemployment-insurance",
+"title": "Maryland Man Sentenced to Over Seven Years in Federal Prison for Covid-19, Unemployment, Insurance, and Aggravated Identity Theft Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-05-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.484482+00:00",
+"day": "2022-05-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/mifflintown-woman-charged-possessing-fake-covid-19-vaccine-card",
+"title": "Mifflintown Woman Charged With Possessing Fake Covid-19 Vaccine Card",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-05-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.359840+00:00",
+"day": "2022-05-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-georgia-insurance-commissioner-john-oxendine-charged-health-care-fraud-and-money",
+"title": "Former Georgia Insurance Commissioner John Oxendine charged with health care fraud and money laundering scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-05-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.359933+00:00",
+"day": "2022-05-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/current-and-former-dea-agents-indicted-bribery-scheme",
+"title": "Current And Former DEA Agents Indicted For Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-05-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.359987+00:00",
+"day": "2022-05-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/former-seattle-resident-indicted-bank-fraud-allegedly-stealing-more-500000-paycheck",
+"title": "Former Seattle resident indicted for bank fraud for allegedly stealing more than $500,000 from Paycheck Protection Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-05-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.484438+00:00",
+"day": "2022-05-20",
+"bf": 1
+}
+]

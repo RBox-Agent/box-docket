@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-announces-investigation-city-lexington-mississippi-and-lexington-police",
+"title": "Justice Department Announces Investigation of the City of Lexington, Mississippi, and the Lexington Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2023-11-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.447380+00:00",
+"day": "2023-11-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-wayne-county-employee-sentenced-32-months-prison-defrauding-county-out-over-23",
+"title": "FORMER WAYNE COUNTY EMPLOYEE SENTENCED TO 32 MONTHS IN PRISON FOR DEFRAUDING COUNTY OUT OF OVER $2.3 MILLION IN TAXPAYER FUNDS",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-11-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.447449+00:00",
+"day": "2023-11-08",
+"bf": 1
+}
+]

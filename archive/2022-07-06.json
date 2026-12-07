@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-texas-chief-deputy-pleads-guilty-federal-civil-rights-offense-assaulting-detainee",
+"title": "Former Texas Chief Deputy Pleads Guilty to Federal Civil Rights Offense for Assaulting Detainee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-07-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.532569+00:00",
+"day": "2022-07-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/six-defendants-arrested-federal-grand-jury-indictment-alleging-they-fraudulently",
+"title": "Six Defendants Arrested on Federal Grand Jury Indictment Alleging They Fraudulently Obtained $2 Million in COVID-19 Jobless Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-07-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.532503+00:00",
+"day": "2022-07-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ct/pr/statement-us-attorney-vanessa-roberts-avery-injuries-suffered-richard-randy-cox-while-new",
+"title": "Statement of U.S. Attorney Vanessa Roberts Avery on the injuries suffered by Richard “Randy” Cox while in New Haven Police custody on June 19, 2022",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2022-07-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.532384+00:00",
+"day": "2022-07-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/wellsboro-man-charged-covid-relief-fraud",
+"title": "Wellsboro Man Charged With Covid-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-07-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.553548+00:00",
+"day": "2022-07-06",
+"bf": 1
+}
+]

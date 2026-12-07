@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-former-federal-correctional-officers-plead-guilty-bribery-and-smuggling-contraband-scheme",
+"title": "Two Former Federal Correctional Officers Plead Guilty to Bribery and Smuggling Contraband Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.339807+00:00",
+"day": "2022-01-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdky/pr/paducah-man-sentenced-12-months-prison-cares-act-fraud",
+"title": "Paducah Man Sentenced to 12 Months in Prison for Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.374137+00:00",
+"day": "2022-01-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/indian-trail-man-sentenced-30-months-prison-scheme-defraud-covid-19-unemployment",
+"title": "Indian Trail Man Is Sentenced To 30 Months In Prison For Scheme To Defraud COVID-19 Unemployment Insurance Benefit Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.374092+00:00",
+"day": "2022-01-28",
+"bf": 1
+}
+]

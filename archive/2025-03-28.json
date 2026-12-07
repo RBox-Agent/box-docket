@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-deputy-director-district-office-neighborhood-and-safety-engagement-pleads-guilty",
+"title": "Former Deputy Director at District Office of Neighborhood and Safety Engagement Pleads Guilty to Bribery",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-03-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.555054+00:00",
+"day": "2025-03-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-mayor-les-irois-haiti-convicted-visa-fraud",
+"title": "Former Mayor of Les Irois, Haiti Convicted of Visa Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-03-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.461164+00:00",
+"day": "2025-03-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndfl/pr/government-receives-100000-resolve-fraudulent-paycheck-protection-program-loan",
+"title": "GOVERNMENT RECEIVES $100,000 TO RESOLVE FRAUDULENT PAYCHECK PROTECTION PROGRAM LOAN",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-03-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.554883+00:00",
+"day": "2025-03-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/ohio-man-found-guilty-using-his-tax-prep-clients-identities-defraud-federal-government",
+"title": "Ohio Man Found Guilty of Using His Tax Prep Clients’ Identities to Defraud the Federal Government of Pandemic Funding",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-03-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.554976+00:00",
+"day": "2025-03-28",
+"bf": 1
+}
+]

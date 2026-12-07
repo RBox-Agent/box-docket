@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/georgia-man-convicted-16m-covid-19-unemployment-fraud",
+"title": "Georgia Man Convicted for $16M COVID-19 Unemployment Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-08-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.478223+00:00",
+"day": "2025-08-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edky/pr/michigan-man-pleads-guilty-covid-19-fraud",
+"title": "Michigan Man Pleads Guilty to COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-08-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.478281+00:00",
+"day": "2025-08-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/nonprofit-agrees-pay-1-million-resolve-allegations-ppp-loan-fraud",
+"title": "Nonprofit Agrees to Pay $1 Million to Resolve Allegations of PPP Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-08-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.463903+00:00",
+"day": "2025-08-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/small-business-owners-charged-fraudulent-pandemic-loan-application-scheme",
+"title": "Small business owners charged in fraudulent pandemic loan application scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-08-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.463965+00:00",
+"day": "2025-08-15",
+"bf": 1
+}
+]

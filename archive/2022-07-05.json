@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edny/pr/brooklyn-man-sentenced-72-months-prison-19-million-paycheck-protection-program-fraud",
+"title": "Brooklyn Man Sentenced to 72 Months in Prison for $1.9 Million Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-07-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.415032+00:00",
+"day": "2022-07-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/charlotte-woman-pleads-guilty-covid-19-unemployment-benefits-fraud",
+"title": "Charlotte Woman Pleads Guilty To COVID-19 Unemployment Benefits Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-07-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.415086+00:00",
+"day": "2022-07-05",
+"bf": 1
+}
+]

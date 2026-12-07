@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/us-attorneys-office-concludes-investigation-fatal-police-pursuit-james-herndon",
+"title": "U.S. Attorney’s Office Concludes Investigation Into Fatal Police Pursuit of James Herndon",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2024-01-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.587698+00:00",
+"day": "2024-01-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndok/pr/woman-sentenced-gambling-away-pandemic-and-economic-crisis-loan",
+"title": "Woman Sentenced for Gambling Away Pandemic and Economic Crisis Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.587631+00:00",
+"day": "2024-01-23",
+"bf": 1
+}
+]

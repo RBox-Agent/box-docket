@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/west-haven-man-guilty-role-scheme-steal-citys-covid-19-relief-funds",
+"title": "West Haven Man Guilty of Role in Scheme to Steal City&#039;s COVID-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2022-12-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.384518+00:00",
+"day": "2022-12-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/fresno-woman-pleads-guilty-over-300000-pandemic-relief-fraud",
+"title": "Fresno Woman Pleads Guilty to Over $300,000 in Pandemic Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-12-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.591332+00:00",
+"day": "2022-12-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/indianapolis-woman-sentenced-falsely-seeking-covid-19-relief-loans-non-existent",
+"title": "Indianapolis Woman Sentenced for Falsely Seeking COVID 19 Relief Loans for Non-Existent Businesses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-12-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.591400+00:00",
+"day": "2022-12-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/brooklyn-woman-pleads-guilty-covid-19-fraud-scheme-and-separate-fraud-against-nycha",
+"title": "Brooklyn Woman Pleads Guilty To COVID-19 Fraud Scheme And To Separate Fraud Against NYCHA",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-12-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.384412+00:00",
+"day": "2022-12-02",
+"bf": 1
+}
+]

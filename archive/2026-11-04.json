@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-city-official-pleads-guilty-pandemic-fraud",
+"title": "Former Boston City Official Pleads Guilty to Pandemic Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.536867+00:00",
+"day": "2026-11-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nm/pr/former-bcso-officer-indicted-federal-dwi-corruption-investigation",
+"title": "Former BCSO Officer Indicted in Federal DWI Corruption Investigation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.388299+00:00",
+"day": "2026-11-04",
+"bf": 1
+}
+]

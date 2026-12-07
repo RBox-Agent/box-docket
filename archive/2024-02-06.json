@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/san-diego-restaurant-owner-charged-tax-and-covid-relief-fraud-schemes",
+"title": "San Diego Restaurant Owner Charged with Tax and COVID-Relief Fraud Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-02-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.499128+00:00",
+"day": "2024-02-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sd/pr/statement-us-attorney-alison-ramsdell-tragic-death-moody-county-chief-deputy-sheriff-ken",
+"title": "Statement of U.S. Attorney Alison Ramsdell on the Tragic Death of Moody County Chief Deputy Sheriff Ken Prorok",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2024-02-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.517137+00:00",
+"day": "2024-02-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/father-and-daughter-convicted-financial-fraud-related-pandemic-relief-funds-public",
+"title": "Father and daughter convicted of financial fraud related to pandemic relief funds, public housing",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-02-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.499188+00:00",
+"day": "2024-02-06",
+"bf": 1
+}
+]

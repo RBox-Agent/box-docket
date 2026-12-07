@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ks/pr/missouri-woman-pleads-guilty-ppp-loan-fraud",
+"title": "Missouri woman pleads guilty in PPP Loan fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-10-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.405796+00:00",
+"day": "2024-10-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/former-louisiana-sheriffs-deputy-sentenced-civil-rights-violation-using-excessive",
+"title": "Former Louisiana Sheriff’s Deputy Sentenced for Civil Rights Violation for Using Excessive Force Against Detainee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-10-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.405759+00:00",
+"day": "2024-10-16",
+"bf": 1
+}
+]

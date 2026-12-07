@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/two-former-bureau-prisons-officials-plead-guilty-bribery-scheme-federal-prison",
+"title": "Two Former Bureau of Prisons Officials Plead Guilty to Bribery Scheme at Federal Prison in Petersburg",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-02-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.385110+00:00",
+"day": "2021-02-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndia/pr/minnesota-man-pleads-guilty-defrauding-united-states-paycheck-protection-program-scheme",
+"title": "Minnesota Man Pleads Guilty to Defrauding the United States in Paycheck Protection Program Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-02-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.385169+00:00",
+"day": "2021-02-16",
+"bf": 1
+}
+]

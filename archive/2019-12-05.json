@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-texas-correctional-officer-pleads-guilty-civil-rights-offense-assaulting-inmate",
+"title": "Former Texas Correctional Officer Pleads Guilty to Civil Rights Offense for Assaulting Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2019-12-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.428818+00:00",
+"day": "2019-12-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtx/pr/former-beaumont-correctional-officer-pleads-guilty-civil-rights-offense-assaulting",
+"title": "FORMER BEAUMONT CORRECTIONAL OFFICER PLEADS GUILTY TO CIVIL RIGHTS OFFENSE FOR ASSAULTING INMATE",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2019-12-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.428878+00:00",
+"day": "2019-12-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/corrupt-terre-haute-federal-correctional-officer-sentenced-30-months-federal-prison",
+"title": "Corrupt Terre Haute Federal Correctional Officer Sentenced to 30 Months in Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2019-12-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.428912+00:00",
+"day": "2019-12-05",
+"bf": 1
+}
+]

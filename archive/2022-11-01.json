@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/former-west-haven-employee-and-state-representative-admits-stealing-covid-relief-and",
+"title": "Former West Haven Employee and State Representative Admits Stealing COVID Relief and Other City Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "reported",
+"pub": "2022-11-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.353818+00:00",
+"day": "2022-11-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/former-maryland-heights-police-officer-sentenced-4-years-prison",
+"title": "Former Maryland Heights Police Officer Sentenced to 4 Years in Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-11-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.472914+00:00",
+"day": "2022-11-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/four-defendants-charged-multi-million-dollar-national-coronavirus-fraud-ring",
+"title": "Four Defendants Charged in Multi-Million Dollar National Coronavirus Fraud Ring",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-11-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.472871+00:00",
+"day": "2022-11-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/restauranteur-pleads-guilty-large-scale-covid-19-pandemic-loan-fraud-and-interstate",
+"title": "Restaurateur Pleads Guilty To Large-Scale COVID-19 Pandemic Loan Fraud And Interstate Threats",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-11-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.353879+00:00",
+"day": "2022-11-01",
+"bf": 1
+}
+]

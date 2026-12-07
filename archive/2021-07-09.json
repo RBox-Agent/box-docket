@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/california-man-arrested-36-million-ppp-and-eidl-loan-fraud",
+"title": "California Man Arrested for $3.6 Million PPP and EIDL Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-07-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.577907+00:00",
+"day": "2021-07-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/orange-county-man-charged-scheming-defraud-buyers-medical-grade-gloves-during-covid-19",
+"title": "Orange County Man Charged with Scheming to Defraud Buyers of Medical-Grade Gloves During COVID-19 Pandemic-Related Shortage",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-07-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.577987+00:00",
+"day": "2021-07-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndca/pr/california-man-arrested-36-million-paycheck-protection-program-and-economic-injury",
+"title": "California Man Arrested For $3.6 Million Paycheck Protection Program And Economic Injury Disaster Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-07-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.577849+00:00",
+"day": "2021-07-09",
+"bf": 1
+}
+]

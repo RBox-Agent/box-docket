@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/former-missouri-police-officer-sentenced-10-years-prison-assaulting-handcuffed-man",
+"title": "Former Missouri Police Officer Sentenced to 10 Years in Prison for Assaulting Handcuffed Man",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-07-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.542583+00:00",
+"day": "2026-07-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/settlement-agreement-reached-east-hampton-housing-authority-resolve-civil-rights",
+"title": "Settlement Agreement Reached With East Hampton Housing Authority to Resolve Civil Rights Lawsuit Alleging Failure to Reasonably Accommodate a Minor Tenant Requiring Use of an Assistance Animal",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2026-07-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.570931+00:00",
+"day": "2026-07-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/additional-west-virginia-correctional-officer-pleads-guilty-conspiracy-against-inmates",
+"title": "Additional West Virginia Correctional Officer Pleads Guilty to Conspiracy Against Inmates’ Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-07-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.484962+00:00",
+"day": "2026-07-23",
+"bf": 1
+}
+]

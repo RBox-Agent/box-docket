@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/franklin-county-woman-sentenced-two-more-years-prison-committing-pandemic-loan-fraud",
+"title": "Franklin County Woman Sentenced to Two More Years in Prison for Committing Pandemic Loan Fraud After $727,000 Embezzlement",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-01-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.525028+00:00",
+"day": "2023-01-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/queens-man-sentenced-39-months-pandemic-related-fraud",
+"title": "Queens Man Sentenced to 39 Months for Pandemic-Related Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-01-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.525069+00:00",
+"day": "2023-01-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/bronx-man-sentenced-40-months-connection-covid-19-related-tax-and-unemployment-fraud",
+"title": "Bronx Man Sentenced To 40 Months In Connection With COVID-19-Related Tax And Unemployment Fraud Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-01-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.525129+00:00",
+"day": "2023-01-04",
+"bf": 1
+}
+]

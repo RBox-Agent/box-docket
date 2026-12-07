@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/texas-man-sentenced-24-million-covid-19-relief-fraud-scheme",
+"title": "Texas Man Sentenced for $24 Million COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-07-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.410580+00:00",
+"day": "2021-07-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ct/pr/bridgeport-city-council-member-charged-vote-theft-conspiracy",
+"title": "Bridgeport City Council Member Charged in Vote Theft Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-07-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.361517+00:00",
+"day": "2021-07-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/virginia-inmate-pleads-guilty-involvement-pandemic-unemployment-benefits-scheme",
+"title": "Virginia Inmate Pleads Guilty to Involvement in Pandemic Unemployment Benefits Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-07-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.410537+00:00",
+"day": "2021-07-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/miami-woman-indicted-wire-fraud-and-identity-theft-related-covid-19-pandemic",
+"title": "Miami Woman Indicted for Wire Fraud and Identity Theft Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-07-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.410485+00:00",
+"day": "2021-07-28",
+"bf": 1
+}
+]

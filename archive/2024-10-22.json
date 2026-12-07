@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/orange-county-supervisor-agrees-plead-guilty-bribery-conspiracy-involving-10-million",
+"title": "Orange County Supervisor Agrees to Plead Guilty to Bribery Conspiracy Involving $10 Million in COVID Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-10-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.492997+00:00",
+"day": "2024-10-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-taylor-mayor-sentenced-nearly-6-years-prison-bribery-conspiracy",
+"title": "Former Taylor Mayor Sentenced to Nearly 6 Years in Prison for Bribery Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-10-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.379957+00:00",
+"day": "2024-10-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/jacksonville-woman-indicted-credit-scheme-and-covid-relief-fraud-involving-paycheck",
+"title": "Jacksonville Woman Indicted For Credit Scheme And COVID Relief Fraud Involving The Paycheck Protection Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-10-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.380039+00:00",
+"day": "2024-10-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/former-correctional-officers-sentenced-three-years-federal-prison-using-inmates-stolen",
+"title": "Former Correctional Officers Sentenced to Three Years in Federal Prison for Using Inmates’ Stolen Identities in International Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-10-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.492916+00:00",
+"day": "2024-10-22",
+"bf": 1
+}
+]

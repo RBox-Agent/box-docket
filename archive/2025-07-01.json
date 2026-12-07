@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-md/pr/virginia-man-sentenced-federal-prison-covid-19-pandemic-unemployment-insurance-benefits",
+"title": "Virginia Man Sentenced to Federal Prison for COVID-19 Pandemic Unemployment Insurance Benefits Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.431978+00:00",
+"day": "2025-07-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/doctor-arrested-multimillion-dollar-covid-19-insurance-scheme",
+"title": "Doctor Arrested For Multimillion-Dollar COVID-19 Insurance Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.569764+00:00",
+"day": "2025-07-01",
+"bf": 1
+}
+]

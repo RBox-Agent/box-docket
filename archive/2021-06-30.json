@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/mississippi-prison-s-deputy-warden-charged-civil-rights-offense-beating-inmate",
+"title": "Mississippi Prison’s Deputy Warden Charged with Civil Rights Offense for Beating Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-06-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.357009+00:00",
+"day": "2021-06-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdpa/pr/burgettstown-man-sentenced-prison-conspiring-receive-pandemic-unemployment-assistance",
+"title": "Burgettstown Man Sentenced to Prison for Conspiring to Receive Pandemic Unemployment Assistance Benefits while Incarcerated and Ineligible",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-06-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.574152+00:00",
+"day": "2021-06-30",
+"bf": 1
+}
+]

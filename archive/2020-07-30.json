@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/three-tribal-officials-charged-bribery-scheme",
+"title": "Three Tribal Officials Charged in Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-07-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.592941+00:00",
+"day": "2020-07-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/los-angeles-city-councilman-jose-huizar-charged-34-count-indictment-alleging-wide",
+"title": "Los Angeles City Councilman Jose Huizar Charged in 34-Count Indictment Alleging Wide-Ranging Political Corruption",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-07-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.593017+00:00",
+"day": "2020-07-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndia/pr/schaller-man-charged-covid-19-related-mail-fraud",
+"title": "Schaller Man Charged with COVID-19 Related Mail Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-07-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.592896+00:00",
+"day": "2020-07-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/federal-grand-jury-indicts-ohio-house-speaker-enterprise-federal-public-corruption",
+"title": "Federal grand jury indicts Ohio House Speaker enterprise in federal public corruption racketeering conspiracy involving $60 million",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-07-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.424890+00:00",
+"day": "2020-07-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/disaster-and-pandemic-scams-target-texas-residents",
+"title": "Disaster and pandemic scams target Texas residents",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-07-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.424959+00:00",
+"day": "2020-07-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/federal-grand-jury-returns-indictment-charging-tennessee-state-senator-katrina-robinson",
+"title": "Federal Grand Jury Returns Indictment Charging Tennessee State Senator Katrina Robinson for Theft and Embezzlement Involving Government Programs and Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-07-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.425027+00:00",
+"day": "2020-07-30",
+"bf": 1
+}
+]

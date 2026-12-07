@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ak/pr/chickaloon-man-sentenced-prison-covid-19-fraud-conspiracy",
+"title": "Chickaloon man sentenced to prison for COVID-19 fraud conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-06-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.594932+00:00",
+"day": "2026-06-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/missouri-man-admits-284000-pandemic-rental-assistance-fraud",
+"title": "Missouri Man Admits $284,000 Pandemic Rental Assistance Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-06-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.465918+00:00",
+"day": "2026-06-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-hapeville-police-officer-sentenced-federal-prison-tasing-handcuffed-detainee",
+"title": "Former Hapeville Police Officer Sentenced to Federal Prison for Tasing Handcuffed Detainee and Obstructing Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-06-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.465839+00:00",
+"day": "2026-06-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/former-anson-texas-city-manager-convicted-attempted-enticement-minor",
+"title": "Former Anson, Texas City Manager Convicted of Attempted Enticement of a Minor",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-06-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.465794+00:00",
+"day": "2026-06-10",
+"bf": 1
+}
+]

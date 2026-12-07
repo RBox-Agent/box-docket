@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/menifee-woman-pleads-guilty-federal-criminal-charge-fraudulently-obtaining-over-500000",
+"title": "Menifee Woman Pleads Guilty to Federal Criminal Charge for Fraudulently Obtaining Over $500,000 in COVID-19 Jobless Relief",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.368366+00:00",
+"day": "2020-12-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdar/pr/three-northwest-arkansas-plead-guilty-making-false-statements-obtain-coronavirus-relief",
+"title": "Three From Northwest Arkansas Plead Guilty To Making False Statements To Obtain Coronavirus Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.368451+00:00",
+"day": "2020-12-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/charlotte-man-charged-covid-19-relief-loan-fraud",
+"title": "Charlotte Man Is Charged For COVID-19 Relief Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.362117+00:00",
+"day": "2020-12-16",
+"bf": 1
+}
+]

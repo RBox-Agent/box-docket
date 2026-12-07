@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-sdny/pr/bridgeport-police-chief-and-personnel-director-plead-guilty-rigging-city-s-police-chief",
+"title": "Bridgeport Police Chief And Personnel Director Plead Guilty To Rigging City’s Police Chief Search",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.377245+00:00",
+"day": "2020-10-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwi/pr/madison-man-pleads-guilty-cares-act-fraud-access-device-fraud",
+"title": "Madison Man Pleads Guilty to CARES Act Fraud &amp; Access Device Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.377169+00:00",
+"day": "2020-10-05",
+"bf": 1
+}
+]

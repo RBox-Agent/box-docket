@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-metropolitan-police-officer-convicted-federal-civil-rights-violations",
+"title": "Former Metropolitan Police Officer Convicted of Federal Civil Rights Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-05-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.557423+00:00",
+"day": "2023-05-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/maryland-resident-pleads-guilty-conspiracy-commit-wire-fraud-after-preparing-and",
+"title": "Maryland Resident Pleads Guilty to Conspiracy to Commit Wire Fraud After Preparing and Submitting Fraudulent Applications for Cares Act Financial Assistance",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-05-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.514057+00:00",
+"day": "2023-05-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/woman-accused-104000-pandemic-loan-fraud",
+"title": "Woman Accused of $104,000 Pandemic Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-05-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.557352+00:00",
+"day": "2023-05-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-hudson-county-sheriffs-officer-admits-role-conspiracy-make-false-statements",
+"title": "Former Hudson County Sheriff’s Officer Admits Role in Conspiracy to Make False Statements in Connection with Fraudulent Short Sale",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2023-05-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.514210+00:00",
+"day": "2023-05-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/six-individuals-indicted-and-arrested-pandemic-unemployment-assistance-pua-fraud-and",
+"title": "Six Individuals Indicted and Arrested for Pandemic Unemployment Assistance (PUA) Fraud and the Misuse of Social Security Numbers",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-05-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.513933+00:00",
+"day": "2023-05-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/miami-church-pastor-sentenced-48-months-federal-prison-defrauding-paycheck-protection",
+"title": "Miami Church Pastor Sentenced to 48 Months in Federal Prison for Defrauding Paycheck Protection Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-05-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.513971+00:00",
+"day": "2023-05-23",
+"bf": 1
+}
+]

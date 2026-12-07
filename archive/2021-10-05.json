@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-tennessee-supervisory-corrections-officer-indicted-civil-rights-violations-and",
+"title": "Former Tennessee Supervisory Corrections Officer Indicted for Civil Rights Violations and Obstruction of Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.445422+00:00",
+"day": "2021-10-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/former-west-hazleton-police-chief-sentenced-two-months-imprisonment-civil-rights",
+"title": "Former West Hazleton Police Chief Sentenced To Two Months’ Imprisonment For Civil Rights Violation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.445218+00:00",
+"day": "2021-10-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdtn/pr/former-trousdale-turner-supervisory-corrections-officer-indicted-civil-rights",
+"title": "Former Trousdale Turner Supervisory Corrections Officer Indicted For Civil Rights Violations And Obstruction Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.445327+00:00",
+"day": "2021-10-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/four-defendants-charged-covid-19-fraud-scheme",
+"title": "Four Defendants Charged With COVID-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.445159+00:00",
+"day": "2021-10-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdpa/pr/inmate-sentenced-six-months-imprisonment-conspiring-obtain-pandemic-unemployment",
+"title": "Inmate Sentenced to Six Months’ Imprisonment for Conspiring to Obtain Pandemic Unemployment Assistance Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.445497+00:00",
+"day": "2021-10-05",
+"bf": 1
+}
+]

@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-tennessee-law-enforcement-officers-charged-federal-civil-rights-and-obstruction-offenses",
+"title": "Two Tennessee Law Enforcement Officers Charged with Federal Civil Rights and Obstruction Offenses in Excessive Force Case",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-07-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.447797+00:00",
+"day": "2023-07-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdtn/pr/two-lawrence-county-sheriffs-deputies-charged-civil-rights-obstruction-violations",
+"title": "Two Lawrence County Sheriff&#039;s Deputies Charged With Civil Rights &amp; Obstruction Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-07-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.515232+00:00",
+"day": "2023-07-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/former-correctional-officer-sentenced-43-months-prison-bribery-scheme-and-attempting",
+"title": "Former Correctional Officer Sentenced To 43 Months In Prison For Bribery Scheme And Attempting To Assault Inmate He Suspected Of Cooperating With The Government",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-07-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.447888+00:00",
+"day": "2023-07-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/jury-convicts-cincinnati-woman-crimes-related-covid-19-relief-fraud",
+"title": "Jury convicts Cincinnati woman of crimes related to COVID-19 relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-07-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.515352+00:00",
+"day": "2023-07-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/charlotte-woman-pleads-guilty-federal-charges-15-million-covid-19-fraud-scheme",
+"title": "Charlotte Woman Pleads Guilty To Federal Charges For $1.5 Million COVID-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-07-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.447732+00:00",
+"day": "2023-07-25",
+"bf": 1
+}
+]

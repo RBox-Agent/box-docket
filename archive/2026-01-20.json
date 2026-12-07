@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-state-employee-sentenced-providing-k2-laced-papers-federal-prison-inmate",
+"title": "Former State Employee Sentenced for Providing K2-Laced Papers to a Federal Prison Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.565375+00:00",
+"day": "2026-01-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/maryland-cousins-indicted-tax-return-and-cares-act-unemployment-insurance-fraud-charges",
+"title": "Maryland Cousins Indicted on Tax Return and Cares Act Unemployment Insurance Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-01-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.565189+00:00",
+"day": "2026-01-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndms/pr/school-superintendents-plead-guilty-embezzlement",
+"title": "School Superintendents Plead Guilty to Embezzlement",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-01-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.369336+00:00",
+"day": "2026-01-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/manufacturing-company-settles-paycheck-protection-program-loan-fraud-allegations-29",
+"title": "Manufacturing Company Settles Paycheck Protection Program Loan Fraud Allegations for $2.9 Million",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-01-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.565331+00:00",
+"day": "2026-01-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/new-jersey-woman-sentenced-prison-covid-19-bank-fraud-and-money-laundering-scheme",
+"title": "New Jersey Woman Sentenced to Prison for COVID-19 Bank Fraud and Money Laundering Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.369283+00:00",
+"day": "2026-01-20",
+"bf": 1
+}
+]

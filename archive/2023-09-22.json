@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndny/pr/former-utica-mayor-and-school-board-president-indicted-mail-fraud-scheme",
+"title": "Former Utica Mayor and School Board President Indicted for Mail Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "charged",
+"pub": "2023-09-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.485782+00:00",
+"day": "2023-09-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdok/pr/oklahoma-woman-pleads-guilty-making-false-statement-financial-institution-part-cares",
+"title": "Oklahoma Woman Pleads Guilty to Making a False Statement to a Financial Institution as Part of CARES Act Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-09-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.485853+00:00",
+"day": "2023-09-22",
+"bf": 1
+}
+]

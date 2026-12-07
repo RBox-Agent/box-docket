@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/former-new-orleans-police-officer-charged-insurance-fraud-and-bribery-schemes",
+"title": "Former New Orleans Police Officer Charged in Insurance Fraud and Bribery Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.445771+00:00",
+"day": "2024-07-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtx/pr/jefferson-county-man-sentenced-covid-relief-fraud",
+"title": "Jefferson County man sentenced for COVID-Relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.568284+00:00",
+"day": "2024-07-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/wayne-county-man-sentenced-149-months-imprisonment-committing-2-million-covid-19",
+"title": "Wayne County Man Sentenced To 149 Months’ Imprisonment For Committing $2 Million In Covid-19 Pandemic Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.445651+00:00",
+"day": "2024-07-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/watervliet-woman-charged-pandemic-fraud",
+"title": "Watervliet Woman Charged with Pandemic Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.568332+00:00",
+"day": "2024-07-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/charter-schools-founder-superintendent-pleads-guilty-conspiring-commit-bank-fraud",
+"title": "Charter schools founder &amp; superintendent pleads guilty to conspiring to commit bank fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.445710+00:00",
+"day": "2024-07-01",
+"bf": 1
+}
+]

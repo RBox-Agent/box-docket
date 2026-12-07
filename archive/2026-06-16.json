@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-md/pr/former-police-officer-convicted-federal-charge-connection-insurance-fraud-scheme",
+"title": "Former Police Officer Convicted of Federal Charge in Connection with Insurance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-06-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.530964+00:00",
+"day": "2026-06-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdal/pr/prichard-police-officer-arrested-charges-civil-rights-violations-bribery-evidence",
+"title": "Prichard Police Officer Arrested on Charges of Civil Rights Violations, Bribery, Evidence Tampering, and Extortion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-06-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.435533+00:00",
+"day": "2026-06-16",
+"bf": 1
+}
+]

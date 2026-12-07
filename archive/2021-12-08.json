@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/texas-woman-convicted-covid-19-relief-fraud",
+"title": "Texas Woman Convicted of COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-12-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.361188+00:00",
+"day": "2021-12-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/malden-man-sentenced-covid-relief-fraud-and-identity-theft",
+"title": "Malden Man Sentenced for COVID-Relief Fraud and Identity Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-12-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.361229+00:00",
+"day": "2021-12-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/atlanta-man-sentenced-paycheck-protection-program-ppp-fraud",
+"title": "Atlanta man sentenced for Paycheck Protection Program (PPP) fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-12-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.361057+00:00",
+"day": "2021-12-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/bergen-county-company-admits-price-gouging-kn95-masks-during-covid-19-pandemic",
+"title": "Bergen County Company Admits Price Gouging KN95 Masks During COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2021-12-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.361152+00:00",
+"day": "2021-12-08",
+"bf": 1
+}
+]

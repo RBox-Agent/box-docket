@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/convicted-murderer-who-ran-15-million-covid-jobless-benefits-fraud-behind-bars",
+"title": "Convicted Murderer Who Ran $1.5 Million COVID Jobless Benefits Fraud from Behind Bars Sentenced to 7 Years in Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.351520+00:00",
+"day": "2023-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/west-la-man-gets-more-6-years-prison-illicitly-obtaining-nearly-9-million-covid-loans",
+"title": "West L.A. Man Gets More Than 6 Years in Prison for Illicitly Obtaining Nearly $9 Million in COVID Loans, Some of Which He Used for Las Vegas Gambling",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2023-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.351780+00:00",
+"day": "2023-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/houston-woman-charged-cares-act-fraud-and-theft-government-funds",
+"title": "Houston Woman Charged with Cares Act Fraud and Theft of Government Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.351327+00:00",
+"day": "2023-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-warren-police-officer-charged-using-excessive-force-against-jail-prisoner",
+"title": "Former Warren Police Officer Charged With Using Excessive Force Against A Jail Prisoner",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.351466+00:00",
+"day": "2023-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-correctional-officer-sentenced-prison-violating-inmates-civil-rights",
+"title": "Former Correctional Officer Sentenced to Prison for Violating Inmate&#039;s Civil Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.351886+00:00",
+"day": "2023-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/fmr-dallas-county-sheriffs-employee-sentenced-stealing-250k-jails-commissary-fund",
+"title": "Fmr. Dallas County Sheriff’s Employee Sentenced for Stealing $250k From Jail’s Commissary Fund",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.351399+00:00",
+"day": "2023-07-10",
+"bf": 1
+}
+]

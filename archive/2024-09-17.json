@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-dc-special-police-officer-charged-federal-civil-rights-offense-using-excessive-force",
+"title": "Former D.C. Special Police Officer Charged with Federal Civil Rights Offense for Using Excessive Force and with Obstruction of Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-09-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.414323+00:00",
+"day": "2024-09-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-dc-special-police-officer-charged-federal-civil-rights-and-obstruction-offenses",
+"title": "Former D.C. Special Police Officer Charged with Federal Civil Rights and Obstruction Offenses for Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-09-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.414390+00:00",
+"day": "2024-09-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/baltimore-woman-pleads-guilty-covid-fraud",
+"title": "Baltimore woman pleads guilty to COVID fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.414501+00:00",
+"day": "2024-09-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdpa/pr/indianapolis-woman-sentenced-prison-submitting-fraudulent-covid-19-relief-loan",
+"title": "Indianapolis Woman Sentenced to Prison for Submitting Fraudulent COVID-19 Relief Loan Applications",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.414451+00:00",
+"day": "2024-09-17",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/former-woodson-terrace-police-officer-indicted-causing-bodily-injury-individual",
+"title": "Former Woodson Terrace Police Officer Indicted for Causing Bodily Injury to an Individual",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-03-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.491173+00:00",
+"day": "2020-03-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/business-manager-local-union-and-trustee-electrical-workers-retirement-plan-sentenced",
+"title": "Business Manager of Local Union and Trustee of Electrical Workers’ Retirement Plan Sentenced to Fifteen Months in Prison for Embezzlement and Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2020-03-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.491218+00:00",
+"day": "2020-03-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/federal-jury-convicts-founder-and-chairman-multinational-investment-company-and-company",
+"title": "Federal Jury Convicts Founder And Chairman Of A Multinational Investment Company And A Company Consultant Of Public Corruption And Bribery Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2020-03-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.558330+00:00",
+"day": "2020-03-05",
+"bf": 1
+}
+]

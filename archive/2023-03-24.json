@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/deputy-us-marshal-convicted-conspiracy-cyberstalking-perjury-and-obstruction",
+"title": "Deputy U.S. Marshal Convicted of Conspiracy, Cyberstalking, Perjury, and Obstruction",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-03-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.416692+00:00",
+"day": "2023-03-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/baltimore-man-pleads-guilty-federal-charge-fraudulently-obtaining-more-12-million-covid",
+"title": "Baltimore Man Pleads Guilty to Federal Charge for Fraudulently Obtaining More Than $1.2 Million in COVID-19 CARES Act Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-03-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.416734+00:00",
+"day": "2023-03-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/hale-county-man-pleads-guilty-4-million-ppp-fraud",
+"title": "Hale County Man Pleads Guilty to $4 Million PPP Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-03-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.416995+00:00",
+"day": "2023-03-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/mayor-wildwood-admits-assisting-preparation-fraudulent-tax-returns",
+"title": "Mayor of Wildwood Admits Assisting in Preparation of Fraudulent Tax Returns",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2023-03-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.416957+00:00",
+"day": "2023-03-24",
+"bf": 1
+}
+]

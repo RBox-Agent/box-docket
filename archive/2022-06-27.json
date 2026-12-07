@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-new-bedford-police-union-treasurer-sentenced-stealing-union-funds",
+"title": "Former New Bedford Police Union Treasurer Sentenced for Stealing Union Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-06-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.400489+00:00",
+"day": "2022-06-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/corrections-officer-and-inmate-charged-bribery-scheme-same-inmate-charged-unrelated",
+"title": "Corrections Officer and Inmate Charged in Bribery Scheme; Same Inmate Charged in Unrelated Covid-Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-06-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.400572+00:00",
+"day": "2022-06-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/buffalo-man-pleads-guilty-multiple-drug-gun-and-covid-19-fraud-crimes",
+"title": "Buffalo Man Pleads Guilty To Multiple Drug, Gun and COVID-19 Fraud Crimes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-06-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.400444+00:00",
+"day": "2022-06-27",
+"bf": 1
+}
+]

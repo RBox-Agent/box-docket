@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/hammond-man-indicted-false-statements-and-theft-government-funds-related-cares-act",
+"title": "Hammond Man Indicted for False Statements and Theft of Government Funds Related to The Cares Act",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.360076+00:00",
+"day": "2025-11-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/transportation-companies-agree-pay-44-million-resolve-false-claims-act-allegations",
+"title": "Transportation companies agree to pay $4.4 million to resolve False Claims Act allegations involving fraudulently obtained PPP loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.360288+00:00",
+"day": "2025-11-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/memphis-woman-pleads-guilty-defrauding-federal-covid-19-relief-programs-over-500000",
+"title": "Memphis Woman Pleads Guilty to Defrauding Federal Covid-19 Relief Programs of Over $500,000",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.537170+00:00",
+"day": "2025-11-17",
+"bf": 1
+}
+]

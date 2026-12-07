@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/antitrust-division-names-alexander-okuliar-deputy-assistant-attorney-general",
+"title": "Antitrust Division Names Alexander Okuliar Deputy Assistant Attorney General",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "reported",
+"pub": "2020-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.591960+00:00",
+"day": "2020-01-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/former-illinois-state-senator-pleads-guilty-federal-bribery-and-tax-offenses",
+"title": "Former Illinois State Senator Pleads Guilty to Federal Bribery and Tax Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.591873+00:00",
+"day": "2020-01-28",
+"bf": 1
+}
+]

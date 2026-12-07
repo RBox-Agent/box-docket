@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-city-officials-sentenced-accepting-bribes-exchange-cannabis-dispensary-permit",
+"title": "Former City Officials Sentenced for Accepting Bribes in Exchange for Cannabis Dispensary Permit",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-05-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.382769+00:00",
+"day": "2021-05-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/former-calexico-city-officials-sentenced-prison-bribery",
+"title": "Former Calexico City Officials Sentenced to Prison for Bribery",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-05-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.382808+00:00",
+"day": "2021-05-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/deepwater-man-pleads-guilty-500000-cares-act-fraud",
+"title": "Deepwater Man Pleads Guilty to $500,000 CARES Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.382719+00:00",
+"day": "2021-05-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/bristol-tennessee-woman-pleads-guilty-part-ongoing-prosecution-cares-act-fraudsters",
+"title": "Bristol, Tennessee Woman Pleads Guilty as Part of Ongoing Prosecution of CARES Act Fraudsters",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.385228+00:00",
+"day": "2021-05-05",
+"bf": 1
+}
+]

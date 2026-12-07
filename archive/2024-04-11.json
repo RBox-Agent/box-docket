@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-east-st-louis-illinois-police-officers-plead-guilty-civil-rights-offenses-related",
+"title": "Former East St. Louis, Illinois, Police Officers Plead Guilty to Civil Rights Offenses Related to Excessive Force Incident",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-04-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.350641+00:00",
+"day": "2024-04-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/los-angeles-woman-pleads-guilty-22-million-covid-loan-scheme-and-falsely-seeking-13",
+"title": "Los Angeles Woman Pleads Guilty to $2.2 Million COVID Loan Scheme and to Falsely Seeking $1.3 Million in Pandemic Tax Credits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-04-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.350728+00:00",
+"day": "2024-04-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/former-california-correctional-officer-pleads-guilty-accepting-bribes",
+"title": "Former California Correctional Officer Pleads Guilty to Accepting Bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-04-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.536915+00:00",
+"day": "2024-04-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-vi/pr/national-park-service-deputy-superintendent-sentenced-fraud-case",
+"title": "NATIONAL PARK SERVICE DEPUTY SUPERINTENDENT SENTENCED IN FRAUD CASE",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-04-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.500631+00:00",
+"day": "2024-04-11",
+"bf": 1
+}
+]

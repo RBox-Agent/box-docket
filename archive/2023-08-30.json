@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ednc/pr/current-and-former-wayne-county-sheriffs-deputies-charged-12-counts-fraud-bid-0",
+"title": "Current and Former Wayne County Sheriff’s Deputies Charged with 12 Counts of Fraud in Bid Rigging Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-08-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.572183+00:00",
+"day": "2023-08-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/nevada-resident-pleads-guilty-covid-19-fraud-scheme",
+"title": "Nevada Resident Pleads Guilty To COVID-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-08-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.572097+00:00",
+"day": "2023-08-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/2-central-ohio-women-charged-federally-28-million-covid-relief-fraud",
+"title": "2 Central Ohio women charged federally for $2.8 million in covid-relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-08-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.572264+00:00",
+"day": "2023-08-30",
+"bf": 1
+}
+]

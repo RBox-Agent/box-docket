@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/texas-man-charged-24-million-covid-relief-fraud",
+"title": "Texas Man Charged In $24 Million COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-10-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.566442+00:00",
+"day": "2020-10-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/menifee-woman-arrested-identity-theft-charges-involving-over-500000-fraudulently",
+"title": "Menifee Woman Arrested on Identity Theft Charges Involving Over $500,000 in Fraudulently Obtained COVID-19 Unemployment Relief",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-10-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.593108+00:00",
+"day": "2020-10-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/coppell-man-charged-24-million-ppp-fraud",
+"title": "Coppell Man Charged in $24 Million PPP Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-10-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.566486+00:00",
+"day": "2020-10-09",
+"bf": 1
+}
+]

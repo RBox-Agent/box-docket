@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/arizona-man-sentenced-prison-covid-19-and-tax-fraud",
+"title": "Arizona Man Sentenced to Prison for COVID-19 and Tax Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-04-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.430999+00:00",
+"day": "2025-04-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ct/pr/new-haven-man-guilty-offenses-stemming-pandemic-robbery-spree",
+"title": "New Haven Man Guilty of Offenses Stemming from Pandemic Robbery Spree",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2025-04-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.431092+00:00",
+"day": "2025-04-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/california-city-councilmember-charged-hazardous-waste-transportation-conspiracy-risked",
+"title": "California City Councilmember Charged with Hazardous Waste Transportation Conspiracy that Risked Death or Serious Bodily Injury",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2025-04-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.431180+00:00",
+"day": "2025-04-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/las-vegas-man-sentenced-prison-covid-19-unemployment-insurance-benefits-fraud",
+"title": "Las Vegas Man Sentenced To Prison For COVID-19 Unemployment Insurance Benefits Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-04-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.544862+00:00",
+"day": "2025-04-29",
+"bf": 1
+}
+]

@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/massachusetts-state-police-agrees-settle-allegations-americans-disabilities-act",
+"title": "Massachusetts State Police Agrees to Settle Allegations of Americans with Disabilities Act Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2022-03-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.472213+00:00",
+"day": "2022-03-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/maryland-man-admits-coordinating-covid-19-unemployment-insurance-and-aggravated-identity",
+"title": "Maryland Man Admits to Coordinating Covid-19, Unemployment, Insurance, and Aggravated Identity Theft Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2022-03-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.476292+00:00",
+"day": "2022-03-09",
+"bf": 1
+}
+]

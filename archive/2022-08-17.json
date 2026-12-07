@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edky/pr/two-current-kentucky-state-police-troopers-and-one-former-trooper-indicted-civil-rights",
+"title": "Two Current Kentucky State Police Troopers and One Former Trooper Indicted for Civil Rights Violations and Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-08-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.500362+00:00",
+"day": "2022-08-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/barred-broker-dealer-charged-1-million-investment-scheme-and-fraudulently-obtaining-96000",
+"title": "Barred Broker Dealer Charged with $1 Million Investment Scheme and Fraudulently Obtaining $96,000 Cares Act Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-08-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.565929+00:00",
+"day": "2022-08-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/former-indiana-state-senator-and-indianapolis-casino-executive-sentenced-federal-prison",
+"title": "Former Indiana State Senator and an Indianapolis Casino Executive Sentenced to Federal Prison for Criminal Election Finance Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.565977+00:00",
+"day": "2022-08-17",
+"bf": 1
+}
+]

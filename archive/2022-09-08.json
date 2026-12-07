@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/three-paterson-police-officers-sentenced-roles-violating-individuals-civil-rights",
+"title": "Three Paterson Police Officers Sentenced for Roles in Violating Individuals’ Civil Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-09-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.359148+00:00",
+"day": "2022-09-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/25-year-federal-prison-sentence-man-who-tried-kill-south-florida-police-officers",
+"title": "25-Year Federal Prison Sentence for Man Who Tried to Kill South Florida Police Officers",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2022-09-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.449650+00:00",
+"day": "2022-09-08",
+"bf": 1
+}
+]

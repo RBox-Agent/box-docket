@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/us-attorneys-office-concludes-investigation-suicide-committed-while-police-custody",
+"title": "U.S. Attorney’s Office Concludes Investigation Into Suicide Committed While in Police Custody",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2026-03-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.384128+00:00",
+"day": "2026-03-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/fresno-man-sentenced-14-months-prison-paycheck-protection-program-loan-fraud",
+"title": "Fresno Man Sentenced to 14 Months in Prison for Paycheck Protection Program Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-03-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.384185+00:00",
+"day": "2026-03-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edky/pr/manufacturing-company-agrees-pay-887234-resolve-improper-paycheck-protection-program",
+"title": "Manufacturing Company Agrees to Pay $887,234 to Resolve Improper Paycheck Protection Program Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2026-03-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.384056+00:00",
+"day": "2026-03-23",
+"bf": 1
+}
+]

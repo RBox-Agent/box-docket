@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/laplace-man-charged-cares-act-fraud",
+"title": "LaPlace Man Charged With Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-03-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.445857+00:00",
+"day": "2023-03-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdky/pr/elizabethtown-woman-pleads-guilty-cares-act-fraud-amount-1318955",
+"title": "Elizabethtown Woman Pleads Guilty to CARES Act Fraud in the Amount of $1,318,955",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-03-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.445818+00:00",
+"day": "2023-03-20",
+"bf": 1
+}
+]

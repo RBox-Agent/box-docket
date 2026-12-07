@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-city-councilor-sentenced-prison-federal-public-corruption-charges",
+"title": "Former Boston City Councilor Sentenced to Prison for Federal Public Corruption Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-09-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.589237+00:00",
+"day": "2025-09-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/med-el-corporation-agrees-pay-21-million-resolve-allegations-ppp-loan-fraud",
+"title": "MED-EL Corporation Agrees to Pay $2.1 Million to Resolve Allegations of PPP Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-09-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.469941+00:00",
+"day": "2025-09-05",
+"bf": 1
+}
+]

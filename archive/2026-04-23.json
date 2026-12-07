@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/viva-grocery-store-owner-and-former-sacramento-city-councilmember-pleads-guilty-his",
+"title": "Viva Grocery Store Owner and Former Sacramento City Councilmember Pleads Guilty for His Role in Multiple Fraudulent Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-04-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.498509+00:00",
+"day": "2026-04-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/former-velda-city-police-chief-city-administrator-sentenced-27-months-prison-stealing",
+"title": "Former Velda City Police Chief / City Administrator Sentenced to 27 Months in Prison for Stealing $307,100 in City Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-04-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.498573+00:00",
+"day": "2026-04-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edok/pr/oklahoma-highway-patrol-trooper-pleads-guilty-deprivation-rights-under-color-law",
+"title": "Oklahoma Highway Patrol Trooper Pleads Guilty To Deprivation Of Rights Under Color Of Law",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-04-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.541235+00:00",
+"day": "2026-04-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-massachusetts-woman-indicted-fraudulently-obtaining-more-100000-covid-19-rental",
+"title": "Former Massachusetts Woman Indicted for Fraudulently Obtaining More than $100,000 in COVID-19 Rental Assistance Funds in California",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-04-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.498669+00:00",
+"day": "2026-04-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/kansas-city-man-pleads-guilty-covid-fraud-0",
+"title": "Kansas City Man Pleads Guilty to COVID Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-04-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.498441+00:00",
+"day": "2026-04-23",
+"bf": 1
+}
+]

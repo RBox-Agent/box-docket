@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/former-tangipahoa-parish-sheriff-s-office-captain-sentenced-defrauding-sheriff-s-office",
+"title": "Former Tangipahoa Parish Sheriff’s Office Captain Sentenced for Defrauding the Sheriff’s Office and Other Businesses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-11-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.524423+00:00",
+"day": "2021-11-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/grand-jury-indicts-two-individuals-accused-fraud-involving-paycheck-protection-program",
+"title": "Grand Jury indicts two individuals accused of fraud involving Paycheck Protection Program and the Small Business Grant Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-11-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.524222+00:00",
+"day": "2021-11-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/long-island-doctor-pleads-guilty-covid-19-loan-fraud",
+"title": "Long Island Doctor Pleads Guilty to Covid-19 Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-11-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.524466+00:00",
+"day": "2021-11-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/new-jersey-man-pleads-guilty-unemployment-fraud-related-covid-19-pandemic",
+"title": "New Jersey Man Pleads Guilty to Unemployment Fraud Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-11-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.524339+00:00",
+"day": "2021-11-12",
+"bf": 1
+}
+]

@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/texas-man-charged-5-million-covid-relief-fraud",
+"title": "Texas Man Charged with $5 Million COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-05-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.517937+00:00",
+"day": "2020-05-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sd/pr/former-tribal-chair-former-councilmember-sentenced-embezzlement-scheme",
+"title": "Former Tribal Chair &amp; Former Councilmember Sentenced for Embezzlement Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-05-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.425397+00:00",
+"day": "2020-05-19",
+"bf": 1
+}
+]

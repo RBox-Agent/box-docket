@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-co/pr/aurora-man-sentenced-66-months-covid-fraud",
+"title": "Aurora Man Sentenced to 66 Months for COVID Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.356475+00:00",
+"day": "2022-08-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/final-defendants-including-former-correctional-officer-sentenced-prison-corruption-scheme",
+"title": "Final Defendants, Including Former Correctional Officer, Sentenced for Prison Corruption Scheme at Jessup Correctional Institution",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.356409+00:00",
+"day": "2022-08-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/savannah-rapper-admits-covid-19-relief-fraud-drug-possession",
+"title": "Savannah rapper admits COVID-19 relief fraud, drug possession",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2022-08-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.356284+00:00",
+"day": "2022-08-12",
+"bf": 1
+}
+]

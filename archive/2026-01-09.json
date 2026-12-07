@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/new-britain-woman-sentenced-prison-fraudulently-obtaining-covid-19-relief-funds",
+"title": "New Britain Woman Sentenced to Prison for Fraudulently Obtaining COVID-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.558520+00:00",
+"day": "2026-01-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-metropolitan-police-department-officer-sentenced-27-years-sex-trafficking-minors",
+"title": "Former Metropolitan Police Department Officer Sentenced to 27 Years for Sex Trafficking Minors",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-01-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.378974+00:00",
+"day": "2026-01-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/junction-city-woman-pleads-guilty-stealing-covid-relief-funds",
+"title": "A Junction City Woman Pleads Guilty to Stealing Covid Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-01-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.558430+00:00",
+"day": "2026-01-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/huntington-woman-sentenced-prison-covid-19-relief-fraud-scheme",
+"title": "Huntington Woman Sentenced to Prison for COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.378877+00:00",
+"day": "2026-01-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/couple-pleads-guilty-stealing-millions-covid-19-relief-funds",
+"title": "Couple Pleads Guilty To Stealing Millions In COVID-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.378923+00:00",
+"day": "2026-01-09",
+"bf": 1
+}
+]

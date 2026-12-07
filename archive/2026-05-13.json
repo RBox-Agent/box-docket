@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/brooklyn-woman-sentenced-600-million-covid-tax-credit-scheme",
+"title": "Brooklyn Woman Sentenced in $600 Million Covid Tax Credit Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-05-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.355214+00:00",
+"day": "2026-05-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/illinois-tax-preparer-convicted-trial-after-stealing-more-11-million-taxpayers-covid-19",
+"title": "Illinois Tax Preparer Convicted at Trial After Stealing More Than $11 Million from Taxpayers in COVID-19 Assistance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-05-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.355169+00:00",
+"day": "2026-05-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/administrator-charity-program-virginia-state-employees-sentenced-stealing-over-15m",
+"title": "Administrator of charity program for Virginia state employees sentenced for stealing over $1.5M",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-05-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.355320+00:00",
+"day": "2026-05-13",
+"bf": 1
+}
+]

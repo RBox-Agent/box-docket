@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-indiana-police-officer-indicted-using-excessive-force-against-three-individuals",
+"title": "Former Indiana Police Officer Indicted for Using Excessive Force Against Three Individuals",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-07-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.542458+00:00",
+"day": "2022-07-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/hazleton-man-sentenced-25-years-imprisonment-methamphetamine-trafficking-and-pandemic",
+"title": "Hazleton Man Sentenced To 25 Years’ Imprisonment For Methamphetamine Trafficking And Pandemic Fraud Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-07-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.542533+00:00",
+"day": "2022-07-08",
+"bf": 1
+}
+]

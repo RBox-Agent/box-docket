@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-kentucky-sheriffs-deputy-charged-civil-rights-offenses-excessive-force-and",
+"title": "Former Kentucky Sheriff’s Deputy Charged with Civil Rights Offenses for Excessive Force and Obstruction",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.557855+00:00",
+"day": "2023-10-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/woman-pleads-guilty-359m-fraud-involving-claims-unnecessary-respiratory-tests-submitted",
+"title": "Woman Pleads Guilty to $359M Fraud Involving Claims for Unnecessary Respiratory Tests Submitted with COVID-19 Tests",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.448902+00:00",
+"day": "2023-10-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/bridgeton-police-officer-admits-civil-rights-violation",
+"title": "Bridgeton Police Officer Admits Civil Rights Violation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2023-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.448967+00:00",
+"day": "2023-10-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/north-chili-man-convicted-37-counts-covid-relief-fraud-going-prison",
+"title": "North Chili man convicted of 37 counts of COVID relief fraud going to prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.365997+00:00",
+"day": "2023-10-05",
+"bf": 1
+}
+]

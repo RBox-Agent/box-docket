@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/man-charged-10m-covid-19-relief-fraud-scheme",
+"title": "Man Charged for $10M COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-03-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.517235+00:00",
+"day": "2024-03-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/missouri-woman-admits-135000-pandemic-loan-fraud",
+"title": "Missouri Woman Admits $135,000 Pandemic Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-03-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.517404+00:00",
+"day": "2024-03-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-chief-staff-senator-dean-tran-sentenced-tax-fraud",
+"title": "Former Chief-Of-Staff to Senator Dean Tran Sentenced for Tax Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.517189+00:00",
+"day": "2024-03-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdal/pr/former-alabama-sheriffs-deputy-pleads-guilty-federal-civil-rights-offense-excessive",
+"title": "Former Alabama Sheriff’s Deputy Pleads Guilty to Federal Civil Rights Offense for Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.348296+00:00",
+"day": "2024-03-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/kanawha-county-man-pleads-guilty-unlawfully-obtaining-unemployment-and-covid-19",
+"title": "Kanawha County Man Pleads Guilty to Conspiring to Fraudulently Obtain Unemployment and COVID-19 Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-03-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.517325+00:00",
+"day": "2024-03-07",
+"bf": 1
+}
+]

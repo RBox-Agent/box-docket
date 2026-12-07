@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-puerto-rico-mayor-convicted-accepting-bribes",
+"title": "Former Puerto Rico Mayor Convicted of Accepting Bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-03-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.493886+00:00",
+"day": "2023-03-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-co/pr/idaho-springs-man-pleads-guilty-executing-million-dollar-ppp-fraud-scheme",
+"title": "Idaho Springs Man Pleads Guilty to Executing Million Dollar PPP Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-03-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.371035+00:00",
+"day": "2023-03-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/broward-county-man-sentenced-108-months-imprisonment-ponzi-scheme-covid-19-fraud",
+"title": "Broward County Man Sentenced to 108 Months’ Imprisonment for Ponzi Scheme &amp; COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-03-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.371094+00:00",
+"day": "2023-03-23",
+"bf": 1
+}
+]

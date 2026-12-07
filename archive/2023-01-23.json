@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/orange-county-man-pleads-guilty-using-stolen-identities-apply-more-1-million-covid",
+"title": "Orange County Man Pleads Guilty to Using Stolen Identities to Apply for More Than $1 Million in COVID Jobless Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-01-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.343781+00:00",
+"day": "2023-01-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/maryland-man-previously-convicted-bank-fraud-and-aggravated-identity-theft-facing-federal",
+"title": "Maryland Man, Previously Convicted for Bank Fraud and Aggravated Identity Theft, Facing Federal Charges for Filing Fraudulent Applications for COVID-19 CARES Act Loans and Unemployment Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-01-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.425918+00:00",
+"day": "2023-01-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/kissimmee-man-sentenced-federal-prison-covid-relief-fraud-offenses",
+"title": "Kissimmee Man Sentenced To Federal Prison For COVID Relief Fraud Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-01-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.425790+00:00",
+"day": "2023-01-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/atlanta-promoter-and-entrepreneur-indicted-paycheck-protection-program-fraud",
+"title": "Atlanta promoter and entrepreneur indicted for Paycheck Protection Program fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-01-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.425855+00:00",
+"day": "2023-01-23",
+"bf": 1
+}
+]

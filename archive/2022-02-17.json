@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-fort-dix-correctional-officer-sentenced-26-months-prison-accepting-bribes-exchange",
+"title": "Former Fort Dix Correctional Officer Sentenced to 26 Months in Prison for Accepting Bribes in Exchange for Delivering Contraband to Inmates",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-02-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.594121+00:00",
+"day": "2022-02-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/kiln-man-pleads-guilty-covid-related-wire-fraud",
+"title": "Kiln Man Pleads Guilty to COVID-Related Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-02-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.568516+00:00",
+"day": "2022-02-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/former-north-carolina-police-sergeant-resentenced-using-excessive-force-against",
+"title": "Former North Carolina Police Sergeant Resentenced For Using Excessive Force Against An Arrestee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-02-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.568568+00:00",
+"day": "2022-02-17",
+"bf": 1
+}
+]

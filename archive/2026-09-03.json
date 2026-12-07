@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-az/pr/california-man-indicted-and-detained-multi-million-dollar-covid-19-loan-and-commercial",
+"title": "California Man Indicted and Detained for Multi-Million Dollar Covid-19 Loan and Commercial Loan Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-09-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.455984+00:00",
+"day": "2026-09-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/grand-jury-indicts-former-community-school-superintendent-business-partner-8-million",
+"title": "Grand jury indicts former community school superintendent, business partner in $8 million fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-09-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.456054+00:00",
+"day": "2026-09-03",
+"bf": 1
+}
+]

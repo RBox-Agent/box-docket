@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edky/pr/former-greenup-county-sheriff-sentenced-federal-program-fraud",
+"title": "Former Greenup County Sheriff Sentenced for Federal Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-10-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.537946+00:00",
+"day": "2023-10-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-us-congressional-candidate-convicted-federal-election-campaign-act-violations-and",
+"title": "Former U.S. Congressional Candidate Convicted of Federal Election Campaign Act Violations and False Statements",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-10-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.589328+00:00",
+"day": "2023-10-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/atlanta-based-financial-advisor-sentenced-covid-relief-fraud-scheme",
+"title": "Atlanta-based financial advisor sentenced for COVID-relief fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-10-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.589434+00:00",
+"day": "2023-10-13",
+"bf": 1
+}
+]

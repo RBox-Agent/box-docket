@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-school-board-president-madison-district-public-schools-pleads-guilty-bribery",
+"title": "Former School Board President of Madison District Public Schools Pleads Guilty to Bribery and Tax Evasion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2023-04-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.558721+00:00",
+"day": "2023-04-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/former-jacksonville-sheriffs-office-corrections-officer-indicted-covid-relief-fraud",
+"title": "Former Jacksonville Sheriff’s Office Corrections Officer Indicted For COVID Relief Fraud Involving Fraudulently Obtained Paycheck Protection Program Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-04-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.510906+00:00",
+"day": "2023-04-25",
+"bf": 1
+}
+]

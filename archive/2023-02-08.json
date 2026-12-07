@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/man-convicted-multimillion-dollar-covid-19-relief-fraud",
+"title": "Man Convicted for Multimillion-Dollar COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-02-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.426210+00:00",
+"day": "2023-02-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-hi/pr/former-maui-county-official-sentenced-ten-years-federal-prison-honest-services-wire",
+"title": "Former Maui County Official Sentenced to Ten Years in Federal Prison for Honest Services Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-02-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.457802+00:00",
+"day": "2023-02-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-me/pr/rockport-man-faces-30-years-1m-fine-following-guilty-plea-ppp-loan-fraud",
+"title": "Rockport Man Faces Up to 30 Years, $1M Fine Following Guilty Plea for PPP Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-02-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.426292+00:00",
+"day": "2023-02-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/federal-jury-finds-man-guilty-procuring-us-citizenship-illegally-during-execution-multi",
+"title": "Federal Jury Finds Man Guilty of Procuring U.S. Citizenship Illegally During Execution of Multi-Million Dollar Covid-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-02-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.426407+00:00",
+"day": "2023-02-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/texan-convicted-multimillion-dollar-covid-19-relief-fraud",
+"title": "Texan convicted for multimillion-dollar COVID-19 relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-02-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.457844+00:00",
+"day": "2023-02-08",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-supervisory-corrections-officer-sentenced-repeatedly-tasing-restrained-detainee",
+"title": "Former Supervisory Corrections Officer Sentenced for Repeatedly Tasing Restrained Detainee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-11-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.564825+00:00",
+"day": "2020-11-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edky/pr/former-rockcastle-deputy-jailer-sentenced-39-months-civil-rights-violations",
+"title": "Former Rockcastle Deputy Jailer Sentenced to 39 Months for Civil Rights Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-11-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.564766+00:00",
+"day": "2020-11-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdtn/pr/former-cheatham-county-supervisory-corrections-officer-sentenced-repeatedly-tasing",
+"title": "Former Cheatham County Supervisory Corrections Officer Sentenced For Repeatedly Tasing Restrained Detainee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-11-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.564886+00:00",
+"day": "2020-11-20",
+"bf": 1
+}
+]

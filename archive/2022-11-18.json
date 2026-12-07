@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-hi/pr/former-supervisory-correctional-officer-sentenced-12-years-prison-assault-inmate",
+"title": "Former Supervisory Correctional Officer Sentenced to 12 Years in Prison for Assault on Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-11-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.460149+00:00",
+"day": "2022-11-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmi/pr/2022_1118_Juarez_et_al",
+"title": "Former State Employee And Three Others Indicted For $1 Million COVID-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-11-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470270+00:00",
+"day": "2022-11-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/former-department-corrections-deputy-pleads-guilty-tax-evasion",
+"title": "Former Department of Corrections Deputy Pleads Guilty to Tax Evasion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-11-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470370+00:00",
+"day": "2022-11-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/kc-woman-pleads-guilty-cares-act-fraud-scheme",
+"title": "KC Woman Pleads Guilty to CARES Act Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-11-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470316+00:00",
+"day": "2022-11-18",
+"bf": 1
+}
+]

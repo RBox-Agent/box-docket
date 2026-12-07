@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdil/pr/peoria-illinois-man-sentenced-three-years-probation-paycheck-protection-program-fraud",
+"title": "Peoria, Illinois, Man Sentenced to Three Years of Probation for Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-10-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.422303+00:00",
+"day": "2023-10-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/baltimore-man-sentenced-24-months-federal-prison-scheme-obtain-more-550000-fraudulent",
+"title": "Baltimore Man Sentenced to 24 Months in Federal Prison for Scheme to Obtain More Than $550,000 in Fraudulent Covid-19 CARES Act Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-10-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.422358+00:00",
+"day": "2023-10-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndok/pr/three-sentenced-paycheck-protection-program-loan-fraud-schemes-northern-district",
+"title": "Three Sentenced for Paycheck Protection Program Loan Fraud Schemes in the Northern District of Oklahoma",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-10-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.579635+00:00",
+"day": "2023-10-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/former-police-chief-convicted-cyberstalking-and-threats-multi-victim-sextortion-scheme",
+"title": "Former Police Chief Convicted for Cyberstalking and Threats in Multi-Victim Sextortion Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-10-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.579574+00:00",
+"day": "2023-10-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/former-bureau-prisons-correctional-officer-sentenced-year-federal-prison-accepting",
+"title": "Former Bureau of Prisons Correctional Officer Sentenced to A Year in Federal Prison for Accepting Bribes from Inmates to Smuggle Tobacco",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-10-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.422186+00:00",
+"day": "2023-10-31",
+"bf": 1
+}
+]

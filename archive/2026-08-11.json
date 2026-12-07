@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/chinese-owned-company-pay-more-11m-resolve-false-claims-act-allegations-relating-paycheck",
+"title": "Chinese-Owned Company to Pay More Than $11M to Resolve False Claims Act Allegations Relating to Paycheck Protection Program Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-08-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.405295+00:00",
+"day": "2026-08-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtx/pr/former-cherokee-county-employee-guilty-embezzling-over-400k-tax-assessor-collectors",
+"title": "Former Cherokee County employee guilty of embezzling over $400k from Tax Assessor-Collector’s Office",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2026-08-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.405052+00:00",
+"day": "2026-08-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-department-labor-employee-sentenced-fraudulently-obtaining-over-40000-pandemic",
+"title": "Former Department of Labor Employee Sentenced for Fraudulently Obtaining Over $40,000 in Pandemic Unemployment Assistance Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-08-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.405127+00:00",
+"day": "2026-08-11",
+"bf": 1
+}
+]

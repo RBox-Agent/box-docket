@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-gu/pr/retired-police-officer-sentenced-60-months-federal-prison-obstructing-justice",
+"title": "Retired Police Officer Sentenced to 60 Months in Federal Prison for Obstructing Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-04-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.529869+00:00",
+"day": "2025-04-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/miramar-mayoral-candidate-pleads-guilty-covid-19-relief-fraud",
+"title": "Miramar Mayoral Candidate Pleads Guilty to Covid-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-04-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.438626+00:00",
+"day": "2025-04-24",
+"bf": 1
+}
+]

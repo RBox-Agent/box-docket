@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/california-restaurant-owner-sentenced-covid-19-and-tax-fraud-schemes",
+"title": "California Restaurant Owner Sentenced for COVID-19 and Tax Fraud Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-04-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.433533+00:00",
+"day": "2025-04-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/massachusetts-state-representative-arrested-and-charged-alleged-fraud-and-cover-scheme",
+"title": "Massachusetts State Representative Arrested and Charged in Alleged Fraud and Cover-Up Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2025-04-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.442673+00:00",
+"day": "2025-04-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/two-men-sentenced-misbranding-and-conspiring-price-gouge-n95-masks-early-months-covid-19",
+"title": "Two Men Sentenced for Misbranding and Conspiring to Price Gouge N95 Masks in Early Months of COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-04-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.407367+00:00",
+"day": "2025-04-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/restaurant-owner-sentenced-42-months-prison-tax-evasion-and-covid-relief-fraud",
+"title": "Restaurant Owner Sentenced to 42 Months in Prison for Tax Evasion and COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-04-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.433485+00:00",
+"day": "2025-04-11",
+"bf": 1
+}
+]

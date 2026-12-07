@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/massachusetts-man-charged-covid-relief-fraud",
+"title": "Massachusetts Man Charged with COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-06-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.396035+00:00",
+"day": "2020-06-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/winchester-man-charged-covid-relief-fraud",
+"title": "Winchester Man Charged with COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-06-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.396081+00:00",
+"day": "2020-06-22",
+"bf": 1
+}
+]

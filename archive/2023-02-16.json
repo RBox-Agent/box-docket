@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-secures-agreement-alaska-school-district-concerning-discriminatory",
+"title": "Justice Department Secures Agreement with Alaska School District Concerning Discriminatory Seclusion and Restraint Practices",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2023-02-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.447303+00:00",
+"day": "2023-02-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/woodbridge-man-pleads-guilty-pandemic-unemployment-insurance-fraud",
+"title": "Woodbridge Man Pleads Guilty to Pandemic Unemployment Insurance Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-02-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.479995+00:00",
+"day": "2023-02-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/tampa-man-sentenced-30-months-federal-prison-covid-19-fraud",
+"title": "Tampa Man Sentenced To 30 Months In Federal Prison For COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-02-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.447139+00:00",
+"day": "2023-02-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/former-correctional-officer-sentenced-12-months-prison-accepting-bribe-smuggle",
+"title": "Former Correctional Officer Sentenced To 12 Months In Prison For Accepting A Bribe To Smuggle A Cellphone Into Dauphin County Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-02-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.447107+00:00",
+"day": "2023-02-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nh/pr/rochester-man-indicted-attempting-fraudulently-obtain-more-1-million-cares-act-funds",
+"title": "Rochester Man Indicted for Attempting to Fraudulently Obtain More Than $1 Million in CARES Act Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-02-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.480071+00:00",
+"day": "2023-02-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/former-oregon-dentist-sentenced-federal-prison-stealing-millions-covid-relief-funds-and",
+"title": "Former Oregon Dentist Sentenced to Federal Prison for Stealing Millions in Covid-Relief Funds and Illegally Distributing Controlled Substances",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-02-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.447180+00:00",
+"day": "2023-02-16",
+"bf": 1
+}
+]

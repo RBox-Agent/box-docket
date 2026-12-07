@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndfl/pr/former-lynn-haven-city-commissioner-and-developer-charged-superseding-indictment-0",
+"title": "Former Lynn Haven City Commissioner And Developer Charged In Superseding Indictment Against Former Lynn Haven Mayor And City Attorney",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-03-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.469809+00:00",
+"day": "2021-03-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/lithonia-man-charged-defrauding-usda-s-covid-relief-program",
+"title": "Lithonia man charged with defrauding the USDA’s COVID Relief Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-03-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.383876+00:00",
+"day": "2021-03-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/sussex-county-man-charged-19-million-paycheck-protection-program-fraud-scheme",
+"title": "Sussex County Man Charged with $1.9 Million Paycheck Protection Program Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-03-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.383936+00:00",
+"day": "2021-03-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/former-meridian-police-officer-sentenced-federal-prison",
+"title": "Former Meridian Police Officer Sentenced to Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-03-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.469838+00:00",
+"day": "2021-03-18",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdil/pr/former-illinois-state-senator-gubernatorial-candidate-sam-mccann-sentenced-42-months",
+"title": "Former Illinois State Senator, Gubernatorial Candidate Sam McCann Sentenced to 42 Months in Prison for Fraudulent Use of Campaign Funds, Money Laundering, and Tax Evasion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2024-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.467086+00:00",
+"day": "2024-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/former-sba-employee-charged-wire-and-bank-fraud-connection-filing-false-applications",
+"title": "Former SBA Employee Charged with Wire and Bank Fraud in Connection with Filing False Applications for PPP and EIDL Loans and Covid-19 Rental Assistance",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.417892+00:00",
+"day": "2024-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/couple-pleads-guilty-2-million-bank-loan-and-covid-19-relief-fraud-schemes",
+"title": "Couple Pleads Guilty To $2 Million Bank Loan And COVID-19 Relief Fraud Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.555112+00:00",
+"day": "2024-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/24-indicted-roanoke-paycheck-protection-program-fraud-scheme",
+"title": "24 Indicted in Roanoke Paycheck Protection Program Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.555203+00:00",
+"day": "2024-07-10",
+"bf": 1
+}
+]

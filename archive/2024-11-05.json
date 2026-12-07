@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/san-bernardino-county-woman-and-man-arrested-indictment-alleging-21-million-scheme",
+"title": "San Bernardino County Woman and Man Arrested on Indictment Alleging $2.1 Million Scheme to Illegally Get COVID Jobless Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-11-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470102+00:00",
+"day": "2024-11-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/bayside-state-prison-corrections-officer-sentenced-20-months-prison-violating-inmates",
+"title": "Bayside State Prison Corrections Officer Sentenced to 20 Months in Prison for Violating Inmates’ Civil Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-11-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470019+00:00",
+"day": "2024-11-05",
+"bf": 1
+}
+]

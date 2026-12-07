@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-texas-correctional-officer-sentenced-18-months-federal-prison-violating-civil-rights",
+"title": "Former Texas Correctional Officer Sentenced to 18 Months in Federal Prison for Violating Civil Rights of Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-09-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.441272+00:00",
+"day": "2020-09-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/chinese-national-facing-federal-indictment-bribery-public-official",
+"title": "Chinese National Facing Federal Indictment for Bribery of a Public Official",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-09-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.499066+00:00",
+"day": "2020-09-09",
+"bf": 1
+}
+]

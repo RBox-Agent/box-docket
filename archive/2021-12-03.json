@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-launches-investigation-mount-vernon-police-department",
+"title": "Justice Department Launches Investigation of the Mount Vernon Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2021-12-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.423655+00:00",
+"day": "2021-12-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/man-facing-federal-charges-selling-fraudulent-covid-19-vaccination-cards-and-distributing",
+"title": "Man Facing Federal Charges for Selling Fraudulent Covid-19 Vaccination Cards and Distributing Them Through a Mail Service",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2021-12-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.492863+00:00",
+"day": "2021-12-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/united-states-attorney-damian-williams-announces-investigation-mount-vernon-police",
+"title": "United States Attorney Damian Williams Announces Investigation Of The Mount Vernon Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "investigated",
+"pub": "2021-12-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.423604+00:00",
+"day": "2021-12-03",
+"bf": 1
+}
+]

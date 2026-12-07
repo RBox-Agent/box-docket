@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/west-virginia-correctional-officer-pleads-guilty-conspiracy-against-inmates-rights",
+"title": "West Virginia Correctional Officer Pleads Guilty to Conspiracy Against Inmates’ Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-04-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.595042+00:00",
+"day": "2026-04-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/luzerne-county-man-charged-pandemic-fraud-offenses",
+"title": "Luzerne County Man Charged With Pandemic Fraud Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-04-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.594980+00:00",
+"day": "2026-04-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/former-west-virginia-correctional-officer-pleads-guilty-conspiracy-against-inmates",
+"title": "Former West Virginia Correctional Officer Pleads Guilty to Conspiracy Against Inmates’ Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-04-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.595107+00:00",
+"day": "2026-04-01",
+"bf": 1
+}
+]

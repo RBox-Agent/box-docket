@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-police-officer-found-guilty-violating-arrestee-s-civil-rights-using-excessive-force",
+"title": "Former Police Officer Found Guilty of Violating an Arrestee’s Civil Rights by Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-11-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.474073+00:00",
+"day": "2021-11-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/georgia-supervisory-correctional-officer-indicted-obstruction-offenses-related-assault-inmate",
+"title": "Georgia Supervisory Correctional Officer Indicted on Obstruction Offenses Related to Assault on Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-11-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.375886+00:00",
+"day": "2021-11-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-new-bedford-man-sentenced-unemployment-fraud-related-covid-19-pandemic",
+"title": "Former New Bedford Man Sentenced for Unemployment Fraud Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-11-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.545427+00:00",
+"day": "2021-11-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/former-police-officer-department-defense-sentenced-stealing-government",
+"title": "Former Police Officer at the Department of Defense Sentenced for Stealing from the Government",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-11-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.545482+00:00",
+"day": "2021-11-18",
+"bf": 1
+}
+]

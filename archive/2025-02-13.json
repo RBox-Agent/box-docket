@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/justice-department-announces-successful-conclusion-agreement-evangeline-parish-sheriffs",
+"title": "Justice Department Announces Successful Conclusion of Agreement with Evangeline Parish Sheriff’s Office to Ensure Constitutional Policing",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2025-02-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.340176+00:00",
+"day": "2025-02-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-hi/pr/former-hawaii-ceo-sentenced-87-months-imprisonment-covid-relief-fraud-and-bank-fraud",
+"title": "Former Hawaii CEO Sentenced to 87 Months Imprisonment on Covid-Relief Fraud and Bank Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-02-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.385929+00:00",
+"day": "2025-02-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/boston-woman-sentenced-fraudulently-obtaining-covid-relief-funds",
+"title": "Boston Woman Sentenced for Fraudulently Obtaining COVID-Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-02-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.340040+00:00",
+"day": "2025-02-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/political-organizer-and-former-president-city-council-atlantic-city-pleads-guilty",
+"title": "Political Organizer And Former President Of City Council Of Atlantic City Pleads Guilty To Submitting Fraudulent Mail-In Ballots",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-02-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.385872+00:00",
+"day": "2025-02-13",
+"bf": 1
+}
+]

@@ -1,0 +1,86 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-correctional-officer-sentenced-assaulting-hawaii-inmate",
+"title": "Former Correctional Officer Sentenced for Assaulting a Hawaii Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-12-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.550596+00:00",
+"day": "2022-12-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-louisiana-police-officer-sentenced-abusing-arrestee",
+"title": "Former Louisiana Police Officer Sentenced for Abusing an Arrestee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-12-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.379071+00:00",
+"day": "2022-12-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndfl/pr/florida-state-representative-indicted-wire-fraud-money-laundering-and-making-false",
+"title": "Florida State Representative Indicted For Wire Fraud, Money Laundering, And Making False Statements",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2022-12-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.379031+00:00",
+"day": "2022-12-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndok/pr/former-police-officer-admits-lying-investigators-about-stealing-345-while-duty",
+"title": "Former Police Officer Admits to Lying to Investigators about Stealing $345 While On-Duty",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "investigated",
+"pub": "2022-12-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.550672+00:00",
+"day": "2022-12-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndwv/pr/five-charged-covid-fraud",
+"title": "Five charged with COVID fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-12-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.550704+00:00",
+"day": "2022-12-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/four-people-indicted-35-million-covid-19-testing-kickback-conspiracy",
+"title": "Four People Indicted in $3.5 Million COVID-19 Testing Kickback Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-12-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.379167+00:00",
+"day": "2022-12-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/former-monroe-police-officer-sentenced-abusing-arrestee",
+"title": "Former Monroe Police Officer Sentenced for Abusing Arrestee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-12-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.379107+00:00",
+"day": "2022-12-07",
+"bf": 1
+}
+]

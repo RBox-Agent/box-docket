@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-finds-civil-rights-violations-minneapolis-police-department-and-city",
+"title": "Justice Department Finds Civil Rights Violations by the Minneapolis Police Department and the City of Minneapolis",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-06-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.367412+00:00",
+"day": "2023-06-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edar/pr/paragould-man-who-shot-police-officers-sentenced-10-years-prison",
+"title": "Paragould Man Who Shot At Police Officers Sentenced To 10 Years In Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-06-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.586347+00:00",
+"day": "2023-06-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/broomall-businessman-sentenced-40-months-prison-stealing-ppp-funds-and-tax-evasion",
+"title": "Broomall Businessman Sentenced to 40 Months in Prison for Stealing PPP Funds and Tax Evasion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.367477+00:00",
+"day": "2023-06-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/three-mt-carmel-borough-police-officers-indicted-civil-rights-violations",
+"title": "Three Mt. Carmel Borough Police Officers Indicted For Civil Rights Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-06-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.586234+00:00",
+"day": "2023-06-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-federal-correctional-officer-sentenced-prison-paycheck-protection-program-fraud",
+"title": "Former federal correctional officer sentenced to prison for Paycheck Protection Program fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.586114+00:00",
+"day": "2023-06-16",
+"bf": 1
+}
+]

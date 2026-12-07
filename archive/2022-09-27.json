@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edpa/pr/former-us-congressman-and-philadelphia-political-operative-sentenced-30-months-prison",
+"title": "Former U.S. Congressman and Philadelphia Political Operative Sentenced to 30 Months in Prison for Election Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-09-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.537838+00:00",
+"day": "2022-09-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-naval-police-officer-charged-making-threats-interstate-commerce",
+"title": "Former Naval Police Officer Charged for Making Threats in Interstate Commerce",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-09-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.581037+00:00",
+"day": "2022-09-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/lackawanna-county-man-charged-covid-relief-fraud-credit-card-fraud-and-identity-theft",
+"title": "Lackawanna County Man Charged With Covid-Relief Fraud, Credit Card Fraud, And Identity Theft Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-09-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.469185+00:00",
+"day": "2022-09-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nh/pr/northwood-man-pleads-guilty-fraudulently-attempting-obtain-over-35-million-cares-act",
+"title": "Northwood Man Pleads Guilty to Fraudulently Attempting to Obtain Over $3.5 Million in CARES Act Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-09-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.537798+00:00",
+"day": "2022-09-27",
+"bf": 1
+}
+]

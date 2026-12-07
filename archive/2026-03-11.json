@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/new-orleans-woman-guilty-false-statements-irs-and-cares-act-fraud",
+"title": "New Orleans Woman Guilty of False Statements to the IRS and Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-03-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.420476+00:00",
+"day": "2026-03-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/former-florissant-police-officer-sentenced-24-months-prison-searching-womens-phones",
+"title": "Former Florissant Police Officer Sentenced to 24 Months in Prison for Searching Women’s Phones for Nude Images",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-03-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.420592+00:00",
+"day": "2026-03-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/former-nye-county-commissioner-indicted-covid-19-relief-fraud-totaling-more-500000",
+"title": "Former Nye County Commissioner Indicted For COVID-19 Relief Fraud Totaling More Than $500,000",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-03-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.420658+00:00",
+"day": "2026-03-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/man-sentenced-5-years-imprisonment-covid-19-fraud",
+"title": "Man Sentenced to 5 Years’ imprisonment for Covid-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-03-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.420527+00:00",
+"day": "2026-03-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/roanoke-woman-sentenced-paycheck-protection-fraud-scheme",
+"title": "Roanoke Woman Sentenced in Paycheck Protection Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-03-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.408543+00:00",
+"day": "2026-03-11",
+"bf": 1
+}
+]

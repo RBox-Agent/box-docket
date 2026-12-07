@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-co/pr/philadelphia-man-sentenced-78-months-covid-relief-fraud-and-international-money",
+"title": "Philadelphia Man Sentenced To 78 Months For COVID Relief Fraud And International Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-03-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.423953+00:00",
+"day": "2026-03-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/united-states-enters-settlement-new-york-city-housing-authority-resolve-alleged",
+"title": "United States Enters Into a Settlement With New York City Housing Authority to Resolve Alleged Violations of the Americans With Disabilities Act",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2026-03-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.423893+00:00",
+"day": "2026-03-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-passaic-county-correctional-officer-sentenced-17-months-prison-civil-rights",
+"title": "Former Passaic County Correctional Officer Sentenced to 17 Months in Prison for Civil Rights Violation and Conspiracy to Obstruct Justice in Connection with Assault of Pretrial Detainee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-03-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.423743+00:00",
+"day": "2026-03-03",
+"bf": 1
+}
+]

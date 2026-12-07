@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/cpa-pleads-guilty-committing-23-million-covid-era-loan-fraud",
+"title": "CPA Pleads Guilty to Committing $2.3 Million COVID-era Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.438347+00:00",
+"day": "2026-09-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/delaware-pastor-sentenced-18-months-prison-committing-over-500000-pandemic-relief",
+"title": "Delaware Pastor Sentenced to 18 Months in Prison for Committing Over $500,000 in Pandemic Relief Fraud and Tax Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.438423+00:00",
+"day": "2026-09-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndfl/pr/guilty-plea-air-force-reservist-ppp-loan-fraud-another-win-national-fraud-enforcement",
+"title": "Guilty Plea by Air Force Reservist for PPP Loan Fraud is Another Win for National Fraud Enforcement Division",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.564313+00:00",
+"day": "2026-09-29",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/justice-department-reaches-settlement-agreement-city-lexington-mississippi-regarding",
+"title": "Justice Department Reaches Settlement Agreement with City of Lexington, Mississippi, Regarding Lexington Police Department’s Unlawful Police Practices",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-10-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.562443+00:00",
+"day": "2026-10-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ct/pr/new-haven-man-pleads-guilty-pandemic-relief-program-fraud-offense",
+"title": "New Haven Man Pleads Guilty to Pandemic Relief Program Fraud Offense",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-10-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.562576+00:00",
+"day": "2026-10-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-hi/pr/waipahu-women-sentenced-two-years-prison-pandemic-and-tax-fraud-while-earning-millions",
+"title": "Waipahu Women Sentenced to Two Years in Prison for Pandemic and Tax Fraud While Earning Millions from an Unlicensed Construction Business",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-10-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.562523+00:00",
+"day": "2026-10-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/muncie-man-accused-falsely-requesting-over-1-million-covid-19-relief-tax-credits",
+"title": "Muncie Man Accused of Falsely Requesting over $1 Million in COVID-19 Relief Tax Credits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-10-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.347765+00:00",
+"day": "2026-10-16",
+"bf": 1
+}
+]

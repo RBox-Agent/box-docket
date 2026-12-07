@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/two-sentenced-over-5-years-prison-covid-19-unemployment-benefit-fraud-scheme",
+"title": "Two Sentenced to over 5 Years in Prison for COVID-19 Unemployment Benefit Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-07-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.503791+00:00",
+"day": "2021-07-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/leicester-woman-and-man-charged-superseding-indictment-covid-19-pandemic-scheme",
+"title": "Leicester Woman and Man Charged in Superseding Indictment in COVID-19 Pandemic Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-07-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.503736+00:00",
+"day": "2021-07-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndia/pr/armstrong-man-sentenced-federal-prison-defrauding-united-states-out-more-1-million",
+"title": "Armstrong Man Sentenced to Federal Prison for Defrauding the United States Out of More than $1 Million in Paycheck Protection Program Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-07-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.503835+00:00",
+"day": "2021-07-12",
+"bf": 1
+}
+]

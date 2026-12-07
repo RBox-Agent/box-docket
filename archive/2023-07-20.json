@@ -1,0 +1,86 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/doctor-and-office-manager-charged-13m-covid-19-loan-fraud-scheme",
+"title": "Doctor and Office Manager Charged for $1.3M COVID-19 Loan Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-07-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.501984+00:00",
+"day": "2023-07-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-secures-agreement-wyoming-school-district-address-discrimination-based",
+"title": "Justice Department Secures Agreement With Wyoming School District to Address Discrimination Based on Sex and Disability",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2023-07-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.502153+00:00",
+"day": "2023-07-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/former-lasd-deputy-agrees-plead-guilty-conspiring-violate-civil-rights-skateboarder",
+"title": "Former LASD Deputy Agrees to Plead Guilty to Conspiring to Violate the Civil Rights of Skateboarder Who Was Falsely Imprisoned",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-07-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.482885+00:00",
+"day": "2023-07-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/brockton-man-sentenced-pandemic-unemployment-fraud",
+"title": "Brockton Man Sentenced for Pandemic Unemployment Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-07-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.502272+00:00",
+"day": "2023-07-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/needham-police-officer-convicted-insider-trading-conspiracy",
+"title": "Needham Police Officer Convicted of Insider Trading Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-07-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.482923+00:00",
+"day": "2023-07-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/former-correctional-officer-indicted-wire-fraud-and-aggravated-identity-theft",
+"title": "Former Correctional Officer Indicted For Wire Fraud And Aggravated Identity Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-07-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.502050+00:00",
+"day": "2023-07-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/us-attorney-announces-indictment-mount-vernon-police-sergeant-violating-constitutional",
+"title": "U.S. Attorney Announces The Indictment Of Mount Vernon Police Sergeant For Violating The Constitutional Rights Of An Individual",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-07-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.502213+00:00",
+"day": "2023-07-20",
+"bf": 1
+}
+]

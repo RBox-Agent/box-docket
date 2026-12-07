@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-mississippi-deputy-warden-pleads-guilty-assaulting-inmate-parchman-prison",
+"title": "Former Mississippi Deputy Warden Pleads Guilty to Assaulting Inmate at Parchman Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-05-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.568882+00:00",
+"day": "2022-05-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-hi/pr/california-couple-charged-defrauding-paycheck-protection-program",
+"title": "California Couple Charged with Defrauding Paycheck Protection Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-05-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.569023+00:00",
+"day": "2022-05-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-hi/pr/former-kauai-county-council-member-sentenced-20-years-federal-prison",
+"title": "Former Kauai County Council Member Sentenced to 20 Years in Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-05-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.568916+00:00",
+"day": "2022-05-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/former-illinois-state-representative-sentenced-nearly-five-years-federal-prison",
+"title": "Former Illinois State Representative Sentenced to Nearly Five Years in Federal Prison for Participating in Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-05-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.523959+00:00",
+"day": "2022-05-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/paterson-police-sergeant-convicted-conspiracy-violate-civil-rights-and-filing-false",
+"title": "Paterson Police Sergeant Convicted of Conspiracy to Violate Civil Rights and Filing False Police Report",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-05-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.568967+00:00",
+"day": "2022-05-26",
+"bf": 1
+}
+]

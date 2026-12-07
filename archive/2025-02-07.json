@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/dumfries-man-pleads-guilty-nearly-150000-fraud-covid-relief-program",
+"title": "Dumfries man pleads guilty to nearly $150,000 fraud of COVID relief program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-02-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.430767+00:00",
+"day": "2025-02-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-massachusetts-state-senator-sentenced-18-months-prison-covid-and-tax-fraud",
+"title": "Former Massachusetts State Senator Sentenced to 18 Months in Prison for COVID and Tax Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2025-02-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.430651+00:00",
+"day": "2025-02-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-stoneham-auxiliary-police-officer-sentenced-27-months-prison-bribery-charges",
+"title": "Former Stoneham Auxiliary Police Officer Sentenced to 27 Months in Prison for Bribery Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-02-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.478144+00:00",
+"day": "2025-02-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mt/pr/former-whitefish-housing-authority-executive-director-sentenced-prison-embezzling",
+"title": "Former Whitefish Housing Authority executive director sentenced to prison for embezzling from organization; $144,842 restitution ordered",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-02-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.430719+00:00",
+"day": "2025-02-07",
+"bf": 1
+}
+]

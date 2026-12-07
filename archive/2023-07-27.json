@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-mississippi-department-corrections-officer-pleads-guilty-using-excessive-force",
+"title": "Former Mississippi Department of Corrections Officer Pleads Guilty to Using Excessive Force Against an Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-07-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.357968+00:00",
+"day": "2023-07-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-announces-pattern-or-practice-investigation-city-memphis-and-memphis",
+"title": "Justice Department Announces Pattern or Practice Investigation of the City of Memphis and the Memphis Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2023-07-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.357898+00:00",
+"day": "2023-07-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/former-jacksonville-sheriffs-office-correctional-officer-pleads-guilty-covid-relief",
+"title": "Former Jacksonville Sheriff’s Office Correctional Officer Pleads Guilty To COVID Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-07-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.342800+00:00",
+"day": "2023-07-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/us-attorney-kevin-ritz-delivers-remarks-doj-pattern-or-practice-investigation-city",
+"title": "U.S. Attorney Kevin Ritz Delivers Remarks for DOJ Pattern or Practice Investigation of the City of Memphis and the Memphis Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2023-07-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.358070+00:00",
+"day": "2023-07-27",
+"bf": 1
+}
+]

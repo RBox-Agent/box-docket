@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/la-county-sheriffs-deputy-pleads-guilty-obstructing-federal-investigation-crypto-mogul",
+"title": "L.A. County Sheriff’s Deputy Pleads Guilty to Obstructing Federal Investigation into Crypto ‘Mogul’ Threats Against Party Planner",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-03-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.590107+00:00",
+"day": "2026-03-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edky/pr/london-woman-sentenced-wire-fraud-and-money-laundering-conspiracy-involving-covid",
+"title": "London Woman Sentenced for Wire Fraud and Money Laundering Conspiracy Involving COVID Relief Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-03-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.590168+00:00",
+"day": "2026-03-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/charleston-county-school-board-member-indicted-bribery-and-covid-fraud",
+"title": "Charleston County School Board Member Indicted for Bribery and COVID Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "charged",
+"pub": "2026-03-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.464201+00:00",
+"day": "2026-03-17",
+"bf": 1
+}
+]

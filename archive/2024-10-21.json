@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/bank-manager-sentenced-65-months-prison-coordinating-multistate-covid-19-relief-program",
+"title": "Bank Manager Sentenced to 65 Months in Prison for Coordinating Multistate COVID-19 Relief Program Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-10-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.364491+00:00",
+"day": "2024-10-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/us-attorneys-office-announces-election-day-program-protect-election-workers-and-voting",
+"title": "U.S. Attorney’s Office Announces Election Day Program to Protect Election Workers and Voting Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2024-10-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.364594+00:00",
+"day": "2024-10-21",
+"bf": 1
+}
+]

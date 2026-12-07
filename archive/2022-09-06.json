@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edtx/pr/bowie-county-man-sentenced-covid-relief-fraud",
+"title": "Bowie County Man Sentenced for COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-09-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.484598+00:00",
+"day": "2022-09-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/man-sentenced-more-five-years-federal-prison-illegally-possessing-loaded-gun-and",
+"title": "Man Sentenced to More than Five Years in Federal Prison for Illegally Possessing Loaded Gun and Engaging in Covid-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-09-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.484565+00:00",
+"day": "2022-09-06",
+"bf": 1
+}
+]

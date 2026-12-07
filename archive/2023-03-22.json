@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/former-west-haven-city-employee-sentenced-13-months-federal-prison-stealing-covid-19",
+"title": "Former West Haven City Employee Sentenced to 13 Months in Federal Prison for Stealing COVID-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-03-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.493931+00:00",
+"day": "2023-03-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-mayor-les-irois-haiti-arrested-visa-fraud",
+"title": "Former Mayor of Les Irois, Haiti Arrested for Visa Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-03-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.493978+00:00",
+"day": "2023-03-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-warren-county-businessman-sentenced-three-years-prison-fraudulently-obtaining-18",
+"title": "Former Warren County Businessman Sentenced to Three Years in Prison for Fraudulently Obtaining $1.8 Million in COVID-19 Loans Meant for Small Businesses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-03-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.343590+00:00",
+"day": "2023-03-22",
+"bf": 1
+}
+]

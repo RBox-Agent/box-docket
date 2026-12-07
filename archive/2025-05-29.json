@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edwa/pr/two-people-sentenced-stealing-nearly-300000-covid-19-relief-money",
+"title": "Two People Sentenced for Stealing Nearly $300,000 in COVID-19 Relief Money",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.456956+00:00",
+"day": "2025-05-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/former-nypd-officer-and-accident-victim-call-center-owner-both-plead-guilty-bribery",
+"title": "Former NYPD Officer And Accident Victim Call Center Owner Both Plead Guilty To Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.456908+00:00",
+"day": "2025-05-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/illinois-man-charged-covid-fraud",
+"title": "Illinois man charged with COVID fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.504166+00:00",
+"day": "2025-05-29",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/woodbridge-man-sentenced-32-months-federal-prison-23-million-pandemic-relief-program",
+"title": "Woodbridge Man Sentenced to 32 Months in Federal Prison for $2.3 Million Pandemic Relief Program Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-12-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.494222+00:00",
+"day": "2025-12-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/former-correctional-officer-found-guilty-obstruction-justice-and-false-statements-after",
+"title": "Former Correctional Officer Found Guilty of Obstruction of Justice and False Statements After Trial",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-12-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.494307+00:00",
+"day": "2025-12-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/morris-county-company-settles-matter-alleging-it-received-improper-paycheck-protection-0",
+"title": "Morris County Company Settles Matter Alleging it Received Improper Paycheck Protection Program Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2025-12-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.494184+00:00",
+"day": "2025-12-15",
+"bf": 1
+}
+]

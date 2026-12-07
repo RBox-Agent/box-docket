@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndca/pr/two-san-francisco-women-charged-robbery-affecting-interstate-commerce-alleged-scheme",
+"title": "Two San Francisco Women Charged With Robbery Affecting Interstate Commerce In Alleged Scheme To Steal Merchandise While Threatening to Spread COVID-19",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-04-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.396912+00:00",
+"day": "2020-04-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/federal-law-enforcement-leaders-address-discrimination-amid-coronavirus-pandemic",
+"title": "Federal law enforcement leaders address discrimination amid Coronavirus pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-04-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.486313+00:00",
+"day": "2020-04-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/former-bossier-parish-sheriffs-office-deputy-pleads-guilty-felony-connection-steroid",
+"title": "Former Bossier Parish Sheriff&#039;s Office Deputy Pleads Guilty to Felony in Connection with Steroid Distribution Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-04-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.486217+00:00",
+"day": "2020-04-24",
+"bf": 1
+}
+]

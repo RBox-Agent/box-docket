@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/louisville-metro-police-officer-pleads-guilty-using-excessive-force",
+"title": "Louisville Metro Police Officer Pleads Guilty to Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.477054+00:00",
+"day": "2021-08-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/muncie-indiana-police-officer-pleads-guilty-misprision-felony-concealing-crime-committed",
+"title": "Muncie, Indiana Police Officer Pleads Guilty to Misprision of Felony for Concealing Crime Committed by Another Officer",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.582578+00:00",
+"day": "2021-08-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/muncie-police-officer-pleads-guilty-concealing-crime-committed-another-officer",
+"title": "Muncie Police Officer Pleads Guilty for Concealing Crime Committed by Another Officer",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.582470+00:00",
+"day": "2021-08-04",
+"bf": 1
+}
+]

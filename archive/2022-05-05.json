@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/lebanon-county-man-sentenced-10-months-imprisonment-fraudulently-obtaining-pandemic",
+"title": "Lebanon County Man Sentenced To 10 Months’ Imprisonment For Fraudulently Obtaining Pandemic Unemployment Assistance",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-05-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.509759+00:00",
+"day": "2022-05-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/two-puerto-rico-mayors-charged-accepting-bribes",
+"title": "Two Puerto Rico Mayors Charged with Accepting Bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-05-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.509805+00:00",
+"day": "2022-05-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ri/pr/providence-man-sentenced-wide-ranging-bank-fraud-and-covid-small-business-loan-schemes",
+"title": "Providence Man Sentenced in Wide-Ranging Bank Fraud and COVID Small Business Loan Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-05-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.509695+00:00",
+"day": "2022-05-05",
+"bf": 1
+}
+]

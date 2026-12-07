@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/man-accused-730000-pandemic-loan-fraud-appears-federal-court-st-louis",
+"title": "Man Accused of $730,000 Pandemic Loan Fraud Appears in Federal Court in St. Louis",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-09-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.335960+00:00",
+"day": "2023-09-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-stoneham-police-officer-pleads-guilty-defrauding-three-landlords",
+"title": "Former Stoneham Police Officer Pleads Guilty to Defrauding Three Landlords",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-09-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.522399+00:00",
+"day": "2023-09-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/two-illinois-businessmen-charged-78-million-covid-relief-fraud",
+"title": "Two Illinois Businessmen Charged in $7.8 Million Covid-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-09-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.522349+00:00",
+"day": "2023-09-20",
+"bf": 1
+}
+]

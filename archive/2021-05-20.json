@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ednc/pr/high-speed-chase-and-shooting-police-leads-federal-prison-sentence",
+"title": "High Speed Chase and Shooting at Police Leads to Federal Prison Sentence",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2021-05-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.498112+00:00",
+"day": "2021-05-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/virginia-beach-businessman-sentenced-covid-relief-fraud-scheme",
+"title": "Virginia Beach Businessman Sentenced for COVID-Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.406371+00:00",
+"day": "2021-05-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ne/pr/lincoln-man-sentenced-covid-related-epa-violation",
+"title": "Lincoln Man Sentenced for COVID-Related EPA Violation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.341386+00:00",
+"day": "2021-05-20",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-louisville-kentucky-metro-police-officer-indicted-using-excessive-force",
+"title": "Former Louisville, Kentucky, Metro Police Officer Indicted for Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-03-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.546720+00:00",
+"day": "2022-03-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ednc/pr/north-carolina-man-sentenced-17-million-covid-19-fraud",
+"title": "Garner Man Sentenced for $1.7 Million COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.422482+00:00",
+"day": "2022-03-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/middlesex-county-man-admits-16-million-paycheck-protection-program-and-economic-injury",
+"title": "Middlesex County Man Admits $1.6 Million Paycheck Protection Program and Economic Injury Disaster Loan Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2022-03-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.546644+00:00",
+"day": "2022-03-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/former-caddo-parish-commissioner-and-sister-sentenced-time-federal-prison",
+"title": "Former Caddo Parish Commissioner and Sister Sentenced to Time in Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.439626+00:00",
+"day": "2022-03-16",
+"bf": 1
+}
+]

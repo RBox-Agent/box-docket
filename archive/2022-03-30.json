@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/connecticut-couple-pays-169k-resolve-allegations-covid-relief-loan-fraud",
+"title": "Connecticut Couple Pays $169K to Resolve Allegations of Covid-Relief Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2022-03-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.563294+00:00",
+"day": "2022-03-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/rensselaer-man-pleads-guilty-pandemic-related-fraud-charges",
+"title": "Rensselaer Man Pleads Guilty to Pandemic-Related Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.422443+00:00",
+"day": "2022-03-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/castlewood-man-sentenced-prison-defrauding-government-pandemic-unemployment-scheme",
+"title": "Castlewood Man Sentenced to Prison for Defrauding Government in Pandemic Unemployment Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.573977+00:00",
+"day": "2022-03-30",
+"bf": 1
+}
+]

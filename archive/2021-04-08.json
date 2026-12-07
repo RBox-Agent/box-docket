@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/colorado-physician-charged-misappropriating-thousands-three-different-covid-relief-programs",
+"title": "Colorado Physician Charged for Misappropriating Thousands from Three Different COVID Relief Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.572348+00:00",
+"day": "2021-04-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/baltimore-police-department-officer-facing-federal-indictment-stealing-approximately",
+"title": "Baltimore Police Department Officer Facing Federal Indictment for Stealing Approximately $10,000 From Funds Seized in Execution of Search Warrant, and Then Making False Statements to FBI Investigators",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.572487+00:00",
+"day": "2021-04-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/man-who-set-fire-chicago-police-vehicle-during-civil-unrest-pleads-guilty-federal-court",
+"title": "Man Who Set Fire to Chicago Police Vehicle During Civil Unrest Pleads Guilty In Federal Court",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.572398+00:00",
+"day": "2021-04-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/ithaca-man-charged-covid-19-relief-fraud",
+"title": "Ithaca Man Charged With COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.368047+00:00",
+"day": "2021-04-08",
+"bf": 1
+}
+]

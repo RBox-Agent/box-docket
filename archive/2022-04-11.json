@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-md/pr/baltimore-police-detective-convicted-federal-charges-conspiracy-deprive-civil-rights",
+"title": "Baltimore Police Detective Convicted on Federal Charges of Conspiracy to Deprive Civil Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.559103+00:00",
+"day": "2022-04-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/former-federal-official-sentenced-prison-contract-bribery-conspiracy-and-tax-fraud",
+"title": "Former Federal Official Sentenced To Prison For Contract Bribery Conspiracy And Tax Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.559134+00:00",
+"day": "2022-04-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/former-indiana-state-senator-pleads-guilty-federal-campaign-finance-violation-and",
+"title": "Former Indiana State Senator Pleads Guilty to Federal Campaign Finance Violation and Making False Statements to the FBI",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.591577+00:00",
+"day": "2022-04-11",
+"bf": 1
+}
+]

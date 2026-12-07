@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/waterbury-man-sentenced-4-years-federal-prison-theft-pandemic-unemployment-benefits",
+"title": "Waterbury Man Sentenced to 4 Years in Federal Prison for Theft of Pandemic Unemployment Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.457675+00:00",
+"day": "2024-01-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/baltimore-man-sentenced-two-years-federal-prison-fraudulently-obtaining-covid-19-cares",
+"title": "Baltimore Man Sentenced to Two Years in Federal Prison for Fraudulently Obtaining COVID-19 CARES Act Paycheck Protection Program Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.457765+00:00",
+"day": "2024-01-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/threat-made-police-about-possible-mass-shooting-leads-federal-prison-sentence-local",
+"title": "Threat Made to Police about Possible Mass Shooting Leads to Federal Prison Sentence for Local Man",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2024-01-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.393415+00:00",
+"day": "2024-01-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdok/pr/florida-man-pleads-guilty-defrauding-small-business-administration-obtain-covid-relief",
+"title": "Florida Man Pleads Guilty to Defrauding Small Business Administration to Obtain COVID Relief Loan while in Federal Custody",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.457722+00:00",
+"day": "2024-01-10",
+"bf": 1
+}
+]

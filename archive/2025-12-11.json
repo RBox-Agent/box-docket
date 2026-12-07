@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/two-men-sentenced-17m-covid-19-unemployment-fraud",
+"title": "Two Men Sentenced for $17M COVID-19 Unemployment Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-12-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.558956+00:00",
+"day": "2025-12-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/new-orleans-woman-charged-cares-act-fraud",
+"title": "New Orleans Woman Charged With Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-12-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.491824+00:00",
+"day": "2025-12-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/york-tax-preparer-pleads-guilty-bank-fraud-submission-fraudulent-ppp-loan-applications",
+"title": "York Tax Preparer Pleads Guilty To Bank Fraud For Submission Of Fraudulent PPP Loan Applications",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-12-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.491779+00:00",
+"day": "2025-12-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/former-canton-municipal-utilities-commissioner-and-former-canton-city-engineer",
+"title": "Former Canton Municipal Utilities Commissioner and Former Canton City Engineer Sentenced to 7 and 12 Years Prison for Bribery Scheme in Federal",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-12-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.559061+00:00",
+"day": "2025-12-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-vi/pr/former-vipd-commissioner-and-former-omb-director-found-guilty-all-counts-federal",
+"title": "FORMER VIPD COMMISSIONER AND FORMER OMB DIRECTOR FOUND GUILTY ON ALL COUNTS IN FEDERAL CORRUPTION TRIAL",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-12-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.381867+00:00",
+"day": "2025-12-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-vt/pr/company-pay-102000-resolve-civil-fraud-allegations-related-pandemic-loan",
+"title": "Company to Pay $102,000 to Resolve Civil Fraud Allegations Related to Pandemic Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-12-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.491920+00:00",
+"day": "2025-12-11",
+"bf": 1
+}
+]

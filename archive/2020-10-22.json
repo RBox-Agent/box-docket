@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/five-charged-connection-covid-relief-fraud-scheme",
+"title": "Five Charged in Connection with COVID-Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-10-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.555834+00:00",
+"day": "2020-10-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edwa/pr/clarkston-business-owner-and-federal-government-contracting-officer-indicted-bribery",
+"title": "Clarkston Business Owner and Federal Government Contracting Officer Indicted for Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-10-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.555924+00:00",
+"day": "2020-10-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdga/pr/guilty-verdict-first-mdga-jury-trial-covid-19-precautions-began",
+"title": "Guilty Verdict In First MDGA Jury Trial Since COVID-19 Precautions Began",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-10-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.365118+00:00",
+"day": "2020-10-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdal/pr/former-selma-police-department-officer-pleads-guilty-obstruction-justice-charges",
+"title": "Former Selma Police Department Officer Pleads Guilty to Obstruction of Justice Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-10-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.365168+00:00",
+"day": "2020-10-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/texan-pleads-guilty-cares-act-unemployment-fraud-scheme",
+"title": "Texan pleads guilty in CARES Act unemployment fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-10-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.464004+00:00",
+"day": "2020-10-22",
+"bf": 1
+}
+]

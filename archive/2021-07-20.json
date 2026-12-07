@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-new-bedford-police-union-treasurer-agrees-plead-guilty-stealing-union-funds",
+"title": "Former New Bedford Police Union Treasurer Agrees to Plead Guilty to Stealing Union Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-07-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.374709+00:00",
+"day": "2021-07-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndin/pr/south-bend-housing-authority-former-executive-director-and-others",
+"title": "South Bend Housing Authority Former Executive Director and Others",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2021-07-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.374786+00:00",
+"day": "2021-07-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/former-police-officer-gets-30-years-violating-civil-rights-two-men",
+"title": "Former police officer gets 30 years for violating the civil rights of two men",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2021-07-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.521856+00:00",
+"day": "2021-07-20",
+"bf": 1
+}
+]

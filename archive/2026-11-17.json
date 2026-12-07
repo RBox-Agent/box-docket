@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-co/pr/parker-man-sentenced-covid-19-related-fraud",
+"title": "Parker Man Sentenced For COVID-19 Related Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.560739+00:00",
+"day": "2026-11-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/lancaster-county-man-sentenced-15-months-prison-defrauding-pandemic-broadband",
+"title": "Lancaster County Man Sentenced to 15 Months in Prison for Defrauding Pandemic Broadband Assistance Program of More Than $741,000",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.520141+00:00",
+"day": "2026-11-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdal/pr/former-mobile-county-sheriffs-office-employee-pleads-guilty-bank-fraud-money",
+"title": "Former Mobile County Sheriff’s Office Employee Pleads Guilty to Bank Fraud, Money Laundering, and Tax Evasion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.560807+00:00",
+"day": "2026-11-17",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-sues-caroline-county-virginia-commissioner-revenue-disability",
+"title": "Justice Department Sues Caroline County, Virginia Commissioner of the Revenue for Disability Discrimination",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-02-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.587583+00:00",
+"day": "2020-02-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/kentucky-correctional-officers-sentenced-beating-handcuffed-detainee-and-attempting-cover",
+"title": "Kentucky Correctional Officers Sentenced for Beating Handcuffed Detainee and Attempting to Cover Up the Assault",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-02-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.587371+00:00",
+"day": "2020-02-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/former-baltimore-mayor-catherine-pugh-sentenced-three-years-federal-prison-fraud",
+"title": "Former Baltimore Mayor Catherine Pugh Sentenced to Three Years in Federal Prison for Fraud Conspiracy and Tax Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-02-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.587276+00:00",
+"day": "2020-02-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/paterson-police-sergeant-charged-conspiracy-violate-civil-rights-and-filing-false-police",
+"title": "Paterson Police Sergeant Charged With Conspiracy To Violate Civil Rights And Filing False Police Report",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-02-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.587448+00:00",
+"day": "2020-02-27",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndil/pr/city-chicago-alderman-and-her-chief-staff-indicted-federal-bribery-charges",
+"title": "City of Chicago Alderman and Her Chief of Staff Indicted on Federal Bribery Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.381508+00:00",
+"day": "2021-07-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/sussex-county-man-admits-fraudulently-obtaining-56-million-loan-meant-help-small",
+"title": "Sussex County Man Admits Fraudulently Obtaining $5.6 Million Loan Meant to Help Small Businesses During COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2021-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.381453+00:00",
+"day": "2021-07-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/oregon-man-pleads-guilty-role-covid-relief-fraud-scheme",
+"title": "Oregon Man Pleads Guilty for Role in Covid-Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.381553+00:00",
+"day": "2021-07-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdal/pr/ex-corrections-officer-trainee-sentenced-federal-court",
+"title": "Ex-Corrections Officer Trainee Sentenced in Federal Court",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.381582+00:00",
+"day": "2021-07-01",
+"bf": 1
+}
+]

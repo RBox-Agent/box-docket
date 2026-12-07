@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-ceo-indicted-misleading-investors-about-covid-19-rapid-test-kits",
+"title": "Former CEO Indicted for Misleading Investors about COVID-19 Rapid Test Kits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-05-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.381744+00:00",
+"day": "2022-05-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/st-joseph-police-officer-and-his-wife-indicted-99000-fraud-scheme-against-fraternal",
+"title": "St. Joseph Police Officer and His Wife Indicted for $99,000 Fraud Scheme Against Fraternal Order of Police",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-05-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.381823+00:00",
+"day": "2022-05-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/southwest-virginia-man-sentenced-57-months-role-massive-pandemic-unemployment-fraud",
+"title": "Southwest Virginia Man Sentenced to 57 Months for Role in Massive Pandemic Unemployment Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-05-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.381679+00:00",
+"day": "2022-05-31",
+"bf": 1
+}
+]

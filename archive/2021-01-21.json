@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/man-pleads-guilty-covid-19-relief-fraud-scheme",
+"title": "Man Pleads Guilty to COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-01-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.484006+00:00",
+"day": "2021-01-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/former-jackson-police-officer-pleads-guilty-obstruction-federal-investigation",
+"title": "Former Jackson Police Officer Pleads Guilty to Obstruction of a Federal Investigation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-01-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.483858+00:00",
+"day": "2021-01-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/issaquah-washington-man-pleads-guilty-covid-19-relief-fraud-scheme",
+"title": "Issaquah, Washington man pleads guilty to COVID-19 relief fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-01-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.484058+00:00",
+"day": "2021-01-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/purported-biotech-executive-charged-introducing-misbranded-drug-interstate-commerce",
+"title": "Purported biotech executive charged with introducing misbranded drug into interstate commerce for distribution of “COVID-19 vaccine”",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-01-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.483969+00:00",
+"day": "2021-01-21",
+"bf": 1
+}
+]

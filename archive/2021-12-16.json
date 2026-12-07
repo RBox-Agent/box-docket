@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-florida-men-plead-guilty-35-million-covid-19-relief-fraud-scheme",
+"title": "Two Florida Men Plead Guilty to $35 Million COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.354986+00:00",
+"day": "2021-12-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edky/pr/woodford-county-man-pleads-guilty-wire-fraud-connection-fraudulently-obtained-covid",
+"title": "Woodford County Man Pleads Guilty to Wire Fraud in Connection with Fraudulently Obtained COVID Relief Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.354858+00:00",
+"day": "2021-12-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/chester-county-woman-sentenced-over-one-year-stealing-pandemic-unemployment-assistance",
+"title": "Chester County Woman Sentenced to Over One Year for Stealing Pandemic Unemployment Assistance Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.355074+00:00",
+"day": "2021-12-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/hampton-man-pleads-guilty-seeking-fraudulent-irs-covid-relief",
+"title": "Hampton man pleads guilty to seeking fraudulent IRS COVID relief",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.354911+00:00",
+"day": "2021-12-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/former-mayor-aguas-buenas-pleads-guilty-accepting-bribes-exchange-ten-year-municipal",
+"title": "Former Mayor of Aguas Buenas Pleads Guilty to Accepting Bribes in Exchange for Ten Year Municipal Contract",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.354674+00:00",
+"day": "2021-12-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ut/pr/taylorsville-woman-charged-making-false-statements-obtain-millions-dollars-ppp-loans",
+"title": "Taylorsville Woman Charged with Making False Statements to Obtain Millions of Dollars in PPP Loans.",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.354770+00:00",
+"day": "2021-12-16",
+"bf": 1
+}
+]

@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-mayoral-candidate-charged-stealing-paycheck-protection-program",
+"title": "Former mayoral candidate charged with stealing from the Paycheck Protection Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-03-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.432703+00:00",
+"day": "2021-03-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/dayton-investigation-security-business-owner-sentenced-prison-covid-relief-fraud",
+"title": "Dayton ‘investigation &amp; security’ business owner sentenced to prison for COVID-relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-03-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.569384+00:00",
+"day": "2021-03-16",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/new-orleans-man-guilty-cares-act-fraud-and-money-laundering",
+"title": "New Orleans Man Guilty of Cares Act Fraud and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-09-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.370758+00:00",
+"day": "2025-09-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdga/pr/central-georgia-woman-found-guilty-pandemic-loan-fraud-scheme",
+"title": "Central Georgia Woman Found Guilty of Pandemic Loan Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-09-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.349439+00:00",
+"day": "2025-09-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/canadian-man-sentenced-following-trial-convictions-pandemic-fraud",
+"title": "Canadian Man Sentenced Following Trial Convictions for Pandemic Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-09-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.349394+00:00",
+"day": "2025-09-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ne/pr/former-state-official-and-lincoln-club-owner-indicted",
+"title": "Former State Official and Lincoln Club Owner Indicted",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2025-09-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.370680+00:00",
+"day": "2025-09-25",
+"bf": 1
+}
+]

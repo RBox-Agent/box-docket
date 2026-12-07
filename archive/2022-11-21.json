@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-supervisory-correctional-officer-sentenced-abusing-hawaii-inmate-and-leading",
+"title": "Former Supervisory Correctional Officer Sentenced for Abusing a Hawaii Inmate and Leading a Conspiracy to Cover Up the Beating",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.554288+00:00",
+"day": "2022-11-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-tribal-official-sentenced-prison-bribery-scheme",
+"title": "Former Tribal Official Sentenced to Prison for Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.554383+00:00",
+"day": "2022-11-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/north-texas-couple-charged-684000-paycheck-protection-program-fraud",
+"title": "North Texas Couple Charged With $684,000 Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.582372+00:00",
+"day": "2022-11-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ri/pr/coventry-woman-admits-fraudulently-applying-and-receiving-covid-unemployment-benefits",
+"title": "Coventry Woman Admits to Fraudulently Applying for and Receiving COVID Unemployment Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2022-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.582225+00:00",
+"day": "2022-11-21",
+"bf": 1
+}
+]

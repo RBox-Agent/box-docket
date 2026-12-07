@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/california-political-consultant-and-former-public-official-pleads-guilty-conspiracy",
+"title": "California Political Consultant and Former Public Official Pleads Guilty to Conspiracy to Commit Fraud, Filing a False Tax Return, and Making False Statements",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-05-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.348665+00:00",
+"day": "2026-05-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/kansas-city-man-sentenced-36-months-covid-19-fraud",
+"title": "Kansas City Man Sentenced to 36 Months for Covid-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-05-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.348704+00:00",
+"day": "2026-05-14",
+"bf": 1
+}
+]

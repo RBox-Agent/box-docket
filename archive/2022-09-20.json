@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/dc-man-sentenced-prison-attempting-steal-more-31-million-covid-19-funds",
+"title": "D.C. Man Sentenced to 10 Years in Prison For Attempting to Steal More than $31 Million in COVID-19 Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-09-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.345830+00:00",
+"day": "2022-09-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-macomb-county-public-works-commissioner-anthony-marrocco-pleads-guilty-extortion",
+"title": "Former Macomb County Public Works Commissioner Anthony Marrocco Pleads Guilty to Extortion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-09-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.345926+00:00",
+"day": "2022-09-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndia/pr/iowa-woman-sentenced-federal-prison-covid-19-related-benefit-fraud-and-money-laundering",
+"title": "Iowa Woman Sentenced to Federal Prison for COVID-19 Related Benefit Fraud and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-09-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.505933+00:00",
+"day": "2022-09-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/former-south-georgia-pastor-tax-preparer-sentenced-federal-prison-covid-19-relief-fraud",
+"title": "Former South Georgia pastor, tax preparer sentenced to federal prison for COVID-19 relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-09-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.345869+00:00",
+"day": "2022-09-20",
+"bf": 1
+}
+]

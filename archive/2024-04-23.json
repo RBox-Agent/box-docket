@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-new-mexico-sheriffs-office-deputy-pleads-guilty-violating-civil-rights-arrestee-and",
+"title": "Former New Mexico Sheriff’s Office Deputy Pleads Guilty to Violating Civil Rights of Arrestee and Obstruction of Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-04-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.561801+00:00",
+"day": "2024-04-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-weymouth-police-officer-pleads-guilty-assaulting-man-during-arrest",
+"title": "Former Weymouth Police Officer Pleads Guilty to Assaulting a Man During an Arrest",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-04-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.592565+00:00",
+"day": "2024-04-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/deepwater-man-sentenced-500000-cares-act-fraud",
+"title": "Deepwater Man Sentenced for $500,000 CARES Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-04-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.561706+00:00",
+"day": "2024-04-23",
+"bf": 1
+}
+]

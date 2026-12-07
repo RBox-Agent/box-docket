@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-announces-investigation-louisiana-state-police",
+"title": "Justice Department Announces Investigation of the Louisiana State Police",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2022-06-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.403959+00:00",
+"day": "2022-06-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/new-jersey-business-owner-admits-defrauding-over-75-victims-more-27-million-nationwide-scheme",
+"title": "New Jersey Business Owner Admits Defrauding Over 75 Victims of More Than $2.7 Million in Nationwide Scheme to Sell Pesticides Falsely Billed as Registered with EPA and Approved to Kill Coronavirus",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2022-06-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.403850+00:00",
+"day": "2022-06-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdla/pr/justice-department-announces-investigation-louisiana-state-police",
+"title": "Justice Department Announces Investigation of Louisiana State Police",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2022-06-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.404049+00:00",
+"day": "2022-06-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mn/pr/former-minneapolis-police-officer-sentenced-prison-civil-rights-violations-and-stealing",
+"title": "Former Minneapolis Police Officer Sentenced to Prison for Civil Rights Violations and Stealing Controlled Substances",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-06-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.403910+00:00",
+"day": "2022-06-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndok/pr/woman-sentenced-leading-paycheck-protection-program-loan-scheme",
+"title": "Woman Sentenced for Leading a Paycheck Protection Program Loan Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-06-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.404004+00:00",
+"day": "2022-06-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/burlington-county-businessman-admits-defrauding-over-75-victims-more-27-million-scheme",
+"title": "Burlington County Businessman Admits Defrauding Over 75 Victims of More Than $2.7 Million in Scheme to Sell Pesticides He Claimed Would Kill Coronavirus",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2022-06-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.403655+00:00",
+"day": "2022-06-09",
+"bf": 1
+}
+]

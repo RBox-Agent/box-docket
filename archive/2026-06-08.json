@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/orlando-resident-charged-mortgage-and-covid-relief-fraud",
+"title": "Orlando Resident Charged with Mortgage and COVID Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-06-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.499948+00:00",
+"day": "2026-06-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/nine-coconspirators-convicted-drug-money-laundering-45-million-covid-19-relief-fraud",
+"title": "Nine coconspirators convicted in drug, money laundering, $4.5 million COVID-19 relief fraud conspiracies",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-06-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.499896+00:00",
+"day": "2026-06-08",
+"bf": 1
+}
+]

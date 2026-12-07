@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/man-sentenced-covid-19-relief-fraud",
+"title": "Man Sentenced for COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-07-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.442770+00:00",
+"day": "2021-07-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-police-auto-repair-technician-agrees-plead-guilty-wire-fraud-charges",
+"title": "Former Boston Police Auto Repair Technician Agrees to Plead Guilty to Wire Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-07-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.442740+00:00",
+"day": "2021-07-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/cleveland-city-councilman-convicted-federal-program-theft-tax-violations-witness",
+"title": "Cleveland City Councilman Convicted of Federal Program Theft, Tax Violations, Witness Tampering and Falsifying Records",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-07-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.442813+00:00",
+"day": "2021-07-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/owner-local-marketing-business-pleads-guilty-covid-relief-fraud",
+"title": "Owner of local marketing business pleads guilty to COVID relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-07-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.442319+00:00",
+"day": "2021-07-30",
+"bf": 1
+}
+]

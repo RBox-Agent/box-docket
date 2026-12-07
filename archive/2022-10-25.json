@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-tribal-official-pleads-guilty-bribery-scheme",
+"title": "Former Tribal Official Pleads Guilty to Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-10-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.432541+00:00",
+"day": "2022-10-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nh/pr/california-man-pleads-guilty-fraudulently-attempting-obtain-over-35-million-cares-act",
+"title": "California Man Pleads Guilty to Fraudulently Attempting to Obtain Over $3.5 Million in CARES Act Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-10-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.432501+00:00",
+"day": "2022-10-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/eight-more-defendants-charged-covid-19-relief-fraud-schemes",
+"title": "Eight more defendants charged in COVID-19 relief fraud schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-10-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.592446+00:00",
+"day": "2022-10-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/former-memphis-police-officer-sentenced-12-years-criminal-civil-rights-violations",
+"title": "Former Memphis Police Officer Sentenced to 12 Years for Criminal Civil Rights Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-10-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.432592+00:00",
+"day": "2022-10-25",
+"bf": 1
+}
+]

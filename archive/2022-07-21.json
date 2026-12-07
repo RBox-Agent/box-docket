@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-louisiana-police-chief-and-city-councilmember-plead-guilty-vote-buying-conspiracy",
+"title": "Former Louisiana Police Chief and City Councilmember Plead Guilty in Vote-Buying Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-07-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.515543+00:00",
+"day": "2022-07-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-minneapolis-police-officer-thomas-lane-sentenced-30-months-prison-depriving-george",
+"title": "Former Minneapolis Police Officer Thomas Lane Sentenced to 30 Months in Prison for Depriving George Floyd of His Constitutional Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-07-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.515631+00:00",
+"day": "2022-07-21",
+"bf": 1
+}
+]

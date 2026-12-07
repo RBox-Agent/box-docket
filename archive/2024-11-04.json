@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-us-capitol-police-officer-sentenced-federal-civil-rights-violation-related-vehicular",
+"title": "Former U.S. Capitol Police Officer Sentenced for Federal Civil Rights Violation Related to Vehicular Crash Involving a Motorcyclist",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.577079+00:00",
+"day": "2024-11-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-us-capitol-police-officer-sentenced-violating-citizens-civil-rights-2020",
+"title": "Former U.S. Capitol Police Officer Sentenced for Violating a Citizen’s Civil Rights in 2020",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.577139+00:00",
+"day": "2024-11-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/bellair-man-indicted-covid-loan-fraud-using-deceased-former-business-partners-0",
+"title": "Bellair Man Indicted For COVID Loan Fraud Using Deceased Former Business Partner’s Identity",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.399790+00:00",
+"day": "2024-11-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndwv/pr/three-correctional-officers-admit-violating-civil-rights",
+"title": "Three Correctional Officers Admit to Violating Civil Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470175+00:00",
+"day": "2024-11-04",
+"bf": 1
+}
+]

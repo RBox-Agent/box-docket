@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edtn/pr/former-state-employee-and-her-husband-plead-guilty-conspiracy-unlawfully-produce",
+"title": "Former State Employee and Her Husband Plead Guilty to Conspiracy to Unlawfully Produce Tennessee Driver&#039;s Licence",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-12-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.479224+00:00",
+"day": "2023-12-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/former-city-chicago-alderman-convicted-federal-racketeering-bribery-and-extortion",
+"title": "Former City of Chicago Alderman Convicted on Federal Racketeering, Bribery, and Extortion Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-12-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.536779+00:00",
+"day": "2023-12-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/former-cincinnati-city-councilman-sentenced-24-months-prison-accepting-bribes",
+"title": "Former Cincinnati city councilman sentenced to 24 months in prison for accepting bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-12-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.564622+00:00",
+"day": "2023-12-21",
+"bf": 1
+}
+]

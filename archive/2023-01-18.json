@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/four-hawaii-correctional-officers-sentenced-abusing-inmate-and-conspiring-cover-abuse",
+"title": "Four Hawaii Correctional Officers Sentenced for Abusing Inmate and Conspiring to Cover Up Abuse",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-01-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.538768+00:00",
+"day": "2023-01-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edar/pr/former-arkansas-state-senator-and-representative-sentenced-role-multimillion-dollar",
+"title": "Former Arkansas State Senator and Representative Sentenced for Role in Multimillion-Dollar Bribery Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2023-01-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.538886+00:00",
+"day": "2023-01-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/individual-sentenced-30-months-prison-laundering-unemployment-benefits-and-pandemic",
+"title": "Individual Sentenced to 30 Months in Prison for Laundering Unemployment Benefits and Pandemic Unemployment Assistance Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-01-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.538836+00:00",
+"day": "2023-01-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ut/pr/utah-doctor-and-co-defendants-charged-running-covid-19-vaccine-scheme-defraud-government",
+"title": "Utah Doctor and Co-Defendants Charged for Running a COVID-19 Vaccine Scheme to Defraud the Government and CDC",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-01-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.496394+00:00",
+"day": "2023-01-18",
+"bf": 1
+}
+]

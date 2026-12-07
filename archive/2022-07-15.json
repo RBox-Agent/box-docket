@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-launches-investigation-maryland-department-state-police-under-title-vii",
+"title": "Justice Department Launches Investigation of Maryland Department of State Police Under Title VII of the Civil Rights Act of 1964",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2022-07-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.394964+00:00",
+"day": "2022-07-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/maryland-us-attorney-s-office-and-us-justice-department-launch-investigation-maryland",
+"title": "Maryland U.S. Attorney’s Office and U.S. Justice Department Launch Investigation of Maryland Department of State Police Under Title VII of the Civil Rights Act of 1964",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2022-07-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.395089+00:00",
+"day": "2022-07-15",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ak/pr/sterling-businessman-indicted-covid-19-relief-fund-fraud",
+"title": "Sterling businessman indicted for Covid-19 relief fund fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-04-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.509978+00:00",
+"day": "2024-04-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/passaic-county-correctional-officer-admits-conspiracy-obstruct-justice-connection-civil",
+"title": "Passaic County Correctional Officer Admits Conspiracy to Obstruct Justice in Connection with Civil Rights Investigation Involving Assault of Pretrial Detainee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "investigated",
+"pub": "2024-04-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.510108+00:00",
+"day": "2024-04-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-vt/pr/indictment-returned-arson-burlington-office-senator-sanders",
+"title": "Indictment Returned for Arson at Burlington Office of Senator Sanders",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-04-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.510163+00:00",
+"day": "2024-04-18",
+"bf": 1
+}
+]

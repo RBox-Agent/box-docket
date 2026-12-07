@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-secures-settlement-florida-school-district-protect-students-disabilities",
+"title": "Justice Department Secures Settlement with Florida School District to Protect Students with Disabilities",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2022-12-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.454856+00:00",
+"day": "2022-12-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ct/pr/felon-pleads-guilty-ppp-loan-fraud-money-laundering-and-drug-offenses",
+"title": "Felon Pleads Guilty to PPP Loan Fraud, Money Laundering and Drug Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-12-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.529384+00:00",
+"day": "2022-12-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ri/pr/north-providence-woman-sentenced-defrauding-federal-housing-administration-business-and",
+"title": "North Providence Woman Sentenced for Defrauding the Federal Housing Administration, Business and Unemployment COVID Relief Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-12-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.454765+00:00",
+"day": "2022-12-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/former-coral-springs-police-officer-ordered-pay-restitution-covid-19-relief-fraud",
+"title": "Former Coral Springs Police Officer Ordered to Pay Restitution for COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2022-12-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.529487+00:00",
+"day": "2022-12-21",
+"bf": 1
+}
+]

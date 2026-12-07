@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/former-dallas-police-department-sergeant-sentenced-28-months-federal-prison-selling",
+"title": "Former Dallas Police Department Sergeant Sentenced to 28 Months in Federal Prison for Selling Stolen Service Weapons",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-04-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.434537+00:00",
+"day": "2026-04-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/united-states-prevails-wrongful-death-lawsuit-alleging-excessive-force-border-patrol",
+"title": "United States Prevails in Wrongful Death Lawsuit Alleging Excessive Force by Border Patrol",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-04-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.408945+00:00",
+"day": "2026-04-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/raleigh-county-man-sentenced-and-ordered-pay-more-15-million-covid-19-relief-fraud",
+"title": "Raleigh County Man Sentenced and Ordered to Pay More than $1.5 Million for COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-04-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.434494+00:00",
+"day": "2026-04-24",
+"bf": 1
+}
+]

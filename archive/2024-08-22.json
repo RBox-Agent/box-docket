@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edtx/pr/sba-employee-indicted-covid-19-fraud-scheme",
+"title": "SBA employee indicted in COVID-19 fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-08-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.466448+00:00",
+"day": "2024-08-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/virginia-beach-bookkeeper-sentenced-wire-fraud-stemming-embezzlement-and-covid-19",
+"title": "Virginia Beach bookkeeper sentenced for wire fraud stemming from embezzlement and COVID-19 program schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-08-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.556121+00:00",
+"day": "2024-08-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/former-state-employee-sentenced-20-months-pandemic-unemployment-insurance-fraud-scheme",
+"title": "Former State Employee Sentenced to 20 Months for Pandemic Unemployment Insurance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-08-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.556316+00:00",
+"day": "2024-08-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/bergen-county-man-charged-covid-19-fraud-scheme",
+"title": "Bergen County Man Charged in COVID-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-08-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.556194+00:00",
+"day": "2024-08-22",
+"bf": 1
+}
+]

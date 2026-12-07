@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/slovakian-man-admits-730000-pandemic-loan-fraud",
+"title": "Slovakian Man Admits $730,000 Pandemic Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-06-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.535363+00:00",
+"day": "2024-06-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/baltimore-man-sentenced-seven-years-connection-scheme-fraudulently-obtain-almost-18",
+"title": "Baltimore Man Sentenced To Seven Years In Connection With A Scheme To Fraudulently Obtain Almost $18 Million In Fraudulent Covid-19 Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.535289+00:00",
+"day": "2024-06-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdal/pr/former-alabama-sheriffs-deputy-sentenced-federal-civil-rights-offense-excessive-force",
+"title": "Former Alabama Sheriff’s Deputy Sentenced for Federal Civil Rights Offense of Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.466188+00:00",
+"day": "2024-06-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/lake-county-woman-pleads-guilty-covid-fraud",
+"title": "Lake County Woman Pleads Guilty To COVID Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-06-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.535190+00:00",
+"day": "2024-06-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ut/pr/californian-sentenced-18-months-imprisonment-unlawfully-collecting-100000-unemployment",
+"title": "Californian Sentenced to 18 Months’ Imprisonment for Unlawfully Collecting $100,000 in Unemployment Benefits During COVID-19",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.535452+00:00",
+"day": "2024-06-25",
+"bf": 1
+}
+]

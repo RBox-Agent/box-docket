@@ -1,0 +1,86 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/attorney-general-merrick-b-garland-announces-investigation-city-minneapolis-minnesota-and",
+"title": "Attorney General Merrick B. Garland Announces Investigation of the City of Minneapolis, Minnesota, and the Minneapolis Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "investigated",
+"pub": "2021-04-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.405983+00:00",
+"day": "2021-04-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/california-man-charged-covid-relief-fraud-scheme",
+"title": "California Man Charged with COVID-Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-04-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.410885+00:00",
+"day": "2021-04-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/georgia-correctional-officer-pleads-guilty-civil-rights-offense-assaulting-inmate-0",
+"title": "Georgia Correctional Officer Pleads Guilty to Civil Rights Offense for Assaulting Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-04-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.410838+00:00",
+"day": "2021-04-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/readout-deputy-attorney-general-lisa-o-monacos-first-day",
+"title": "Readout of Deputy Attorney General Lisa O. Monaco&#039;s First Day",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "reported",
+"pub": "2021-04-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.473203+00:00",
+"day": "2021-04-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/riverside-county-man-charged-covid-relief-fraud-scheme",
+"title": "Riverside County Man Charged in COVID-Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-04-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.410932+00:00",
+"day": "2021-04-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/middlesex-man-admits-paycheck-protection-program-fraud-scheme-and-obtaining-funds",
+"title": "Middlesex Man Admits Paycheck Protection Program Fraud Scheme and Obtaining Funds from a Deposited Stolen and Altered U.S. Treasury Check",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2021-04-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.410781+00:00",
+"day": "2021-04-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdpa/pr/chicago-man-indicted-pittsburgh-mail-fraud-charge-relating-pandemic-unemployment",
+"title": "Chicago Man Indicted in Pittsburgh on Mail Fraud Charge relating to Pandemic Unemployment Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-04-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.473299+00:00",
+"day": "2021-04-21",
+"bf": 1
+}
+]

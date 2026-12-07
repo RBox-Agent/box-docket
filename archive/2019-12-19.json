@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/mayor-taylor-and-two-others-indicted-bribery-and-fraud",
+"title": "MAYOR OF TAYLOR AND TWO OTHERS INDICTED FOR BRIBERY AND FRAUD",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2019-12-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.370080+00:00",
+"day": "2019-12-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/broward-county-school-board-employee-charged-bribery-and-extortion",
+"title": "Broward County School Board Employee Charged with Bribery and Extortion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "charged",
+"pub": "2019-12-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.370115+00:00",
+"day": "2019-12-19",
+"bf": 1
+}
+]

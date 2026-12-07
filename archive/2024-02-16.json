@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-individuals-convicted-11m-covid-19-relief-fraud-scheme",
+"title": "Two Individuals Convicted for $11M COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-02-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.434922+00:00",
+"day": "2024-02-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdil/pr/former-illinois-state-senator-gubernatorial-candidate-sam-mccann-pleads-guilty",
+"title": "Former Illinois State Senator, Gubernatorial Candidate Sam McCann Pleads Guilty to Fraudulent Use of Campaign Funds, Money Laundering, Tax Evasion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2024-02-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.543792+00:00",
+"day": "2024-02-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/former-delaware-specialty-pharmacy-chief-marketing-officer-agrees-six-year-exclusion",
+"title": "Former Delaware Specialty Pharmacy Chief Marketing Officer Agrees to Six-Year Exclusion from Federal Healthcare Programs for Allegations of Kickback and False Claims Act Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-02-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.543567+00:00",
+"day": "2024-02-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/law-enforcement-authorities-hold-anti-gang-program-scranton-school-district",
+"title": "Law Enforcement Authorities Hold Anti-Gang Program For The Scranton School District",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2024-02-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.543688+00:00",
+"day": "2024-02-16",
+"bf": 1
+}
+]

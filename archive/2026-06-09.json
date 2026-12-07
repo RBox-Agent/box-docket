@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/justice-department-opens-investigation-philadelphia-police-departments-allegedly",
+"title": "Justice Department Opens Investigation of Philadelphia Police Department’s Allegedly Unconstitutional Permit Revocation Practices",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2026-06-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.481431+00:00",
+"day": "2026-06-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/mineral-man-sentenced-over-four-years-prison-covid-era-unemployment-insurance-fraud",
+"title": "Mineral man sentenced to over four years in prison for COVID era unemployment insurance fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-06-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.481586+00:00",
+"day": "2026-06-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-assistant-superintendent-norfolk-county-sheriffs-office-pleads-guilty-ordering",
+"title": "Former Assistant Superintendent of Norfolk County Sheriff’s Office Pleads Guilty to Ordering Employees to Perform Maintenance at His Home, as Well as Witness Tampering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-06-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.481524+00:00",
+"day": "2026-06-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-vi/pr/former-virgin-islands-police-commissioner-sentenced-10-years-federal-prison-public",
+"title": "Former Virgin Islands Police Commissioner Sentenced to 10 Years In Federal Prison for Public Corruption Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-06-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.504669+00:00",
+"day": "2026-06-09",
+"bf": 1
+}
+]

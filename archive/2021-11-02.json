@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-edpa/pr/former-montgomery-county-deputy-sheriff-sentenced-15-years-conspiring-import-and",
+"title": "Former Montgomery County Deputy Sheriff Sentenced to 15 Years for Conspiring to Import and Distribute Deadly Opioids Nationwide",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-11-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.436214+00:00",
+"day": "2021-11-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/stoneham-man-pleads-guilty-identity-theft-and-fraud-related-covid-19-pandemic",
+"title": "Stoneham Man Pleads Guilty to Identity Theft and Fraud Related to COVID-19 Pandemic Unemployment Assistance",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-11-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.501126+00:00",
+"day": "2021-11-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mn/pr/former-minneapolis-police-officer-convicted-civil-rights-violations-stealing-controlled",
+"title": "Former Minneapolis Police Officer Convicted of Civil Rights Violations, Stealing Controlled Substances",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-11-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.501063+00:00",
+"day": "2021-11-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-clayton-county-police-officer-sentenced-conspiracy-commit-wire-fraud-and-bank",
+"title": "Former Clayton County police officer sentenced for conspiracy to commit wire fraud and bank fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-11-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.436150+00:00",
+"day": "2021-11-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/eight-individuals-indicted-and-arrested-unemployment-benefits-and-pandemic-unemployment",
+"title": "Eight Individuals Indicted and Arrested for Unemployment Benefits and Pandemic Unemployment Assistance (PUA) Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-11-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.436357+00:00",
+"day": "2021-11-02",
+"bf": 1
+}
+]

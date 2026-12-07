@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/clovis-businessman-pleads-guilty-stealing-14-million-covid-19-relief-money",
+"title": "Clovis Businessman Pleads Guilty to Stealing $1.4 Million in COVID-19 Relief Money",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-09-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.498959+00:00",
+"day": "2023-09-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdla/pr/fbi-statement-baton-rouge-police-department-investigation",
+"title": "FBI Statement on Baton Rouge Police Department Investigation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2023-09-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.498824+00:00",
+"day": "2023-09-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/five-cleveland-area-men-sentenced-imprisonment-and-ordered-pay-over-800000-part",
+"title": "Five Cleveland-Area Men Sentenced to Imprisonment and Ordered to Pay Over $800,000 as part of a Pandemic Unemployment Assistance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-09-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.498906+00:00",
+"day": "2023-09-25",
+"bf": 1
+}
+]

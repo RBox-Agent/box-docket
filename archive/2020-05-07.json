@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/statement-assistant-attorney-general-stephen-e-boyd-expressing-support-congressional-efforts",
+"title": "Statement from Assistant Attorney General Stephen E. Boyd Expressing Support for Congressional Efforts to Expedite Payment of Public Safety Officer Benefits to First Responders Who Contract COVID-19",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-05-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.413865+00:00",
+"day": "2020-05-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdpa/pr/new-york-city-man-arrested-fraud-charges-selling-stolen-covid-19-testing-services",
+"title": "New York City Man Arrested on Fraud Charges for Selling Stolen COVID-19 Testing Services through His Website, YouHealth, Inc., without Sending Promised Test Results",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-05-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.413969+00:00",
+"day": "2020-05-07",
+"bf": 1
+}
+]

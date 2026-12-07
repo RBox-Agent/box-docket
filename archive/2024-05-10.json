@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ednc/pr/rocky-mount-man-who-opened-fire-police-officers-sentenced-15-years-federal-prison",
+"title": "Rocky Mount Man Who Opened Fire on Police Officers Sentenced to 15 Years in Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-05-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.486802+00:00",
+"day": "2024-05-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edwa/pr/two-men-plead-guilty-defrauding-covid-19-pandemic-relief-programs",
+"title": "Two Men Plead Guilty to Defrauding COVID-19 Pandemic Relief Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-05-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.486673+00:00",
+"day": "2024-05-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/former-utica-mayor-and-school-board-president-pleads-guilty-mail-fraud-scheme",
+"title": "Former Utica Mayor and School Board President Pleads Guilty to Mail Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2024-05-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.486828+00:00",
+"day": "2024-05-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-vt/pr/us-attorneys-office-district-vermont-recognizes-national-police-week",
+"title": "U.S. Attorney’s Office for the District of Vermont Recognizes National Police Week",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2024-05-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.486760+00:00",
+"day": "2024-05-10",
+"bf": 1
+}
+]

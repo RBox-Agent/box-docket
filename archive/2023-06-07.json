@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-texas-sheriff-s-office-sergeant-sentenced-using-unlawful-force-inmate",
+"title": "Former Texas Sheriff’s Office Sergeant Sentenced for Using Unlawful Force on an Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-06-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.446393+00:00",
+"day": "2023-06-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/former-cincinnati-city-councilman-pleads-guilty-accepting-bribes",
+"title": "Former Cincinnati city councilman pleads guilty to accepting bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-06-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.515160+00:00",
+"day": "2023-06-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/six-indicted-scheme-defrauded-pandemic-relief-programs-more-3-million",
+"title": "Six indicted in scheme that defrauded pandemic relief programs of more than $3 million",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-06-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.515115+00:00",
+"day": "2023-06-07",
+"bf": 1
+}
+]

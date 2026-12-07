@@ -1,0 +1,86 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-indiana-state-senator-and-gaming-executive-indicted-violations-federal-campaign",
+"title": "Former Indiana State Senator and Gaming Executive Indicted for Violations of Federal Campaign Finance Laws",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.380293+00:00",
+"day": "2020-09-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/north-carolina-man-charged-fraudulently-seeking-over-6-million-covid-relief-funds",
+"title": "North Carolina Man Charged with Fraudulently Seeking Over $6 Million in COVID Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.380375+00:00",
+"day": "2020-09-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/former-professional-trustee-sacramento-based-trust-sentenced-30-months-prison-fraud-and",
+"title": "Former Professional Trustee of Sacramento-Based Trust Sentenced to 30 Months in Prison for Fraud and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2020-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.380559+00:00",
+"day": "2020-09-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ednc/pr/garner-man-charged-fraudulently-seeking-over-6-million-covid-relief-funds",
+"title": "Garner Man Charged With Fraudulently Seeking Over $6 Million in Covid Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.380446+00:00",
+"day": "2020-09-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/jersey-city-police-officer-admits-fraud-involving-duty-work-assignments-0",
+"title": "Jersey City Police Officer Admits To Fraud Involving Off-Duty Work Assignments",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2020-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.380529+00:00",
+"day": "2020-09-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/us-attorney-mike-hurst-atf-hattiesburg-police-department-forrest-county-sheriff-s",
+"title": "U.S. Attorney Mike Hurst, ATF, Hattiesburg Police Department, Forrest County Sheriff’s Office, and Mississippi Bureau of Narcotics and Others Announce Significant Operation in Pine Belt Under Project Eject",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.513319+00:00",
+"day": "2020-09-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/north-tonawanda-man-charged-covid-19-relief-fraud",
+"title": "North Tonawanda Man Charged With COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.513381+00:00",
+"day": "2020-09-29",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/former-maryland-police-officer-sentenced-excessive-force-conviction",
+"title": "Former Maryland Police Officer Sentenced for Excessive Force Conviction",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-07-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.415297+00:00",
+"day": "2025-07-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-maryland-police-officer-sentenced-74-months-excessive-use-force-district",
+"title": "Former Maryland Police Officer Sentenced to 74 Months for Excessive Use of Force in the District",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-07-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.415355+00:00",
+"day": "2025-07-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/charleston-woman-pleads-guilty-aiding-and-abetting-money-laundering-relation-covid-19",
+"title": "Charleston Woman Pleads Guilty to Aiding and Abetting Money Laundering in Relation to a COVID-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-07-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.415426+00:00",
+"day": "2025-07-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/law-enforcement-officers-and-louisiana-business-owner-indicted-charges-bribery",
+"title": "Law Enforcement Officers and Louisiana Business Owner Indicted on Charges of Bribery, Conspiracy to Commit Visa Fraud, and Mail Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-07-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.474469+00:00",
+"day": "2025-07-16",
+"bf": 1
+}
+]

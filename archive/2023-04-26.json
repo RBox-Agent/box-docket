@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-arkansas-state-senator-sentenced-role-bribery-scheme",
+"title": "Former Arkansas State Senator Sentenced for Role in Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2023-04-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.382472+00:00",
+"day": "2023-04-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/special-police-officer-pleads-guilty-civil-rights-violation-and-sentenced",
+"title": "Special Police Officer Pleads Guilty to Civil Rights Violation and is Sentenced",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-04-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.382518+00:00",
+"day": "2023-04-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/pigeon-township-trustee-and-two-co-conspirators-charged-stealing-thousands-dollars",
+"title": "Pigeon Township Trustee and Two Co-Conspirators Charged with Stealing Thousands of Dollars from Local Taxpayers in Kickback Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "charged",
+"pub": "2023-04-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.434673+00:00",
+"day": "2023-04-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/wood-county-man-pleads-guilty-after-unlawfully-obtaining-unemployment-and-covid-19",
+"title": "Wood County Man Pleads Guilty After Unlawfully Obtaining Unemployment and COVID-19 Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-04-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.434720+00:00",
+"day": "2023-04-26",
+"bf": 1
+}
+]

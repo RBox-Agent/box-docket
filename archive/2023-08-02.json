@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/enrd-principal-deputy-assistant-attorney-general-kate-konschnik-readout-combating-illegal",
+"title": "ENRD Principal Deputy Assistant Attorney General Kate Konschnik Readout on Combating Illegal Logging and Associated Trade During Meeting at APEC 2023",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "alleged",
+"pub": "2023-08-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.399262+00:00",
+"day": "2023-08-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/chalmette-man-pleads-guilty-cares-act-fraud",
+"title": "Chalmette Man Pleads Guilty to Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-08-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.452979+00:00",
+"day": "2023-08-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/dudley-man-sentenced-prison-theft-and-misuse-covid-19-pandemic-assistance",
+"title": "Dudley Man Sentenced to Prison for Theft and Misuse of COVID-19 Pandemic Assistance",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-08-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.399326+00:00",
+"day": "2023-08-02",
+"bf": 1
+}
+]

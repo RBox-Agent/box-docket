@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/deputy-us-marshal-charged-cyberstalking-and-perjury",
+"title": "Deputy U.S. Marshal Charged with Cyberstalking and Perjury",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-05-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.575388+00:00",
+"day": "2021-05-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ct/pr/statement-acting-us-attorney-boyle-recognition-national-police-week-and-peace-officers",
+"title": "Statement of Acting U.S. Attorney Boyle in Recognition of National Police Week and Peace Officers Memorial Day",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2021-05-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.573403+00:00",
+"day": "2021-05-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndms/pr/starkville-man-charged-more-6-million-covid-relief-fraud-false-statements-and-money",
+"title": "Starkville Man Charged with more than $6 million in COVID-Relief Fraud, False Statements and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-05-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.575471+00:00",
+"day": "2021-05-14",
+"bf": 1
+}
+]

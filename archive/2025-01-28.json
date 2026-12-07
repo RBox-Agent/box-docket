@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/former-west-virginia-supervisory-correctional-officer-found-guilty-following-jury-trial",
+"title": "Former West Virginia Supervisory Correctional Officer Found Guilty Following Jury Trial on Conspiracy and Obstruction Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.548607+00:00",
+"day": "2025-01-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-co/pr/former-colorado-springs-man-sentenced-defrauding-taxpayer-funded-covid-19-relief-program",
+"title": "Former Colorado Springs Man Sentenced For Defrauding Taxpayer Funded COVID-19 Relief Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.548708+00:00",
+"day": "2025-01-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mn/pr/former-minneapolis-mayoral-aide-and-safari-restaurant-co-owner-both-plead-guilty-250",
+"title": "Former Minneapolis Mayoral Aide and Safari Restaurant Co-Owner Both Plead Guilty in $250 Million Feeding Our Future Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2025-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.378113+00:00",
+"day": "2025-01-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/federal-jury-convicts-former-west-virginia-correctional-officer-conspiracy-witness",
+"title": "Federal Jury Convicts Former West Virginia Correctional Officer of Conspiracy, Witness Tampering, and False Statements Crimes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2025-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.548473+00:00",
+"day": "2025-01-28",
+"bf": 1
+}
+]

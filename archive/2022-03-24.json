@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/congressman-jeff-fortenberry-found-guilty-concealing-facts-and-lying-investigators",
+"title": "Congressman Jeff Fortenberry Found Guilty of Concealing Facts and Lying to Investigators Probing Illegal Campaign Contributions",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.448751+00:00",
+"day": "2022-03-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mt/pr/helena-man-sentenced-prison-bank-fraud-covid-19-relief-scheme",
+"title": "Helena man sentenced to prison for bank fraud in COVID-19 relief scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.497885+00:00",
+"day": "2022-03-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/former-san-angelo-police-chief-convicted-bribery",
+"title": "Former San Angelo Police Chief Convicted of Bribery",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-03-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.529835+00:00",
+"day": "2022-03-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-paraguayan-congresswoman-sentenced-33-months-prison-role-international-money",
+"title": "Former Paraguayan Congresswoman Sentenced to 33 Months in Prison for Role in International Money Laundering Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.529769+00:00",
+"day": "2022-03-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/couple-indicted-and-arrested-pandemic-unemployment-assistance-fraud-and-money-laundering",
+"title": "Couple Indicted and Arrested for Pandemic Unemployment Assistance Fraud and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-03-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.497957+00:00",
+"day": "2022-03-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/former-charter-school-board-president-found-guilty-embezzlement-and-wire-fraud",
+"title": "Former Charter School Board President Found Guilty of Embezzlement and Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2022-03-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.529799+00:00",
+"day": "2022-03-24",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/virginia-inmate-sentenced-role-pandemic-unemployment-benefits-scheme",
+"title": "Virginia Inmate Sentenced for Role in Pandemic Unemployment Benefits Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-01-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.440554+00:00",
+"day": "2022-01-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/somerset-county-woman-charged-1-million-paycheck-protection-program-and-economic-injury",
+"title": "Somerset County Woman Charged with $1 Million Paycheck Protection Program and Economic Injury Disaster Loan Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-01-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.440505+00:00",
+"day": "2022-01-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ri/pr/massachusetts-town-official-indicted-fraud-role-property-manager-woonsocket-condominium",
+"title": "Massachusetts Town Official Indicted for Fraud in Role as Property Manager for a Woonsocket Condominium Association",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-01-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.440425+00:00",
+"day": "2022-01-31",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/maryland-correctional-officer-pleads-guilty-conspiracy-offense-related-cover-assault",
+"title": "Maryland Correctional Officer Pleads Guilty to Conspiracy Offense Related to Cover-Up of Assault",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.344280+00:00",
+"day": "2024-03-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-az/pr/former-white-mountain-police-officer-indicted-obstruction-investigation",
+"title": "Former White Mountain Police Officer Indicted for Obstruction of Investigation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-03-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.344427+00:00",
+"day": "2024-03-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/maryland-correctional-officer-pleads-guilty-conspiracy-obstruct-justice-related-cover",
+"title": "Maryland Correctional Officer Pleads Guilty to Conspiracy to Obstruct Justice Related to Cover-Up of Excessive Force Incident",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.344360+00:00",
+"day": "2024-03-19",
+"bf": 1
+}
+]

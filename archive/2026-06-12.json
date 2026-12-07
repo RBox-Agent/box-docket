@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/former-commissioner-virgin-islands-police-department-and-former-management-and-budget",
+"title": "Former Commissioner of the Virgin Islands Police Department and Former Management and Budget Director Sentenced for Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-06-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.544198+00:00",
+"day": "2026-06-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-me/pr/texas-man-sentenced-pandemic-fraud-conspiracy",
+"title": "Texas Man Sentenced for Pandemic Fraud Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-06-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.544060+00:00",
+"day": "2026-06-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/columbus-man-pleads-guilty-defrauding-covid-19-relief-programs",
+"title": "Columbus man pleads guilty to defrauding COVID-19 relief programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-06-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.387135+00:00",
+"day": "2026-06-12",
+"bf": 1
+}
+]

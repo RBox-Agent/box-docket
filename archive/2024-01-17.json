@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ks/pr/wichita-man-pleads-guilty-covid-19-relief-fraud",
+"title": "Wichita man pleads guilty to COVID-19 relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.567386+00:00",
+"day": "2024-01-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ne/pr/former-omaha-councilman-and-former-omaha-police-officer-sentenced-fraud-conspiracy",
+"title": "Former Omaha Councilman and Former Omaha Police Officer Sentenced for Fraud Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-01-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.429942+00:00",
+"day": "2024-01-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/one-correctional-officer-and-two-sergeants-charged-civil-rights-violation-and-conspiracy",
+"title": "One Correctional Officer and Two Sergeants Charged with Civil Rights Violation and Conspiracy to Obstruct Justice in Connection with Assault of Pretrial Detainee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-01-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.458066+00:00",
+"day": "2024-01-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/willingboro-township-deputy-mayor-and-associate-charged-mortgage-fraud-scheme-connection",
+"title": "Willingboro Township Deputy Mayor and Associate Charged with Mortgage Fraud Scheme in Connection with Fraudulent Short Sale",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-01-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.458149+00:00",
+"day": "2024-01-17",
+"bf": 1
+}
+]

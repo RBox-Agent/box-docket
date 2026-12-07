@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/hawaii-ceo-charged-covid-relief-fraud",
+"title": "Hawaii CEO Charged with COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-09-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.496299+00:00",
+"day": "2020-09-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/renton-washington-man-who-aided-former-drainage-commissioner-scheme-defraud-taxpayers",
+"title": "Renton, Washington, man who aided former Drainage Commissioner in scheme to defraud taxpayers pleads guilty to lying to FBI",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-09-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.541862+00:00",
+"day": "2020-09-30",
+"bf": 1
+}
+]

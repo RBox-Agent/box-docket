@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-bbg-contracting-officer-pleads-guilty-conspiracy-commit-bribery-and-honest-services",
+"title": "Former BBG Contracting Officer Pleads Guilty to Conspiracy to Commit Bribery and Honest Services Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-07-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.368518+00:00",
+"day": "2020-07-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndal/pr/four-alabama-corrections-officers-indicted-using-excessive-force-and-obstruction",
+"title": "Four Alabama Corrections Officers Indicted for Using Excessive Force and Obstruction of Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-07-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.368593+00:00",
+"day": "2020-07-28",
+"bf": 1
+}
+]

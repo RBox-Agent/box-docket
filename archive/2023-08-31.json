@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-memphis-tennessee-police-officer-sentenced-civil-rights-violation-assaulting-man-his",
+"title": "Former Memphis, Tennessee, Police Officer Sentenced for Civil Rights Violation for Assaulting a Man in his Custody",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-08-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470970+00:00",
+"day": "2023-08-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/norfolk-man-charged-price-gouging-n95-masks-early-months-covid-19-pandemic",
+"title": "Norfolk Man Charged with Price Gouging N95 Masks in Early Months of COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-08-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.526621+00:00",
+"day": "2023-08-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/albany-man-sentenced-41-months-pandemic-loan-fraud",
+"title": "Albany Man Sentenced to 41 Months for Pandemic Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-08-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.471099+00:00",
+"day": "2023-08-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/mercer-county-man-admits-soliciting-kickbacks-covid-19-testing-kickback-conspiracy",
+"title": "Mercer County Man Admits Soliciting Kickbacks in COVID-19 Testing Kickback Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2023-08-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.471059+00:00",
+"day": "2023-08-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/former-police-academy-recruit-headed-prison-exporting-50-caliber-ammunition",
+"title": "Former police academy recruit headed to prison for exporting .50 caliber ammunition",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2023-08-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470909+00:00",
+"day": "2023-08-31",
+"bf": 1
+}
+]

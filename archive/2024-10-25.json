@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/georgia-woman-sentenced-12-years-prison-30m-covid-19-unemployment-fraud-scheme-and-firearms",
+"title": "Georgia Woman Sentenced to 12 Years in Prison for $30M COVID-19 Unemployment Fraud Scheme and Firearms Charge",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-10-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.425759+00:00",
+"day": "2024-10-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/special-police-officer-arrested-indictment-charging-unreasonable-use-force",
+"title": "Special Police Officer Arrested on Indictment Charging Unreasonable Use of Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-10-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.401180+00:00",
+"day": "2024-10-25",
+"bf": 1
+}
+]

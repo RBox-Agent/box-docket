@@ -1,0 +1,86 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/federal-correctional-officer-indicted-and-arrested-use-excessive-force-against-inmate",
+"title": "Federal Correctional Officer Indicted and Arrested for Use of Excessive Force Against an Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.572973+00:00",
+"day": "2022-07-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-monroe-louisiana-police-department-officer-pleads-guilty-civil-rights-charge-using",
+"title": "Former Monroe, Louisiana, Police Department Officer Pleads Guilty to Civil Rights Charge for Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.573091+00:00",
+"day": "2022-07-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-tennessee-department-corrections-officers-indicted-federal-offenses-following-assault",
+"title": "Former Tennessee Department of Corrections Officers Indicted for Federal Offenses Following Assault on Inmate and False Cover-up Report",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.489413+00:00",
+"day": "2022-07-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/former-correctional-officer-jessup-correctional-institution-sentenced-federal-prison",
+"title": "Former Correctional Officer at Jessup Correctional Institution Sentenced to Federal Prison for Racketeering Conspiracy Charge",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.573208+00:00",
+"day": "2022-07-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mn/pr/two-women-charged-wire-fraud-stealing-millions-covid-relief-funds",
+"title": "Two Women Charged with Wire Fraud for Stealing Millions in COVID Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.573153+00:00",
+"day": "2022-07-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndca/pr/california-man-pleads-guilty-36-million-paycheck-protection-program-and-economic-injury",
+"title": "California Man Pleads Guilty For $3.6 Million Paycheck Protection Program And Economic Injury Disaster Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.572927+00:00",
+"day": "2022-07-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/former-monroe-police-department-officer-pleads-guilty-civil-rights-charge-using",
+"title": "Former Monroe Police Department Officer Pleads Guilty to Civil Rights Charge for Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-07-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.573033+00:00",
+"day": "2022-07-01",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/federal-court-terminates-newark-police-departments-consent-decree-after-successful-reforms",
+"title": "Federal Court Terminates Newark Police Department’s Consent Decree After Successful Reforms",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2025-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.437799+00:00",
+"day": "2025-11-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/louisiana-man-sentenced-84-months-cares-act-fraud",
+"title": "Louisiana Man Sentenced to 84 Months for Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.579798+00:00",
+"day": "2025-11-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdil/pr/former-southern-illinois-pastor-sentenced-prison-fraudulently-obtaining-covid-19",
+"title": "Former southern Illinois pastor sentenced to prison for fraudulently obtaining COVID-19 relief money in church’s name",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.579726+00:00",
+"day": "2025-11-21",
+"bf": 1
+}
+]

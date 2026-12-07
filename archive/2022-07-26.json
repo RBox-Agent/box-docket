@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edtx/pr/collin-county-man-indicted-covid-unemployment-fraud",
+"title": "Collin County Man Indicted for COVID Unemployment Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-07-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.544910+00:00",
+"day": "2022-07-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndia/pr/second-man-sentenced-federal-prison-paycheck-protection-program-fraud-scheme",
+"title": "Second Man Sentenced to Federal Prison in Paycheck Protection Program Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-07-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.544941+00:00",
+"day": "2022-07-26",
+"bf": 1
+}
+]

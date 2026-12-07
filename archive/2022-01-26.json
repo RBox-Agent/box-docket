@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/new-york-man-arrested-covid-19-relief-fraud-scheme",
+"title": "New York Man Arrested for COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-01-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.514727+00:00",
+"day": "2022-01-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/bartonsville-man-indicted-pandemic-loan-fraud",
+"title": "Bartonsville Man Indicted For Pandemic Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-01-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.514679+00:00",
+"day": "2022-01-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndfl/pr/former-santa-rosa-county-deputy-sheriff-faces-federal-and-state-charges-fraud-related",
+"title": "Former Santa Rosa County Deputy Sheriff Faces Federal And State Charges For Fraud Related Crimes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2022-01-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.514630+00:00",
+"day": "2022-01-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/ulster-county-man-sentenced-60-months-conspiring-commit-covid-19-relief-fraud",
+"title": "Ulster County Man Sentenced to 60 Months for Conspiring to Commit COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-01-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.407895+00:00",
+"day": "2022-01-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdil/pr/former-metro-east-police-officer-sentenced-prison-fraud",
+"title": "Former Metro East Police Officer Sentenced to Prison for Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-01-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.407935+00:00",
+"day": "2022-01-26",
+"bf": 1
+}
+]

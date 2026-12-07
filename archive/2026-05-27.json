@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/new-orleans-businessman-guilty-covid-19-relief-fraud",
+"title": "New Orleans Businessman Guilty Of Covid-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-05-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.358467+00:00",
+"day": "2026-05-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/former-dallas-housing-authority-employee-sentenced-two-years-prison-stealing",
+"title": "Former Dallas Housing Authority Employee Sentenced to Two Years in Prison for Stealing Government Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-05-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.358388+00:00",
+"day": "2026-05-27",
+"bf": 1
+}
+]

@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/justice-department-seeks-terminate-federal-oversight-cleveland-police-department",
+"title": "Justice Department Seeks to Terminate Federal Oversight of Cleveland Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2026-02-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.552702+00:00",
+"day": "2026-02-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-special-police-officer-sentenced-12-months-prison-violating-arrestees-rights",
+"title": "Former Special Police Officer Sentenced to 12 Months in Prison for Violating Arrestee’s Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-02-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.552803+00:00",
+"day": "2026-02-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/former-police-officer-sentenced-three-years-prison-inheritance-scam",
+"title": "Former police officer sentenced to three years in prison for inheritance scam",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-02-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.507743+00:00",
+"day": "2026-02-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/four-charged-7-million-pandemic-relief-fraud-scheme",
+"title": "Four Charged With $7 Million Pandemic Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-02-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.552896+00:00",
+"day": "2026-02-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nh/pr/pembroke-man-sentenced-misusing-cares-act-funds-purchase-angus-lea-golf-course",
+"title": "Pembroke Man Sentenced for Misusing CARES Act Funds to Purchase the Angus Lea Golf Course",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-02-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.507698+00:00",
+"day": "2026-02-19",
+"bf": 1
+}
+]

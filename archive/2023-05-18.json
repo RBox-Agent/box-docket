@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edny/pr/former-nypd-police-officer-sentenced-33-months-imprisonment-engaging-bribery-scheme",
+"title": "Former NYPD Police Officer Sentenced to 33 Months Imprisonment for Engaging in Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-05-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.453187+00:00",
+"day": "2023-05-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdla/pr/former-ascension-parish-sheriffs-office-deputy-indicted-enticement-minor-and-penalties",
+"title": "Former Ascension Parish Sheriff’s Office Deputy Indicted for Enticement of a Minor and Penalties for Registered Sex Offenders",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-05-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.453077+00:00",
+"day": "2023-05-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/44-individuals-indicted-federal-grand-jury-roles-multimillion-dollar-fraudulent-scheme",
+"title": "44 Individuals Indicted by Federal Grand Jury for Roles in a Multimillion-Dollar Fraudulent Scheme to Obtain COVID-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-05-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.453137+00:00",
+"day": "2023-05-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/missouri-couple-sentenced-unlawfully-obtaining-covid-19-jobless-benefits",
+"title": "Missouri Couple Sentenced for Unlawfully Obtaining COVID-19 Jobless Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-05-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.453235+00:00",
+"day": "2023-05-18",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-sdny/pr/former-new-york-city-official-charged-bribery-and-fraud",
+"title": "Former New York City Official Charged With Bribery And Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-01-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.343908+00:00",
+"day": "2026-01-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/alupress-pay-22-million-resolve-false-claims-act-allegations-related-improper-receipt",
+"title": "Alupress to pay $2.2 million to resolve False Claims Act allegations related to improper receipt of PPP loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-01-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.344031+00:00",
+"day": "2026-01-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtx/pr/former-bastrop-correctional-officer-pleads-guilty-bribery",
+"title": "Former Bastrop Correctional Officer Pleads Guilty to Bribery",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.344075+00:00",
+"day": "2026-01-13",
+"bf": 1
+}
+]

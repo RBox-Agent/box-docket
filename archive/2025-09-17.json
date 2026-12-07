@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-metropolitan-police-department-officer-pleads-guilty-sex-trafficking-minor",
+"title": "Former Metropolitan Police Department Officer Pleads Guilty to Sex Trafficking a Minor",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-09-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.501810+00:00",
+"day": "2025-09-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-de/pr/former-chief-and-captain-bethany-beach-police-department-receive-prison-sentences-theft",
+"title": "Former Chief and Captain of Bethany Beach Police Department Receive Prison Sentences for Theft of Federal Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2025-09-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.489278+00:00",
+"day": "2025-09-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/three-philadelphia-correctional-officers-their-former-supervisor-charged-connection",
+"title": "Three Philadelphia Correctional Officers, Their Former Supervisor Charged in Connection With Violation of Inmate’s Constitutional Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-09-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.501923+00:00",
+"day": "2025-09-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/labor-union-agrees-pay-2-million-resolve-allegations-ppp-loan-fraud",
+"title": "Labor Union Agrees to Pay $2 Million to Resolve Allegations of PPP Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-09-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.489136+00:00",
+"day": "2025-09-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/owner-new-jersey-businesses-sentenced-41-months-prison-fraudulently-obtaining-over-32",
+"title": "Owner of New Jersey Businesses Sentenced to 41 Months in Prison for Fraudulently Obtaining over $3.2 Million in Paycheck Protection Program Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-09-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.501760+00:00",
+"day": "2025-09-17",
+"bf": 1
+}
+]

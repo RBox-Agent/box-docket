@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/luzerne-county-woman-sentenced-methamphetamine-trafficking-and-pandemic-fraud-offenses",
+"title": "Luzerne County Woman Sentenced For Methamphetamine Trafficking And Pandemic Fraud Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-01-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.452483+00:00",
+"day": "2022-01-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/three-men-charged-covid-19-unemployment-insurance-benefits-fraud",
+"title": "Three Men Charged For COVID-19 Unemployment Insurance Benefits Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-01-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.406759+00:00",
+"day": "2022-01-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/oregon-man-sentenced-federal-prison-and-ordered-forfeit-over-18-million-stock-and",
+"title": "Oregon Man Sentenced to Federal Prison and Ordered to Forfeit Over $18 Million in Stock and Properties After Stealing Millions in Covid-Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-01-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.452527+00:00",
+"day": "2022-01-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/la-joya-isd-trustee-convicted-bribery-conspiracy",
+"title": "La Joya ISD trustee convicted in bribery conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2022-01-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.406704+00:00",
+"day": "2022-01-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/virginia-man-sentenced-conspiring-defraud-cares-act-unemployment-fund",
+"title": "Virginia Man Sentenced for Conspiring to Defraud CARES Act Unemployment Fund",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-01-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.452434+00:00",
+"day": "2022-01-06",
+"bf": 1
+}
+]

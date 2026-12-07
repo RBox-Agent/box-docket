@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-sheriff-victor-hill-sentenced-federal-prison-civil-rights-violations",
+"title": "Former Sheriff Victor Hill sentenced to federal prison for civil rights violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-03-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.359437+00:00",
+"day": "2023-03-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/essex-county-corrections-officer-and-girlfriend-arrested-conspiring-smuggle-contraband",
+"title": "Essex County Corrections Officer and Girlfriend Arrested for Conspiring to Smuggle Contraband into Essex County Correctional Facility",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-03-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.359558+00:00",
+"day": "2023-03-14",
+"bf": 1
+}
+]

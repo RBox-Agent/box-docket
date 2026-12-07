@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-texas-sheriff-s-office-chief-deputy-sentenced-using-excessive-force",
+"title": "Former Texas Sheriff’s Office Chief Deputy Sentenced for Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-05-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.432644+00:00",
+"day": "2023-05-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ct/pr/former-west-haven-employee-and-state-representative-sentenced-prison-stealing-covid",
+"title": "Former West Haven Employee and State Representative Sentenced to Prison for Stealing COVID Relief and Other City Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2023-05-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.444167+00:00",
+"day": "2023-05-31",
+"bf": 1
+}
+]

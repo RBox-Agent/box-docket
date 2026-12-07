@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/three-kentucky-correctional-officers-face-additional-civil-rights-charges-assaulting-inmates",
+"title": "Three Kentucky Correctional Officers Face Additional Civil Rights Charges for Assaulting Inmates and Attempting to Cover it Up",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2022-10-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.413335+00:00",
+"day": "2022-10-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/former-san-bernardino-county-planning-commissioner-agrees-plead-guilty-bribery-charge",
+"title": "Former San Bernardino County Planning Commissioner Agrees to Plead Guilty to Bribery Charge for Corrupt Cannabis Permit Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "charged",
+"pub": "2022-10-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.413398+00:00",
+"day": "2022-10-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdky/pr/former-louisville-kentucky-corrections-officer-convicted-using-excessive-force-0",
+"title": "Former Louisville, Kentucky, Corrections Officer Convicted of Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-10-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.436734+00:00",
+"day": "2022-10-07",
+"bf": 1
+}
+]

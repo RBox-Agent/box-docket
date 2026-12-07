@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-metropolitan-police-officer-sentenced-federal-civil-rights-violations",
+"title": "Former Metropolitan Police Officer Sentenced for Federal Civil Rights Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.509112+00:00",
+"day": "2024-03-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/richmond-man-sentenced-successive-covid-fraud-and-bank-fraud-schemes",
+"title": "Richmond Man Sentenced for Successive COVID Fraud and Bank Fraud Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.509163+00:00",
+"day": "2024-03-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/justice-department-informs-city-lexington-and-lexington-police-department",
+"title": "Justice Department Informs City of Lexington and Lexington Police Department That Automatically Jailing People for Unpaid Fines Violates Constitution",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-03-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.344897+00:00",
+"day": "2024-03-01",
+"bf": 1
+}
+]

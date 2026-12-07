@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/staffing-company-pay-27m-alleged-failure-provide-adequate-cybersecurity-covid-19-contact",
+"title": "Staffing Company to Pay $2.7M for Alleged Failure to Provide Adequate Cybersecurity for COVID-19 Contact Tracing Data",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-05-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.392045+00:00",
+"day": "2024-05-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/pennsylvania-man-sentenced-over-4-years-federal-prison-participating-multi-state",
+"title": "Pennsylvania Man Sentenced To Over 4 Years in Federal Prison For Participating In Multi-State Pandemic Unemployment Insurance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-05-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.392223+00:00",
+"day": "2024-05-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-massachusetts-state-police-trooper-sentenced-three-years-prison-conspiring-steal",
+"title": "Former Massachusetts State Police Trooper Sentenced to Three Years in Prison for Conspiring to Steal Overtime Funds and Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-05-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.449535+00:00",
+"day": "2024-05-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/staffing-company-pay-27-million-alleged-failure-provide-adequate-cybersecurity-covid",
+"title": "Staffing Company to Pay $2.7 Million for Alleged Failure to Provide Adequate Cybersecurity for COVID-19 Contact Tracing Data",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-05-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.392179+00:00",
+"day": "2024-05-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/chicago-woman-sentenced-prison-participating-16-million-covid-relief-fraud",
+"title": "Chicago Woman Sentenced to Prison for Participating in $16 Million Covid-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-05-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.391919+00:00",
+"day": "2024-05-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndwv/pr/wheeling-man-gets-13-years-covid-fraud-drug-trafficking",
+"title": "Wheeling Man Gets 13 Years for COVID Fraud, Drug Trafficking",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-05-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.392320+00:00",
+"day": "2024-05-01",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/laplace-woman-guilty-covid-19-relief-fraud",
+"title": "Laplace Woman Guilty of Covid-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.413550+00:00",
+"day": "2026-05-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/louisiana-woman-pleads-guilty-pandemic-relief-scheme",
+"title": "Louisiana Woman Pleads Guilty to Pandemic Relief Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.413685+00:00",
+"day": "2026-05-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/former-sheriffs-deputy-sentenced-12-years-fatal-shooting-unarmed-fleeing-arrestee",
+"title": "Former Sheriff’s Deputy Sentenced to 12 Years for Fatal Shooting of Unarmed Fleeing Arrestee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.374407+00:00",
+"day": "2026-05-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdpa/pr/former-dubois-city-employee-pleads-guilty-helping-embezzle-and-launder-15-million-city",
+"title": "Former DuBois City Employee Pleads Guilty to Helping to Embezzle and Launder $1.5 Million from City Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.413639+00:00",
+"day": "2026-05-29",
+"bf": 1
+}
+]

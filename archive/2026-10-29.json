@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/former-south-lake-tahoe-mayor-pleads-guilty-wire-fraud-after-embezzling-390000-local",
+"title": "Former South Lake Tahoe mayor pleads guilty to wire fraud after embezzling $390,000 from local church",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-10-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.401829+00:00",
+"day": "2026-10-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/charlotte-woman-pleads-guilty-federal-charges-600000-covid-19-fraud-scheme",
+"title": "Charlotte Woman Pleads Guilty to Federal Charges for $600,000 COVID-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-10-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.401773+00:00",
+"day": "2026-10-29",
+"bf": 1
+}
+]

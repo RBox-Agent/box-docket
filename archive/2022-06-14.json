@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/deputy-us-marshal-charged-unlawfully-obtaining-cell-phone-location-information",
+"title": "Deputy U.S. Marshal Charged with Unlawfully Obtaining Cell Phone Location Information",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-06-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.412212+00:00",
+"day": "2022-06-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ct/pr/west-haven-city-employee-admits-role-scheme-steal-covid-relief-funds",
+"title": "West Haven City Employee Admits Role in Scheme to Steal Covid Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2022-06-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.412380+00:00",
+"day": "2022-06-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-detroit-police-department-officer-sentenced-prison-taking-bribes",
+"title": "Former Detroit Police Department Officer Sentenced to Prison for Taking Bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-06-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.412282+00:00",
+"day": "2022-06-14",
+"bf": 1
+}
+]

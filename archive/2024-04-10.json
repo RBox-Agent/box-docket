@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-louisiana-sheriffs-deputy-pleads-guilty-federal-civil-rights-violation-assaulting",
+"title": "Former Louisiana Sheriff’s Deputy Pleads Guilty to Federal Civil Rights Violation for Assaulting Detainee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-04-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.500760+00:00",
+"day": "2024-04-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/missouri-woman-admits-attempting-16-million-pandemic-loan-fraud",
+"title": "Missouri Woman Admits Attempting $1.6 Million Pandemic Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-04-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.500716+00:00",
+"day": "2024-04-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/brockton-man-sentenced-fraudulently-obtaining-more-15-million-covid-relief-funds",
+"title": "Brockton Man Sentenced for Fraudulently Obtaining More Than $1.5 Million in COVID-Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-04-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.414821+00:00",
+"day": "2024-04-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/plymouth-man-arrested-paycheck-protection-program-fraud",
+"title": "Plymouth Man Arrested for Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-04-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.414885+00:00",
+"day": "2024-04-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ne/pr/former-omaha-police-officer-sentenced-fraud-conspiracy",
+"title": "Former Omaha Police Officer Sentenced for Fraud Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-04-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.390326+00:00",
+"day": "2024-04-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/former-desoto-parish-sheriffs-deputy-pleads-guilty-federal-civil-rights-violation",
+"title": "Former Desoto Parish Sheriff’s Deputy Pleads Guilty to Federal Civil Rights Violation for Assaulting Detainee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-04-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.414935+00:00",
+"day": "2024-04-10",
+"bf": 1
+}
+]

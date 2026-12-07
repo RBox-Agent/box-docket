@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-city-commissioner-sentenced-role-bribery-conspiracy",
+"title": "Former City Commissioner Sentenced for Role in Bribery Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-11-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.472328+00:00",
+"day": "2023-11-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/louisiana-police-officer-sentenced-civil-rights-violation-dangerous-assault-non-violent-man",
+"title": "Louisiana Police Officer Sentenced for Civil Rights Violation in Dangerous Assault of a Non-Violent Man",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-11-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.459304+00:00",
+"day": "2023-11-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/six-former-correctional-officers-charged-federal-offenses-following-death-inmate-west",
+"title": "Six Former Correctional Officers Charged with Federal Offenses Following Death of Inmate at West Virginia Jail",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-11-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.388422+00:00",
+"day": "2023-11-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/tulsa-oklahoma-man-sentenced-54-months-7-million-covid-19-testing-fraud",
+"title": "Tulsa, Oklahoma Man Sentenced to 54 Months for $7 Million COVID-19 Testing Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.388358+00:00",
+"day": "2023-11-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/california-businessman-pleads-guilty-covid-relief-fraud",
+"title": "California Businessman Pleads Guilty to COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.472279+00:00",
+"day": "2023-11-30",
+"bf": 1
+}
+]

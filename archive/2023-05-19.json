@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edpa/pr/two-defendants-charged-nationwide-pandemic-unemployment-assistance-pua-scheme",
+"title": "Two Defendants Charged in Nationwide Pandemic Unemployment Assistance (“PUA”) Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-05-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.384600+00:00",
+"day": "2023-05-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/wayne-county-man-charged-committing-15-million-covid-19-pandemic-fraud",
+"title": "Wayne County Man Charged With Committing $1.5 Million In Covid-19 Pandemic Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-05-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.384660+00:00",
+"day": "2023-05-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/seven-people-sentenced-prison-covid-19-paycheck-protection-program-fraud-scheme",
+"title": "Seven People Sentenced to Prison in COVID-19 Paycheck Protection Program Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-05-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.384714+00:00",
+"day": "2023-05-19",
+"bf": 1
+}
+]

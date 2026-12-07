@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/former-sullivan-county-sheriff-s-deputy-charged-theft",
+"title": "Former Sullivan County Sheriff’s Deputy Charged With Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-02-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.578724+00:00",
+"day": "2020-02-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/attorney-general-william-barr-makes-announcement-sanctuary-cities-national-sheriffs",
+"title": "Attorney General William Barr Makes Announcement on Sanctuary Cities at National Sheriffs’ Association Conference",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "reported",
+"pub": "2020-02-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.578854+00:00",
+"day": "2020-02-11",
+"bf": 1
+}
+]

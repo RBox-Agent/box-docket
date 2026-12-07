@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-ak/pr/goose-creek-correctional-center-officer-pleads-guilty-conspiracy-and-bribery-charges",
+"title": "Goose Creek Correctional Center Officer Pleads Guilty to Conspiracy and Bribery Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-11-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.377072+00:00",
+"day": "2021-11-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/8-civilian-employees-philadelphia-police-department-indicted-theft-and-fraud-charges",
+"title": "8 Civilian Employees of the Philadelphia Police Department Indicted on Theft and Fraud Charges For Collecting Pandemic Unemployment Assistance",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-11-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.464722+00:00",
+"day": "2021-11-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/stoughton-man-indicted-bank-and-wire-fraud-scheme-related-covid-19-pandemic",
+"title": "Stoughton Man Indicted on Bank and Wire Fraud Scheme Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-11-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.464786+00:00",
+"day": "2021-11-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mt/pr/shepherd-restaurant-owner-admits-theft-covid-19-relief-loan-program",
+"title": "Shepherd restaurant owner admits theft in COVID-19 relief loan program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2021-11-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.464873+00:00",
+"day": "2021-11-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/four-sentenced-week-roles-pandemic-unemployment-fraud-mail-fraud-scheme",
+"title": "Four Sentenced this Week for Roles in Pandemic Unemployment Fraud, Mail Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-11-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.464925+00:00",
+"day": "2021-11-23",
+"bf": 1
+}
+]

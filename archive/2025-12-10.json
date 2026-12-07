@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/shelton-man-sentenced-prison-fraudulently-obtaining-covid-19-relief-funds",
+"title": "Shelton Man Sentenced to Prison for Fraudulently Obtaining COVID-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-12-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.519293+00:00",
+"day": "2025-12-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-clayton-county-jailer-pleads-guilty-using-excessive-force-against-detainee",
+"title": "Former Clayton County jailer pleads guilty to using excessive force against detainee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-12-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.519403+00:00",
+"day": "2025-12-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/griffin-man-charged-dogfighting-and-cares-act-fraud",
+"title": "Griffin man charged with dogfighting and CARES Act fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-12-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.519350+00:00",
+"day": "2025-12-10",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/police-officer-found-guilty-two-felony-counts-involving-paycheck-protection-program-loans",
+"title": "Police Officer Found Guilty on Two Felony Counts Involving Paycheck Protection Program Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-08-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.418872+00:00",
+"day": "2023-08-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/former-shreveport-police-department-lieutenant-indicted-federal-grand-jury-overtime",
+"title": "Former Shreveport Police Department Lieutenant Indicted by Federal Grand Jury for Overtime Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-08-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.418824+00:00",
+"day": "2023-08-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/former-attorney-convicted-stealing-client-and-defrauding-friend-pleads-guilty",
+"title": "Former attorney, convicted of stealing from client and defrauding friend, pleads guilty to defrauding taxpayers by falsely claiming COVID program benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-08-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.418766+00:00",
+"day": "2023-08-25",
+"bf": 1
+}
+]

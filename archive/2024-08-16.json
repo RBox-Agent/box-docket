@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdal/pr/former-alabama-police-sergeant-pleads-guilty-civil-rights-offense-using-excessive",
+"title": "Former Alabama Police Sergeant Pleads Guilty to Civil Rights Offense for Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-08-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.342245+00:00",
+"day": "2024-08-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/southern-oregon-restaurant-sentenced-federal-court-stealing-covid-relief-program-funds",
+"title": "Southern Oregon Restaurant Sentenced in Federal Court for Stealing Covid Relief Program Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-08-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.342343+00:00",
+"day": "2024-08-16",
+"bf": 1
+}
+]

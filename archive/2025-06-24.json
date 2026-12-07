@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/usao-az/pr/former-santa-cruz-county-treasurer-sentenced-10-years-prison-stealing-over-38-million",
+"title": "Former Santa Cruz County Treasurer Sentenced to 10 Years in Prison for Stealing Over $38 Million in County Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-06-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.497443+00:00",
+"day": "2025-06-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ct/pr/shelton-man-admits-defrauding-pandemic-relief-program",
+"title": "Shelton Man Admits Defrauding Pandemic Relief Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-06-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.497241+00:00",
+"day": "2025-06-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/new-orleans-man-indicted-cares-act-fraud-and-money-laundering",
+"title": "New Orleans Man Indicted for Cares Act Fraud and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-06-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.497175+00:00",
+"day": "2025-06-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/miami-man-sentenced-federal-prison-23-million-covid-19-unemployment-insurance-benefits",
+"title": "Miami Man Sentenced to Federal Prison for $2.3 Million COVID-19 Unemployment Insurance Benefits Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-06-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.497300+00:00",
+"day": "2025-06-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndca/pr/former-antioch-police-officer-sentenced-seven-years-prison-civil-rights-violation",
+"title": "Former Antioch Police Officer Sentenced To Seven Years In Prison For Civil Rights Violation, Falsification Of Records, And Wire Fraud Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-06-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.497511+00:00",
+"day": "2025-06-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/seven-dallas-area-family-members-plead-guilty-paycheck-protection-program-fraud-scheme",
+"title": "Seven Dallas-area family members plead guilty to Paycheck Protection Program fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-06-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.497381+00:00",
+"day": "2025-06-24",
+"bf": 1
+}
+]

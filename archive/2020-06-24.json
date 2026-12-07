@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/department-justice-files-statement-interest-challenging-constitutionality-hawaii-governor-s",
+"title": "Department of Justice Files Statement of Interest Challenging the Constitutionality of Hawaii Governor’s COVID-19 Order that Effectively Discriminates Against Out of-State Residents in a Manner that Harms Hawaii’s Economy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "reported",
+"pub": "2020-06-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.439401+00:00",
+"day": "2020-06-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/texas-man-charged-covid-relief-fraud",
+"title": "Texas Man Charged with COVID Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-06-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.439496+00:00",
+"day": "2020-06-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/former-veterans-affairs-police-officer-sentenced-24-months-prison-criminal-civil-rights",
+"title": "Former Veterans Affairs Police Officer Sentenced To 24 Months In Prison For Criminal Civil Rights Violation And Making False Entries In A Report",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-06-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.353708+00:00",
+"day": "2020-06-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndin/pr/indiana-state-police-receive-department-justice-grants",
+"title": "Indiana State Police Receive Department of Justice Grants",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2020-06-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.439098+00:00",
+"day": "2020-06-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/dayton-business-owner-charged-covid-relief-fraud",
+"title": "Dayton business owner charged with COVID-relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-06-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.439562+00:00",
+"day": "2020-06-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/houston-man-charged-covid-relief-fraud",
+"title": "Houston man charged with COVID relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-06-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.439454+00:00",
+"day": "2020-06-24",
+"bf": 1
+}
+]

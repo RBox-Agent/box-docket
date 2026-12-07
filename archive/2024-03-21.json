@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/flint-man-sentenced-more-11-years-federal-prison-multi-million-dollar-pandemic-loan",
+"title": "Flint Man Sentenced To More Than 11 Years In Federal Prison For Multi-Million Dollar Pandemic Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.374493+00:00",
+"day": "2024-03-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ednc/pr/two-indicted-scheme-use-stolen-identities-obtain-nearly-1-million-fraudulent-covid-19",
+"title": "Two Indicted in Scheme to Use Stolen Identities to Obtain Nearly $1 Million in Fraudulent COVID-19 Relief",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-03-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.374572+00:00",
+"day": "2024-03-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edwa/pr/former-town-clerk-and-town-council-member-indicted-stealing-more-195000-town-cusick",
+"title": "Former Town Clerk and Town Council Member Indicted for Stealing More Than $195,000 from Town of Cusick",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-03-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.374644+00:00",
+"day": "2024-03-21",
+"bf": 1
+}
+]

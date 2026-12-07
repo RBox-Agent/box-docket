@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-sc/pr/former-spartanburg-county-sheriff-sentenced-41-months-federal-prison-public-corruption",
+"title": "Former Spartanburg County Sheriff Sentenced to 41 Months in Federal Prison in Public Corruption Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-07-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.587097+00:00",
+"day": "2026-07-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/former-san-diego-county-sheriffs-deputy-sentenced-federal-prison-excessive-force-and",
+"title": "Former San Diego County Sheriff’s Deputy Sentenced to Federal Prison for Excessive Force and Cover-Up",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-07-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.401226+00:00",
+"day": "2026-07-07",
+"bf": 1
+}
+]

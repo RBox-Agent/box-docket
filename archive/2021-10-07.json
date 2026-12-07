@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edny/pr/staten-island-business-owner-pleads-guilty-mail-fraud-scheme-exploit-covid-19-crisis",
+"title": "Staten Island Business Owner Pleads Guilty to Mail Fraud in Scheme to Exploit the COVID-19 Crisis",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-10-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.588491+00:00",
+"day": "2021-10-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtn/pr/joint-federal-and-state-law-enforcement-operation-makes-arrest-public-corruption",
+"title": "Joint Federal And State Law Enforcement Operation Makes Arrest For Public Corruption Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-10-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.588540+00:00",
+"day": "2021-10-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sd/pr/public-official-sentenced-70-months-federal-prison",
+"title": "Public Official Sentenced to 70 Months in Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-10-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.484143+00:00",
+"day": "2021-10-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdil/pr/former-alorton-police-officer-charged-obtaining-funds-village-alorton-police-department",
+"title": "Former Alorton Police Officer Charged with Obtaining Funds From the Village of Alorton Police Department by Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-10-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.588428+00:00",
+"day": "2021-10-07",
+"bf": 1
+}
+]

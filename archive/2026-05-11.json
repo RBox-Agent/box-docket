@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/arcadia-california-mayor-federally-charged-acting-illegal-agent-peoples-republic-china",
+"title": "Arcadia, California, Mayor Federally Charged with Acting as Illegal Agent of the People’s Republic of China",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-05-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.407195+00:00",
+"day": "2026-05-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/arcadia-mayor-federally-charged-acting-illegal-agent-peoples-republic-china",
+"title": "Arcadia Mayor Federally Charged with Acting as Illegal Agent of the People’s Republic of China",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-05-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.351092+00:00",
+"day": "2026-05-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/apopka-man-sentenced-federal-prison-covid-19-fraud",
+"title": "Apopka Man Sentenced to Federal Prison for COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-05-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.407222+00:00",
+"day": "2026-05-11",
+"bf": 1
+}
+]

@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/texas-woman-sentenced-unemployment-fraud-related-covid-19-pandemic",
+"title": "Texas Woman Sentenced for Unemployment Fraud Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.574785+00:00",
+"day": "2022-03-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdtn/pr/former-tennessee-state-representative-charged-honest-services-wire-fraud",
+"title": "Former Tennessee State Representative Charged With Honest Services Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2022-03-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.539173+00:00",
+"day": "2022-03-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndfl/pr/trio-sentenced-federal-prison-conspiracy-identity-theft-and-various-fraud-charges",
+"title": "Trio Sentenced To Federal Prison For Conspiracy, Identity Theft, And Various Fraud Charges, Including A Stolen COVID-19 Stimulus Check",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.566342+00:00",
+"day": "2022-03-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/former-illinois-state-senator-pleads-guilty-fraudulently-receiving-salary-and-benefits",
+"title": "Former Illinois State Senator Pleads Guilty to Fraudulently Receiving Salary and Benefits From Labor Union",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2022-03-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.574734+00:00",
+"day": "2022-03-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtx/pr/united-states-reaches-agreement-travis-county-clerk-s-office-ensure-polling-place",
+"title": "United States Reaches Agreement with Travis County Clerk’s Office to Ensure Polling Place Access for Voters with Disabilities",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2022-03-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.566293+00:00",
+"day": "2022-03-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/former-seattle-doctor-sentenced-4-years-prison-defrauding-pandemic-relief-programs",
+"title": "Former Seattle doctor sentenced to 4 years in prison for defrauding pandemic relief programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.539124+00:00",
+"day": "2022-03-08",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/hammond-woman-sentenced-two-years-cares-act-fraud",
+"title": "Hammond Woman Sentenced to Two Years for Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-05-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.456833+00:00",
+"day": "2025-05-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/new-orleans-man-sentenced-5-years-probation-cares-act-fraud-money-laundering-and-false",
+"title": "New Orleans Man Sentenced to 5 Years of Probation for Cares Act Fraud, Money Laundering and False Tax Filing",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-05-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.456794+00:00",
+"day": "2025-05-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtx/pr/collin-county-physician-agrees-pay-35-million-resolve-false-claims-act-allegations",
+"title": "Collin County physician agrees to pay $3.5 million to resolve False Claims Act allegations of billing false claims to the COVID-19 Uninsured Program for evaluation &amp; management services not rendered",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2025-05-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.456726+00:00",
+"day": "2025-05-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/bergen-county-man-sentenced-twenty-months-prison-covid-19-fraud",
+"title": "Bergen County Man Sentenced to Twenty Months in Prison for COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-05-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.374454+00:00",
+"day": "2025-05-30",
+"bf": 1
+}
+]

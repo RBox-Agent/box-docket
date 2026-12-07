@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-us-capitol-police-officer-pleads-guilty-civil-rights-charge-related-hit-and-run",
+"title": "Former U.S. Capitol Police Officer Pleads Guilty to Civil Rights Charge Related to Hit-And-Run Traffic Crash",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-10-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.537425+00:00",
+"day": "2023-10-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-us-capitol-police-officer-pleads-guilty-violating-individuals-civil-rights",
+"title": "Former U.S. Capitol Police Officer Pleads Guilty to Violating an Individual’s Civil Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-10-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.372492+00:00",
+"day": "2023-10-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/baltimore-man-pleads-guilty-scheme-fraudulently-obtain-almost-18-million-covid-19-cares",
+"title": "Baltimore Man Pleads Guilty to a Scheme to Fraudulently Obtain Almost $18 Million in COVID-19 CARES Act Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-10-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.537490+00:00",
+"day": "2023-10-18",
+"bf": 1
+}
+]

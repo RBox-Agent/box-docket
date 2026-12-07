@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/southland-man-arrested-federal-charges-alleging-fraudulent-investment-scheme-featuring",
+"title": "Southland Man Arrested on Federal Charges Alleging Fraudulent Investment Scheme Featuring Bogus Claims of COVID-19 Cure",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-03-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.468808+00:00",
+"day": "2020-03-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/us-attorney-warns-coronavirus-scams-targeting-vulnerable-victims",
+"title": "U.S. Attorney warns of coronavirus scams targeting vulnerable victims",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-03-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.468685+00:00",
+"day": "2020-03-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdky/pr/federal-and-state-officials-launch-kentucky-coronavirus-fraud-task-force",
+"title": "Federal and State Officials Launch Kentucky Coronavirus Fraud Task Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2020-03-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.468749+00:00",
+"day": "2020-03-25",
+"bf": 1
+}
+]

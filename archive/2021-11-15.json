@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edpa/pr/local-98-leader-john-dougherty-philadelphia-city-councilmember-robert-henon-found",
+"title": "Local 98 Leader John Dougherty, Philadelphia City Councilmember Robert Henon Found Guilty of Public Corruption",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-11-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.421446+00:00",
+"day": "2021-11-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/woodlands-pain-doctor-pays-half-million-dollars-fraudulent-ppp-and-billing-allegations",
+"title": "Woodlands pain doctor pays half million dollars for fraudulent PPP and billing allegations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2021-11-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.421550+00:00",
+"day": "2021-11-15",
+"bf": 1
+}
+]

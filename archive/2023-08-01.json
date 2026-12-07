@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/eleven-charged-45-million-dollar-pandemic-fraud-scheme",
+"title": "Eleven Charged in $4.5 Million Dollar Pandemic Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-08-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.485739+00:00",
+"day": "2023-08-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/catawba-co-man-sentenced-bank-robbery-covid-19-fraud-and-aggravated-identity-theft",
+"title": "Catawba Co. Man Is Sentenced For Bank Robbery, COVID-19 Fraud, And Aggravated Identity Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-08-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.580736+00:00",
+"day": "2023-08-01",
+"bf": 1
+}
+]

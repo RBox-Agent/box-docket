@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-launches-investigation-oklahoma-s-mental-health-service-system-and",
+"title": "Justice Department Launches Investigation of Oklahoma’s Mental Health Service System and Oklahoma City’s and Oklahoma Police Department’s Response to Mental Health Crises",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2022-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.383492+00:00",
+"day": "2022-11-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/three-former-nypd-police-officers-plead-guilty-bribery-scheme-0",
+"title": "Three Former NYPD Police Officers Plead Guilty to Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.383545+00:00",
+"day": "2022-11-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/michigan-man-sentenced-scheme-obtain-covid-relief-funds-dozen-different-states",
+"title": "Michigan Man Sentenced for Scheme to Obtain COVID Relief Funds in a Dozen Different States",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.379555+00:00",
+"day": "2022-11-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/charleston-man-ordered-pay-restitution-covid-19-relief-fraud-scheme",
+"title": "Charleston Man Ordered to Pay Restitution for COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2022-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.379497+00:00",
+"day": "2022-11-17",
+"bf": 1
+}
+]

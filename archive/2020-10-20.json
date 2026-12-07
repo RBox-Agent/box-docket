@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/leesburg-man-arrested-25m-cares-act-loan-fraud",
+"title": "Leesburg Man Arrested for $2.5M CARES Act Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-10-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.421044+00:00",
+"day": "2020-10-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/newark-city-council-member-charged-scheming-obtain-bribes-and-kickbacks-co-schemer-admits",
+"title": "Newark City Council Member Charged with Scheming to Obtain Bribes and Kickbacks; Co-Schemer Admits Wire Fraud Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-10-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.393531+00:00",
+"day": "2020-10-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/former-hardeman-county-correctional-officer-sentenced-5-years-distributing-narcotics",
+"title": "Former Hardeman County Correctional Officer Sentenced to 5 Years for Distributing Narcotics in the Whiteville Correctional Facility",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-10-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.420996+00:00",
+"day": "2020-10-20",
+"bf": 1
+}
+]

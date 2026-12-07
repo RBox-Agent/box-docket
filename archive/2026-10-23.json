@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-de/pr/michigan-man-sentenced-70-months-pandemic-relief-fraud",
+"title": "Michigan Man Sentenced to 70 Months for Pandemic Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-10-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.518669+00:00",
+"day": "2026-10-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/new-orleans-woman-sentenced-13-million-covid-fraud-and-tax-evasion",
+"title": "New Orleans Woman Sentenced for $1.3 Million Covid Fraud and Tax Evasion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-10-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.518437+00:00",
+"day": "2026-10-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/federal-correctional-officer-indicted-receiving-bribe-and-providing-contraband-federal",
+"title": "Federal Correctional Officer Indicted for Receiving a Bribe and Providing Contraband to A Federal Prisoner",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-10-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.518626+00:00",
+"day": "2026-10-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-hillsborough-township-school-district-worker-admits-paying-approximately-70000",
+"title": "Former Hillsborough Township School District Worker Admits to Paying Approximately $70,000 in Kickbacks to Former School District Business Administrator as part of a Fraudulent Overtime Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "alleged",
+"pub": "2026-10-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.518569+00:00",
+"day": "2026-10-23",
+"bf": 1
+}
+]

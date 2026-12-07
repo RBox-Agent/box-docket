@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-reinforces-federal-nondiscrimination-obligations-letter-state-officials",
+"title": "Justice Department Reinforces Federal Nondiscrimination Obligations in Letter to State Officials Regarding Transgender Youth",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2022-03-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.490734+00:00",
+"day": "2022-03-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-co/pr/florida-woman-pleads-guilty-submitting-fraudulent-eidl-and-ppp-applications-865k-wire",
+"title": "Florida Woman Pleads Guilty to Submitting Fraudulent EIDL and PPP Applications in $865k Wire Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.490803+00:00",
+"day": "2022-03-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/naples-felon-arrested-and-charged-covid-relief-fraud",
+"title": "Naples Felon Arrested And Charged With COVID Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-03-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.460360+00:00",
+"day": "2022-03-31",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/texas-man-indicted-sending-violent-threats-prominent-maryland-doctor-who-had-been-vocal",
+"title": "Texas Man Indicted for Sending Violent Threats to Prominent Maryland Doctor Who Had Been a Vocal Advocate of the COVID-19 Vaccine",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-10-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.367238+00:00",
+"day": "2021-10-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/police-officer-indicted-federal-bank-fraud-charge-involving-paycheck-protection-program",
+"title": "Police Officer Indicted on Federal Bank Fraud Charge Involving Paycheck Protection Program Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-10-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.520684+00:00",
+"day": "2021-10-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/shreveport-police-department-chosen-participant-partnership-us-department-justice-help",
+"title": "Shreveport Police Department Chosen as Participant in Partnership with U.S. Department of Justice to Help Reduce Violent Crime in Shreveport",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2021-10-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.367132+00:00",
+"day": "2021-10-12",
+"bf": 1
+}
+]

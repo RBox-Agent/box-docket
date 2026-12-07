@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/florida-man-admits-fraudulently-obtaining-24-million-cares-act-loans",
+"title": "Florida Man Admits Fraudulently Obtaining $2.4 Million in CARES Act Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.421963+00:00",
+"day": "2023-11-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/kanawha-county-man-pleads-guilty-covid-19-relief-fraud-scheme-1",
+"title": "Kanawha County Man Pleads Guilty to COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-11-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.422003+00:00",
+"day": "2023-11-21",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-gwinnett-county-deputy-arraigned-excessive-force-and-obstruction-charges",
+"title": "Former Gwinnett County Deputy Arraigned on Excessive Force and Obstruction Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2020-01-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.532099+00:00",
+"day": "2020-01-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-former-correctional-officers-plead-guilty-federal-offenses-following-custody-death-woman",
+"title": "Two Former Correctional Officers Plead Guilty to Federal Offenses Following the In-Custody Death of a Woman",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-01-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.571675+00:00",
+"day": "2020-01-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-gwinnett-county-deputy-indicted-excessive-force-and-obstruction-charges",
+"title": "Former Gwinnett County deputy indicted on excessive force and obstruction charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-01-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.520789+00:00",
+"day": "2020-01-16",
+"bf": 1
+}
+]

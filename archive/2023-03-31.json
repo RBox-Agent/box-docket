@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-stoneham-police-officer-arrested-wire-fraud",
+"title": "Former Stoneham Police Officer Arrested for Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-03-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.551788+00:00",
+"day": "2023-03-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/smyrna-resident-sentenced-33-million-multi-state-covid-19-unemployment-insurance-fraud",
+"title": "Smyrna resident sentenced for $3.3 million multi-state covid-19 Unemployment Insurance fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-03-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.553062+00:00",
+"day": "2023-03-31",
+"bf": 1
+}
+]

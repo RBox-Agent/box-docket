@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-louisville-kentucky-police-detective-pleads-guilty-federal-crime-related-death-breonna",
+"title": "Former Louisville, Kentucky, Police Detective Pleads Guilty to a Federal Crime Related to the Death of Breonna Taylor",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.382242+00:00",
+"day": "2022-08-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/tennessee-state-representative-and-former-chief-staff-charged-bribery-and-kickback-conspiracy",
+"title": "Tennessee State Representative and Former Chief of Staff Charged with Bribery and Kickback Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2022-08-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.466910+00:00",
+"day": "2022-08-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/former-jetblue-employee-pleads-guilty-covid-19-loan-fraud",
+"title": "Former JetBlue Employee Pleads Guilty to COVID-19 Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.382144+00:00",
+"day": "2022-08-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/florida-man-plead-guilty-25-million-covid-relief-fraud",
+"title": "Florida Man to Plead Guilty to $2.5 Million COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-08-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.382196+00:00",
+"day": "2022-08-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdtn/pr/tennessee-state-representative-former-chief-staff-indicted-bribery-kickback-conspiracy",
+"title": "Tennessee State Representative &amp; Former Chief of Staff Indicted In Bribery &amp; Kickback Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2022-08-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.466848+00:00",
+"day": "2022-08-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/charlotte-man-pleads-guilty-covid-19-fraud-drug-distribution-and-firearms-offense",
+"title": "Charlotte Man Pleads Guilty To COVID-19 Fraud, Drug Distribution And Firearms Offense",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.382101+00:00",
+"day": "2022-08-23",
+"bf": 1
+}
+]

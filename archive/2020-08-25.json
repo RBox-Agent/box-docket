@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/north-carolina-man-charged-covid-19-relief-fraud",
+"title": "North Carolina Man Charged with COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-08-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.511006+00:00",
+"day": "2020-08-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/man-pleads-guilty-covid-19-fraud-involving-paycheck-protection-program",
+"title": "Man Pleads Guilty to COVID-19 Fraud Involving Paycheck Protection Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-08-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.496816+00:00",
+"day": "2020-08-25",
+"bf": 1
+}
+]

@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdga/pr/former-housing-authority-payroll-clerk-admits-stealing-575k",
+"title": "Former Housing Authority Payroll Clerk Admits to Stealing $575K",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2023-10-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.483629+00:00",
+"day": "2023-10-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/former-miami-dade-corrections-sergeant-sentenced-18-months-prison-covid-19-relief",
+"title": "Former Miami-Dade corrections sergeant sentenced to 18 months in prison for COVID-19 relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-10-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.555751+00:00",
+"day": "2023-10-30",
+"bf": 1
+}
+]

@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/physician-sentenced-stealing-approximately-250k-covid-19-relief-programs",
+"title": "Physician Sentenced for Stealing Approximately $250K from COVID-19 Relief Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.444113+00:00",
+"day": "2023-06-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/eight-arrested-multi-million-dollar-pandemic-relief-fraud-scheme",
+"title": "Eight Arrested in Multi-Million Dollar Pandemic Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.349269+00:00",
+"day": "2023-06-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/three-charged-multi-million-dollar-pandemic-assistance-fraud-scheme",
+"title": "Three Charged in Multi-Million Dollar Pandemic Assistance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.349195+00:00",
+"day": "2023-06-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/baltimore-man-pleads-guilty-federal-charge-connection-scheme-obtain-more-550000",
+"title": "Baltimore Man Pleads Guilty to Federal Charge in Connection with Scheme to Obtain More Than $550,000 In Fraudulent COVID-19 Cares Act Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.349069+00:00",
+"day": "2023-06-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdla/pr/former-west-baton-rouge-parish-sheriffs-employee-pleads-guilty-theft-over-150000",
+"title": "Former West Baton Rouge Parish Sheriff’s Employee Pleads Guilty to Theft of Over $150,000 in Official Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.349139+00:00",
+"day": "2023-06-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/rochester-man-pleads-guilty-covid-fraud",
+"title": "Rochester Man Pleads Guilty To COVID Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.444061+00:00",
+"day": "2023-06-01",
+"bf": 1
+}
+]

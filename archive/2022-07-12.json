@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-eastern-kentucky-correctional-officer-pleads-guilty-covering-assault-inmate",
+"title": "Former Eastern Kentucky Correctional Officer Pleads Guilty to Covering up Assault of Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-07-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.371925+00:00",
+"day": "2022-07-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-south-carolina-sheriff-and-sheriff-s-deputies-sentenced-prison",
+"title": "Former South Carolina Sheriff and Sheriff’s Deputies Sentenced to Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-07-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.378296+00:00",
+"day": "2022-07-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ct/pr/wife-former-west-haven-city-employee-admits-role-scheme-steal-covid-relief-funds",
+"title": "Wife of Former West Haven City Employee Admits Role in Scheme to Steal COVID Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2022-07-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.458429+00:00",
+"day": "2022-07-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ri/pr/north-providence-man-sentenced-defrauding-covid-relief-program",
+"title": "North Providence Man Sentenced for Defrauding COVID-Relief Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-07-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.458321+00:00",
+"day": "2022-07-12",
+"bf": 1
+}
+]

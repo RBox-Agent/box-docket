@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edny/pr/former-nassau-county-executive-edward-mangano-and-his-wife-linda-mangano-sentenced",
+"title": "Former Nassau County Executive Edward Mangano and His Wife Linda Mangano Sentenced for Corruption and Related Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-04-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.446915+00:00",
+"day": "2022-04-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/chester-county-man-sentenced-over-2-years-stealing-pandemic-unemployment-assistance",
+"title": "Chester County Man Sentenced to Over 2 ½ Years for Stealing Pandemic Unemployment Assistance Funds While Incarcerated",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-04-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.446976+00:00",
+"day": "2022-04-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/philadelphia-man-sentenced-6-years-prison-stealing-nearly-1-million-ppp-funds",
+"title": "Philadelphia Man Sentenced to 6 ½ Years in Prison for Stealing Nearly $1 Million in PPP Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.579125+00:00",
+"day": "2022-04-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-id/pr/caldwell-police-lieutenant-indicted-federal-civil-rights-charges-using-excessive-force",
+"title": "Caldwell Police Lieutenant Indicted on Federal Civil Rights Charges for Using Excessive Force During an Arrest",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-04-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.447033+00:00",
+"day": "2022-04-14",
+"bf": 1
+}
+]

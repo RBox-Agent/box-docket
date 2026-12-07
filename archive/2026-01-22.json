@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edny/pr/school-consultant-pleads-guilty-kickback-conspiracy-connected-covid-era-programs",
+"title": "School Consultant Pleads Guilty to Kickback Conspiracy Connected to Covid-Era Programs Designed to Help Schoolchildren Access the Internet",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-01-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.504857+00:00",
+"day": "2026-01-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/akris-inc-agrees-pay-over-18-million-resolve-allegations-ppp-loan-fraud",
+"title": "Akris Inc. Agrees to Pay Over $1.8 Million to Resolve Allegations of PPP Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-01-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.504792+00:00",
+"day": "2026-01-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/sheriff-martin-cuellar-indicted-misappropriating-funds",
+"title": "Sheriff Martin Cuellar indicted for misappropriating funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-01-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.512091+00:00",
+"day": "2026-01-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/memphis-woman-sentenced-41-months-federal-prison-defrauding-covid-19-relief-programs",
+"title": "Memphis Woman Sentenced to 41 Months in Federal Prison for Defrauding COVID-19 Relief Programs of Over $560,000",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.512047+00:00",
+"day": "2026-01-22",
+"bf": 1
+}
+]

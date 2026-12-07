@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edny/pr/two-new-york-city-police-department-detectives-and-two-others-charged-paycheck",
+"title": "Two New York City Police Department Detectives and Two Others Charged in Paycheck Protection Program Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-08-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.358232+00:00",
+"day": "2024-08-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/dolton-ill-police-officer-charged-federal-court-bankruptcy-fraud",
+"title": "Dolton, Ill. Police Officer Charged in Federal Court With Bankruptcy Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-08-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.484833+00:00",
+"day": "2024-08-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/south-carolina-woman-pleads-guilty-money-laundering-relation-covid-19-relief-fraud",
+"title": "South Carolina Woman Pleads Guilty to Money Laundering in Relation to COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-08-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.484894+00:00",
+"day": "2024-08-12",
+"bf": 1
+}
+]

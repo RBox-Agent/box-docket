@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/tangipahoa-parish-sheriff-s-captain-charged-defrauding-office-receiving-unearned-pay",
+"title": "Tangipahoa Parish Sheriff’s Captain Charged with Defrauding Office by Receiving Unearned Pay",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-05-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.547783+00:00",
+"day": "2021-05-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/boston-police-officer-plead-guilty-overtime-fraud",
+"title": "Boston Police Officer to Plead Guilty to Overtime Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-05-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.547665+00:00",
+"day": "2021-05-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/malden-man-pleads-guilty-covid-relief-fraud-and-identity-theft",
+"title": "Malden Man Pleads Guilty to COVID-Relief Fraud and Identity Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.547828+00:00",
+"day": "2021-05-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-me/pr/skowhegan-man-indicted-covid-19-relief-fraud",
+"title": "Skowhegan Man Indicted for COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-05-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.412794+00:00",
+"day": "2021-05-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/georgia-man-indicted-charges-wire-fraud-involving-cares-act",
+"title": "Georgia Man Indicted on Charges of Wire Fraud Involving the CARES Act",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-05-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.412750+00:00",
+"day": "2021-05-13",
+"bf": 1
+}
+]

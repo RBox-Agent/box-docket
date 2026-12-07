@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndal/pr/justice-department-sues-northern-alabama-housing-authority-and-property-owners-housing",
+"title": "Justice Department Sues Northern Alabama Housing Authority and Property Owners for Housing Discrimination on The Basis of Race",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-12-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.543917+00:00",
+"day": "2020-12-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/former-honolulu-police-officers-sentenced-framing-innocent-man-crime",
+"title": "Former Honolulu Police Officers Sentenced for Framing an Innocent Man with a Crime",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-12-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.406211+00:00",
+"day": "2020-12-01",
+"bf": 1
+}
+]

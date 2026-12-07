@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edar/pr/former-arkansas-state-senator-sentenced-bribery-and-tax-fraud",
+"title": "Former Arkansas State Senator Sentenced for Bribery and Tax Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2023-02-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.385501+00:00",
+"day": "2023-02-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtx/pr/23-arrested-charged-east-texas-paycheck-protection-program-related-fraud",
+"title": "23 Arrested, Charged in East Texas Paycheck Protection Program-Related Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-02-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.385563+00:00",
+"day": "2023-02-03",
+"bf": 1
+}
+]

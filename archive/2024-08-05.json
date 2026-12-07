@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-pr/pr/puerto-rico-man-indicted-and-arrested-bankruptcy-fraud-ppp-loan-fraud-bank-fraud-and",
+"title": "Puerto Rico Man Indicted and Arrested for Bankruptcy Fraud, PPP Loan Fraud, Bank Fraud and Aggravated Identity Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-08-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.438165+00:00",
+"day": "2024-08-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/pearl-woman-pleads-guilty-covid-relief-fraud",
+"title": "Pearl Woman Pleads Guilty to COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-08-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.510792+00:00",
+"day": "2024-08-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/upshur-county-man-pleads-guilty-conspiring-fraudulently-obtain-unemployment-and-covid",
+"title": "Upshur County Man Pleads Guilty to Conspiring to Fraudulently Obtain Unemployment and COVID-19 Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-08-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.438218+00:00",
+"day": "2024-08-05",
+"bf": 1
+}
+]

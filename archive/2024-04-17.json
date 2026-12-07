@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/three-individuals-indicted-multistate-covid-19-relief-program-fraud-scheme",
+"title": "Three Individuals Indicted in Multistate COVID-19 Relief Program Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-04-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.343515+00:00",
+"day": "2024-04-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/florida-attorney-sentenced-federal-prison-role-covid-19-fraud-scheme",
+"title": "Florida attorney sentenced to federal prison for role in COVID-19 fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-04-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.343406+00:00",
+"day": "2024-04-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdil/pr/dupo-school-district-employee-accused-embezzlement",
+"title": "Dupo School District Employee Accused of Embezzlement",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "alleged",
+"pub": "2024-04-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.343452+00:00",
+"day": "2024-04-17",
+"bf": 1
+}
+]

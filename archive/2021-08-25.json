@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/reston-man-sentenced-counterfeit-covid-19-stimulus-checks-scheme",
+"title": "Reston Man Sentenced for Counterfeit COVID-19 Stimulus Checks Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-08-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.587836+00:00",
+"day": "2021-08-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/new-jersey-man-arrested-unemployment-fraud-related-covid-19-pandemic",
+"title": "New Jersey Man Arrested for Unemployment Fraud Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-08-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.587760+00:00",
+"day": "2021-08-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndia/pr/marion-man-sentenced-federal-prison-covid-19-unemployment-benefits-fraud",
+"title": "Marion Man Sentenced to Federal Prison for COVID-19 Unemployment Benefits Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-08-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.587791+00:00",
+"day": "2021-08-25",
+"bf": 1
+}
+]

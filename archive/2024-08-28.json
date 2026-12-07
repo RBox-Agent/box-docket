@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edwa/pr/richland-man-indicted-stealing-more-339000-covid-19-unemployment-insurance-fraud",
+"title": "Richland Man Indicted for Stealing More than $339,000 in COVID-19 Unemployment Insurance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-08-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.493080+00:00",
+"day": "2024-08-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/maryland-man-sentenced-fraudulently-obtaining-more-35-million-covid-19-cares-act-loans",
+"title": "Maryland Man Sentenced For Fraudulently Obtaining More Than $3.5 Million In Covid-19 Cares Act Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-08-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.493141+00:00",
+"day": "2024-08-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdla/pr/harvey-man-pleads-guilty-multimillion-dollar-scheme-defraud-covid-19-pandemic-relief",
+"title": "Harvey Man Pleads Guilty to Multimillion-Dollar Scheme to Defraud COVID-19 Pandemic Relief Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-08-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.590836+00:00",
+"day": "2024-08-28",
+"bf": 1
+}
+]

@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/los-angeles-man-pleads-guilty-federal-charges-stealing-nearly-55-million-covid-jobless",
+"title": "Los Angeles Man Pleads Guilty to Federal Charges for Stealing Nearly $5.5 Million in COVID Jobless Relief and for Drug Trafficking",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-11-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.509547+00:00",
+"day": "2022-11-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/riverside-county-man-sentenced-8-years-prison-stealing-over-66-million-covid-19-loans",
+"title": "Riverside County Man Sentenced to 8½ Years in Prison for Stealing Over $6.6 Million in COVID-19 Loans Intended for Small Businesses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-11-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.432831+00:00",
+"day": "2022-11-14",
+"bf": 1
+}
+]

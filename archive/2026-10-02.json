@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edtn/pr/american-plastics-llc-agrees-pay-225m-following-improper-receipt-ppp-loan",
+"title": "American Plastics, LLC Agrees To Pay $2.25M Following Improper Receipt Of PPP Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2026-10-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.465745+00:00",
+"day": "2026-10-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndia/pr/dubuque-police-lieutenant-charged-distributing-controlled-substance",
+"title": "Dubuque Police Lieutenant Charged with Distributing Controlled Substance",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-10-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.503962+00:00",
+"day": "2026-10-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/former-us-congressman-sentenced-10-years-federal-prison-secretly-acting-agent",
+"title": "Former US Congressman Sentenced to 10 Years in Federal Prison for Secretly Acting as Agent of Venezuelan Government",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-10-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.430293+00:00",
+"day": "2026-10-02",
+"bf": 1
+}
+]

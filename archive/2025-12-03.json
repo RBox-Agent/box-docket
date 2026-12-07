@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/york-man-who-impersonated-deputy-us-marshal-sentenced-over-three-years-prison",
+"title": "York Man Who Impersonated A Deputy U.S. Marshal Sentenced To Over Three Years In Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-12-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.467542+00:00",
+"day": "2025-12-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/ohio-man-convicted-12m-pandemic-benefits-fraud-sentenced-11-years-prison",
+"title": "Ohio Man Convicted of $1.2M in Pandemic Benefits Fraud Sentenced to 11 Years in Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-12-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.562809+00:00",
+"day": "2025-12-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/three-companies-settle-allegations-they-applied-and-received-pandemic-related-loans",
+"title": "Three companies settle allegations they applied for and received pandemic related loans that were illegal",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-12-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.562750+00:00",
+"day": "2025-12-03",
+"bf": 1
+}
+]

@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/plymouth-woman-indicted-paycheck-protection-program-fraud-and-money-laundering",
+"title": "Plymouth Woman Indicted for Paycheck Protection Program Fraud and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-08-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.510709+00:00",
+"day": "2024-08-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/putnam-county-man-pleads-guilty-fraudulently-obtaining-unemployment-and-covid-19",
+"title": "Putnam County Man Pleads Guilty to Fraudulently Obtaining Unemployment and COVID-19 Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-08-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.510756+00:00",
+"day": "2024-08-06",
+"bf": 1
+}
+]

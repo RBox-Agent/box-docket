@@ -1,0 +1,86 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/hammond-woman-pleads-guilty-cares-act-fraud",
+"title": "Hammond Woman Pleads Guilty To Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.549737+00:00",
+"day": "2023-11-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-needham-police-officer-sentenced-insider-trading-conspiracy",
+"title": "Former Needham Police Officer Sentenced for Insider Trading Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-11-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.511143+00:00",
+"day": "2023-11-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/middlesex-county-women-charged-covid-19-fraud-scheme",
+"title": "Middlesex County Women Charged with COVID-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-11-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.511102+00:00",
+"day": "2023-11-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/sussex-county-man-sentenced-three-years-prison-2-million-covid-19-fraud",
+"title": "Sussex County Man Sentenced to Three Years in Prison for $2 Million COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-11-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.511057+00:00",
+"day": "2023-11-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/san-diego-businessman-pleads-guilty-multi-million-dollar-covid-related-fraud",
+"title": "San Diego Businessman Pleads Guilty in Multi-Million Dollar Covid-Related Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.549629+00:00",
+"day": "2023-11-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdpa/pr/dubois-city-manager-and-employee-charged-stealing-hundreds-thousands-dollars-city",
+"title": "DuBois City Manager and Employee Charged with Stealing Hundreds of Thousands of Dollars in City Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-11-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.511214+00:00",
+"day": "2023-11-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/women-who-led-troubled-tacoma-bakery-pleads-guilty-wire-fraud-connection-covid-19-loan",
+"title": "Women who led troubled Tacoma bakery pleads guilty to wire fraud in connection with COVID-19 loan funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.549701+00:00",
+"day": "2023-11-16",
+"bf": 1
+}
+]

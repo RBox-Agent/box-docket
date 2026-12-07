@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/three-former-st-louis-aldermen-sentenced-prison-corruption",
+"title": "Three Former St. Louis Aldermen Sentenced to Prison for Corruption",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-12-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.379212+00:00",
+"day": "2022-12-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-assistant-atlanta-city-attorney-and-police-officer-charged-7-million-ppp-fraud",
+"title": "Former Assistant Atlanta City Attorney and police officer charged in $7 million PPP fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-12-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.493531+00:00",
+"day": "2022-12-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/former-muncie-police-officer-pleads-guilty-eleven-civil-rights-and-obstruction",
+"title": "Former Muncie Police Officer Pleads Guilty to Eleven Civil Rights and Obstruction Offenses for Assaulting Arrestees and Writing False Reports",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-12-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.379300+00:00",
+"day": "2022-12-06",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-de/pr/florida-man-charged-paycheck-protection-program-loan-fraud-2",
+"title": "Florida Man Charged with Paycheck Protection Program Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-05-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.571405+00:00",
+"day": "2024-05-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/bank-manager-admits-coordinating-multistate-covid-19-relief-program-fraud-scheme-new",
+"title": "Bank Manager Admits Coordinating Multistate COVID-19 Relief Program Fraud Scheme; New York Man Admits Laundering Proceeds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-05-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.383105+00:00",
+"day": "2024-05-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/florida-felon-sentenced-prison-role-multi-million-dollar-health-care-kickback-scheme",
+"title": "Florida Felon Sentenced to Prison for Role in Multi-Million Dollar Health Care Kickback Scheme After Pleading Guilty to COVID-19 Fraud and Unlawfully Possessing Firearm",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-05-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.383198+00:00",
+"day": "2024-05-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/former-broward-deputy-sheriff-sentenced-federal-prison-covid-19-relief-fraud",
+"title": "Former Broward Deputy Sheriff Sentenced to Federal Prison for COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-05-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.382965+00:00",
+"day": "2024-05-30",
+"bf": 1
+}
+]

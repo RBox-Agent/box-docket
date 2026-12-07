@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-contracting-officer-sentenced-bribery-conspiracy",
+"title": "Former Contracting Officer Sentenced for Bribery Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-03-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.448104+00:00",
+"day": "2021-03-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/former-government-contracting-officer-sentenced-bribery-conspiracy",
+"title": "Former Government Contracting Officer Sentenced for Bribery Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-03-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.448063+00:00",
+"day": "2021-03-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-police-captain-arrested-overtime-fraud-scheme",
+"title": "Former Boston Police Captain Arrested for Overtime Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-03-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.529729+00:00",
+"day": "2021-03-30",
+"bf": 1
+}
+]

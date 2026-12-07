@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/department-justice-issues-statement-regarding-federal-civil-rights-review-march-2020-police",
+"title": "Department of Justice Issues Statement Regarding Federal Civil Rights Review Into March 2020 Police Encounter with Daniel Prude",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2021-02-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.341564+00:00",
+"day": "2021-02-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/man-pleads-guilty-directing-covid-relief-fraud-scheme",
+"title": "Man Pleads Guilty to Directing COVID-Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-02-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.471375+00:00",
+"day": "2021-02-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdal/pr/two-former-alabama-public-school-superintendents-among-six-charged-fraud-related",
+"title": "Two Former Alabama Public School Superintendents Among Six Charged with Fraud Related to Virtual Education",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-02-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.341756+00:00",
+"day": "2021-02-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/cleveland-city-council-member-arrested-charged-federal-program-theft",
+"title": "Cleveland City Council member arrested, charged with federal program theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-02-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.372120+00:00",
+"day": "2021-02-23",
+"bf": 1
+}
+]

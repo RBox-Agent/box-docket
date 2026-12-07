@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-ecuadorian-government-official-sentenced-prison-role-bribery-and-money-laundering",
+"title": "Former Ecuadorian Government Official Sentenced to Prison for Role in Bribery and Money Laundering Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-03-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.540386+00:00",
+"day": "2021-03-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/queens-man-indicted-17-million-paycheck-protection-program-fraud",
+"title": "Queens Man Indicted for $1.7 Million Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-03-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.540314+00:00",
+"day": "2021-03-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndia/pr/former-sioux-city-council-member-pleads-guilty-environmental-crimes",
+"title": "Former Sioux City Council Member Pleads Guilty to Environmental Crimes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-03-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.540231+00:00",
+"day": "2021-03-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-16-million-covid-19-fraud-scheme",
+"title": "Three Defendants Charged In $1.6 Million Covid-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-03-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.540443+00:00",
+"day": "2021-03-23",
+"bf": 1
+}
+]

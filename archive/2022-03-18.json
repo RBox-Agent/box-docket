@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/california-man-pleads-guilty-misappropriating-covid-19-relief-funds",
+"title": "California Man Pleads Guilty to Misappropriating COVID-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.511859+00:00",
+"day": "2022-03-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/duty-virginia-police-officer-pleads-guilty-felony-conspiracy-charge-jan-6-capitol",
+"title": "Off-Duty Virginia Police Officer Pleads Guilty To Felony Conspiracy Charge in Jan. 6 Capitol Breach",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-03-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.511812+00:00",
+"day": "2022-03-18",
+"bf": 1
+}
+]

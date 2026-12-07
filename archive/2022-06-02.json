@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/two-current-one-former-st-louis-aldermen-indicted-corruption-charges",
+"title": "Two current, one former St. Louis aldermen indicted on corruption charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-06-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.425559+00:00",
+"day": "2022-06-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdga/pr/former-muscogee-co-deputy-clerk-court-sentenced-145-months-imprisonment-historic-multi",
+"title": "Former Muscogee Co. Deputy Clerk of Court Sentenced to 145 Months Imprisonment in Historic Multi-Million Dollar Fraud Case",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-06-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.425686+00:00",
+"day": "2022-06-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/former-insurance-agent-arrested-defrauding-customers-covid-fraud",
+"title": "Former insurance agent arrested for defrauding customers, COVID fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-06-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.425496+00:00",
+"day": "2022-06-02",
+"bf": 1
+}
+]

@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-issues-findings-report-regarding-louisiana-state-police",
+"title": "Justice Department Issues Findings Report Regarding Louisiana State Police",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2025-01-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.491311+00:00",
+"day": "2025-01-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/new-orleans-man-guilty-cares-act-fraud-money-laundering-and-false-tax-filing",
+"title": "New Orleans Man Guilty of Cares Act Fraud, Money Laundering and False Tax Filing",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-01-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.491416+00:00",
+"day": "2025-01-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ednc/pr/nashville-man-sentenced-four-years-covid-fraud",
+"title": "Nashville Man Sentenced to Four Years for COVID Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-01-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.417475+00:00",
+"day": "2025-01-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/lawrence-man-pleads-guilty-covid-relief-fraud-and-social-security-fraud",
+"title": "Lawrence Man Pleads Guilty to COVID Relief Fraud and Social Security Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-01-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.376461+00:00",
+"day": "2025-01-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndin/pr/former-gary-mayor-sentenced-wire-fraud",
+"title": "Former Gary Mayor Sentenced for Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-01-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.376494+00:00",
+"day": "2025-01-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/mansfield-woman-sentenced-7-years-prison-85-million-ppp-fraud",
+"title": "Mansfield Woman Sentenced to 7 Years in Prison for $8.5 Million PPP Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-01-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.417527+00:00",
+"day": "2025-01-16",
+"bf": 1
+}
+]

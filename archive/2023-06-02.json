@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-md/pr/maryland-man-sentenced-over-five-years-federal-prison-covid-19-fraud-and-aggravated",
+"title": "Maryland Man Sentenced to Over Five Years in Federal Prison for COVID-19 Fraud and Aggravated Identity Theft Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.482789+00:00",
+"day": "2023-06-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdia/pr/keswick-man-sentenced-prison-failing-pay-payroll-taxes-making-false-statements-ppp",
+"title": "Keswick Man Sentenced to Prison for Failing to Pay Payroll Taxes, Making False Statements on PPP Loan Applications",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.581974+00:00",
+"day": "2023-06-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/us-attorney-will-thompson-issues-statement-regarding-west-virginia-state-police",
+"title": "U.S. Attorney Will Thompson Issues Statement Regarding West Virginia State Police Sergeant Fatally Shot in the Line of Duty",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2023-06-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.582086+00:00",
+"day": "2023-06-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdok/pr/former-correctional-officer-state-prison-sentenced-serve-13-months-federal-prison",
+"title": "Former Correctional Officer at State Prison Sentenced to Serve 13 Months in Federal Prison for Accepting Bribes to Smuggle Contraband",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.482750+00:00",
+"day": "2023-06-02",
+"bf": 1
+}
+]

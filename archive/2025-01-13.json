@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-me/pr/kennebunk-woman-pleads-guilty-fraudulently-obtaining-ppp-funds-during-pandemic",
+"title": "Kennebunk Woman Pleads Guilty to Fraudulently Obtaining PPP Funds During Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-01-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.449178+00:00",
+"day": "2025-01-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-atlantic-city-housing-authority-coordinator-admits-fraud-connection-covid-19",
+"title": "Former Atlantic City Housing Authority Coordinator Admits To Fraud In Connection With Covid-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2025-01-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.449075+00:00",
+"day": "2025-01-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/pennsylvania-man-sentenced-fraudulently-obtaining-unemployment-and-covid-19-benefits",
+"title": "Pennsylvania Man Sentenced for Fraudulently Obtaining Unemployment and COVID-19 Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-01-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.449129+00:00",
+"day": "2025-01-13",
+"bf": 1
+}
+]

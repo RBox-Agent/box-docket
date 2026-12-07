@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-florida-residents-sentenced-prison-covid-19-relief-fraud",
+"title": "Two Florida Residents Sentenced to Prison for COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-02-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.422102+00:00",
+"day": "2022-02-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/georgia-florida-attorneys-indicted-covid-19-fraud-scheme",
+"title": "Georgia, Florida attorneys indicted for COVID-19 fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-02-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.422056+00:00",
+"day": "2022-02-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/corrupt-puerto-rico-police-officer-sentenced-30-years-prison",
+"title": "Corrupt Puerto Rico Police Officer Sentenced To 30 Years In Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-02-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.465021+00:00",
+"day": "2022-02-03",
+"bf": 1
+}
+]

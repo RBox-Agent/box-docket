@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/northridge-man-arrested-charges-business-partner-and-he-fraudulently-obtained-nearly-2",
+"title": "Northridge Man Arrested on Charges that Business Partner and He Fraudulently Obtained Nearly $2 Million in COVID-Relief PPP Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-10-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.584576+00:00",
+"day": "2020-10-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/former-scott-county-sheriff-s-deputy-sentenced-prison-embezzlement-and-wire-fraud",
+"title": "Former Scott County Sheriff’s Deputy Sentenced to Prison on Embezzlement and Wire Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-10-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.472740+00:00",
+"day": "2020-10-29",
+"bf": 1
+}
+]

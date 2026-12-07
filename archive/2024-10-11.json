@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-sues-south-bend-indiana-discriminating-against-black-and-female-police",
+"title": "Justice Department Sues South Bend, Indiana, for Discriminating Against Black and Female Police Officer Applicants",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2024-10-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.402215+00:00",
+"day": "2024-10-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/former-correctional-officer-sentenced-smuggling-mobile-phones-federal-detention-0",
+"title": "Former Correctional Officer Sentenced for Smuggling Mobile Phones into Federal Detention Center",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-10-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.347880+00:00",
+"day": "2024-10-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/owner-tax-preparation-company-sentenced-more-four-years-prison-bank-fraud-and-21-million",
+"title": "Owner of Tax Preparation Company Sentenced to More Than Four Years in Prison for Bank Fraud and $2.1 Million COVID Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-10-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.347842+00:00",
+"day": "2024-10-11",
+"bf": 1
+}
+]

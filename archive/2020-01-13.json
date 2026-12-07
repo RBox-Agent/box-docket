@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-supervisory-corrections-officer-convicted-unlawful-force-repeatedly-tasing-restrained",
+"title": "Former Supervisory Corrections Officer Convicted of Unlawful Force for Repeatedly Tasing Restrained Detainee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-01-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.350962+00:00",
+"day": "2020-01-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/appeals-court-upholds-former-congresswoman-corrine-brown-s-convictions",
+"title": "Appeals Court Upholds Former Congresswoman Corrine Brown’s Convictions",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-01-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.373929+00:00",
+"day": "2020-01-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdtn/pr/former-cheatham-county-supervisory-corrections-officer-convicted-using-unlawful-force",
+"title": "Former Cheatham County Supervisory Corrections Officer Convicted of Using Unlawful Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-01-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.373845+00:00",
+"day": "2020-01-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-paterson-municipal-utilities-authority-commissioner-sentenced-35-months-prison",
+"title": "Former Paterson Municipal Utilities Authority Commissioner Sentenced To 35 Months In Prison For Schemes With Vendors To Steal Funds And Accept Kickbacks",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-01-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.374020+00:00",
+"day": "2020-01-13",
+"bf": 1
+}
+]

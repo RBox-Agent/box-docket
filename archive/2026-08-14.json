@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/stamford-mayor-indicted-diverting-more-300000-community-and-estate-funds",
+"title": "Stamford Mayor indicted for diverting more than $300,000 in community and estate funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-08-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.575606+00:00",
+"day": "2026-08-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nm/pr/former-new-mexico-state-representative-and-business-owner-convicted-federal-bribery",
+"title": "Former New Mexico State Representative and Business Owner Convicted in Federal Bribery, Fraud and Money Laundering Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-08-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.575545+00:00",
+"day": "2026-08-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdky/pr/louisville-woman-pleads-guilty-federal-charges-cares-act-fraud",
+"title": "Louisville Woman Pleads Guilty to Federal Charges for CARES Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-08-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.575500+00:00",
+"day": "2026-08-14",
+"bf": 1
+}
+]

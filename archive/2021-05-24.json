@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-reaches-settlement-new-hampshire-school-district-protect-english-learner",
+"title": "Justice Department Reaches Settlement with New Hampshire School District to Protect English Learner Students",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2021-05-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.366411+00:00",
+"day": "2021-05-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtn/pr/chattanooga-man-charged-defrauding-investor-covid-19-related-ppe-scheme",
+"title": "Chattanooga Man Charged with Defrauding Investor in Covid-19-Related PPE Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-05-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.426167+00:00",
+"day": "2021-05-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdpa/pr/former-erie-city-council-president-sentenced-defrauding-non-profit-she-founded-cover",
+"title": "Former Erie City Council President Sentenced for Defrauding the Non-Profit She Founded to Cover Her Gambling and Personal Expenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-05-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.366506+00:00",
+"day": "2021-05-24",
+"bf": 1
+}
+]

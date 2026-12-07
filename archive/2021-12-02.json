@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edpa/pr/chester-county-man-sentenced-1-years-prison-stealing-pandemic-unemployment-assistance",
+"title": "Chester County Man Sentenced to 1 ½ Years in Prison for Stealing Pandemic Unemployment Assistance Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-12-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.396350+00:00",
+"day": "2021-12-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/mayor-cata-o-pleads-guilty-accepting-bribes-exchange-millions-municipal-contracts-and",
+"title": "Mayor of Cataño Pleads Guilty to Accepting Bribes in Exchange for Millions in Municipal Contracts and Contractor Arrested for Paying Bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-12-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.571618+00:00",
+"day": "2021-12-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/three-south-florida-men-sentenced-conspiring-launder-fraudulently-obtained-covid-19",
+"title": "Three South Florida Men Sentenced for Conspiring to Launder Fraudulently Obtained Covid-19 Relief Money and Proceeds from Business Email Compromise Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-12-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.396441+00:00",
+"day": "2021-12-02",
+"bf": 1
+}
+]

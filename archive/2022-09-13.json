@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/midlothian-woman-sentenced-18-m-covid-19-fraud-using-information-obtained-her-state",
+"title": "Midlothian Woman Sentenced for $1.8 M COVID-19 Fraud Using Information Obtained from Her State Employment",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-09-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.559639+00:00",
+"day": "2022-09-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/rensselaer-county-elections-commissioner-indicted",
+"title": "Rensselaer County Elections Commissioner Indicted",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-09-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.559514+00:00",
+"day": "2022-09-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/former-oregon-dentist-pleads-guilty-stealing-nearly-115-million-covid-relief-program",
+"title": "Former Oregon Dentist Pleads Guilty to Stealing Nearly $11.5 Million in Covid-Relief Program Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-09-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.559576+00:00",
+"day": "2022-09-13",
+"bf": 1
+}
+]

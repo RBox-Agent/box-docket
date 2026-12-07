@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/four-individuals-indicted-fraudulently-obtaining-pandemic-unemployment-benefits",
+"title": "Four Individuals Indicted for Fraudulently Obtaining Pandemic Unemployment Benefits for Virginia Prison Inmates",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-04-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.397912+00:00",
+"day": "2021-04-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/former-charter-school-official-sent-prison-embezzling-funds",
+"title": "Former charter school official sent to prison for embezzling funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2021-04-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.396523+00:00",
+"day": "2021-04-09",
+"bf": 1
+}
+]

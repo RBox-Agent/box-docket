@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/chief-staff-former-fall-river-mayor-enters-guilty-plea",
+"title": "Chief of Staff to Former Fall River Mayor Enters Guilty Plea",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-12-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.381965+00:00",
+"day": "2020-12-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/atlanta-man-pleads-guilty-misrepresenting-covid-19-test-his-employer",
+"title": "Atlanta man pleads guilty for misrepresenting a COVID-19 test to his employer",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-12-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.381921+00:00",
+"day": "2020-12-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/sussex-county-man-charged-fraudulently-obtaining-56-million-loan-meant-help-small",
+"title": "Sussex County Man Charged with Fraudulently Obtaining $5.6 Million Loan Meant to Help Small Businesses During COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-12-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.382047+00:00",
+"day": "2020-12-14",
+"bf": 1
+}
+]

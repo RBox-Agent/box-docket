@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/viva-grocery-store-owner-and-former-sacramento-city-councilmember-sentenced-his-role",
+"title": "Viva Grocery Store owner and former Sacramento City Councilmember sentenced for his role in multiple fraudulent schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.370887+00:00",
+"day": "2026-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndal/pr/alabama-state-representative-arrested-fraud-charges",
+"title": "Alabama State Representative Arrested on Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2026-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.370929+00:00",
+"day": "2026-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/former-jackson-county-elected-official-and-attorney-indicted-fraud-bribery",
+"title": "Former Jackson County Elected Official and Attorney Indicted for Fraud, Bribery",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.370819+00:00",
+"day": "2026-11-19",
+"bf": 1
+}
+]

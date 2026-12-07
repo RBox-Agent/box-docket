@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/former-commissioner-virgin-islands-department-sports-parks-and-recreation-sentenced-bribery",
+"title": "Former Commissioner of Virgin Islands Department of Sports, Parks, and Recreation Sentenced for Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.501363+00:00",
+"day": "2026-01-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/laplace-woman-guilty-cares-act-fraud",
+"title": "Laplace Woman Guilty Of Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-01-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.402113+00:00",
+"day": "2026-01-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/former-baltimore-city-council-candidate-sentenced-bank-fraud-and-false-statements",
+"title": "Former Baltimore City Council Candidate Sentenced for Bank Fraud and False Statements in Connection With $1.7 Million Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-01-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.501440+00:00",
+"day": "2026-01-23",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/savanna-police-officer-sentenced-40-years-after-first-guilty-verdict-obtained-under-2022",
+"title": "Savanna Police Officer Sentenced to 40 Years After First Guilty Verdict Obtained Under 2022 Reauthorization of the Violence Against Women Act Enhanced Penalties",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-03-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.503909+00:00",
+"day": "2025-03-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ednc/pr/clayton-man-pleads-guilty-covid-19-assistance-fraud-aggravated-identity-theft-and",
+"title": "Clayton Man Pleads Guilty to COVID-19 Assistance Fraud, Aggravated Identity Theft, and Illegal Firearm",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-03-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.538233+00:00",
+"day": "2025-03-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/jacksonville-woman-sentenced-federal-prison-credit-scheme-and-covid-relief-fraud",
+"title": "Jacksonville Woman Sentenced To Federal Prison For Credit Scheme And COVID Relief Fraud Involving The Paycheck Protection Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-03-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.538297+00:00",
+"day": "2025-03-11",
+"bf": 1
+}
+]

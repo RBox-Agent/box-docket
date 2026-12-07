@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-georgia-supervisory-correctional-officer-pleads-guilty-civil-rights-offenses",
+"title": "Former Georgia Supervisory Correctional Officer Pleads Guilty to Civil Rights Offenses for Assaulting Inmates",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.479698+00:00",
+"day": "2021-05-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/metropolitan-police-department-employee-sentenced-accepting-more-40000-cash-bribes",
+"title": "Metropolitan Police Department Employee Sentenced for Accepting More than $40,000 in Cash Bribes in Exchange for Personal Identifying Information of Traffic Crash Victims",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-05-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.479632+00:00",
+"day": "2021-05-19",
+"bf": 1
+}
+]

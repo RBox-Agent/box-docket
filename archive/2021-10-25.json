@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/ventura-county-man-who-headed-tribal-police-agency-pleads-guilty-pocketing-300000",
+"title": "Ventura County Man Who Headed Tribal Police Agency Pleads Guilty to Pocketing $300,000 Generated from Sale of Fake Badges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-10-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.565563+00:00",
+"day": "2021-10-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdtn/pr/tennessee-state-senator-brian-kelsey-and-nashville-social-club-owner-indicted-campaign",
+"title": "Tennessee State Senator Brian Kelsey And Nashville Social Club Owner Indicted In Campaign Finance Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2021-10-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.474575+00:00",
+"day": "2021-10-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/former-tribal-police-chief-admits-stealing-more-300000-local-tribe-selling-fake-badges",
+"title": "Former Tribal Police Chief Admits to Stealing More than $300,000 from Local Tribe by Selling Fake Badges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2021-10-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.565499+00:00",
+"day": "2021-10-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/manhattan-man-pleads-guilty-69-million-scheme-defraud-loan-program-intended-help-small",
+"title": "Manhattan Man Pleads Guilty To $6.9 Million Scheme To Defraud Loan Program Intended To Help Small Businesses During COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-10-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.386530+00:00",
+"day": "2021-10-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/tennessee-state-senator-and-nashville-social-club-owner-indicted-alleged-campaign",
+"title": "Tennessee State Senator and Nashville Social Club Owner Indicted for Alleged Campaign Finance Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2021-10-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.386449+00:00",
+"day": "2021-10-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/former-naturopath-convicted-trafficking-misbranded-drugs-he-claimed-could-treat-and",
+"title": "Former Naturopath convicted of trafficking in misbranded drugs he claimed could treat and prevent COVID",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-10-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.386593+00:00",
+"day": "2021-10-25",
+"bf": 1
+}
+]

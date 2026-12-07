@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/los-angeles-county-sheriffs-deputy-found-guilty-federal-civil-rights-violation-using",
+"title": "Los Angeles County Sheriff’s Deputy Found Guilty of Federal Civil Rights Violation for Using Excessive Force Against Woman",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-02-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.453728+00:00",
+"day": "2025-02-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/slovakian-man-sentenced-738000-pandemic-loan-fraud",
+"title": "Slovakian Man Sentenced for $738,000 Pandemic Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-02-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.453675+00:00",
+"day": "2025-02-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ne/pr/former-sarpy-county-employee-sentenced-obtaining-information-protected-computer",
+"title": "Former Sarpy County Employee Sentenced for Obtaining Information from a Protected Computer",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-02-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.570226+00:00",
+"day": "2025-02-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/former-reno-police-officer-indicted-civil-rights-violations",
+"title": "Former Reno Police Officer Indicted For Civil Rights Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2025-02-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.453778+00:00",
+"day": "2025-02-06",
+"bf": 1
+}
+]

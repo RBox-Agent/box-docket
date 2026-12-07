@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/district-man-pleads-guilty-schemes-defraud-small-business-pandemic-relief-programs-and",
+"title": "District Man Pleads Guilty in Schemes to Defraud Small Business Pandemic Relief Programs and the Archdiocese of Washington",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.350414+00:00",
+"day": "2022-03-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/final-four-defendants-including-former-correctional-officer-plead-guilty-federal",
+"title": "Final Four Defendants, Including Former Correctional Officer, Plead Guilty to Federal Racketeering Conspiracy Charge in Connection With a Prison Corruption Scheme at Jessup Correctional Institution",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-03-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.350510+00:00",
+"day": "2022-03-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ri/pr/woman-previously-convicted-fraud-scheme-admits-defrauding-federal-housing-administration",
+"title": "Woman Previously Convicted in Fraud Scheme Admits to Defrauding the Federal Housing Administration, Business and Unemployment COVID Relief Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.350557+00:00",
+"day": "2022-03-02",
+"bf": 1
+}
+]

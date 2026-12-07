@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/texas-entrepreneur-charged-spending-covid-relief-funds-improper-expenses-including",
+"title": "Texas Entrepreneur Charged with Spending COVID Relief Funds on Improper Expenses Including Lamborghini and Strip Club",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.540685+00:00",
+"day": "2020-08-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/former-correctional-officer-charged-smuggling-cellphones-dauphin-county-prison",
+"title": "Former Correctional Officer Charged With Smuggling Cellphones Into Dauphin County Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.540511+00:00",
+"day": "2020-08-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/houston-entrepreneur-charged-spending-covid-relief-funds-improper-expenses-including",
+"title": "Houston entrepreneur charged with spending COVID relief funds on improper expenses including Lamborghini and strip club",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.540600+00:00",
+"day": "2020-08-04",
+"bf": 1
+}
+]

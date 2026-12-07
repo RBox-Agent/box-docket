@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/former-state-employee-sentenced-over-5-years-prison-2m-scheme-defraud-office-aids",
+"title": "Former State Employee Sentenced to over 5 Years in Prison for $2M Scheme to Defraud the Office of AIDS",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.555435+00:00",
+"day": "2022-03-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-hamtramck-police-officer-charged-bribery",
+"title": "FORMER HAMTRAMCK POLICE OFFICER CHARGED WITH BRIBERY",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-03-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.555481+00:00",
+"day": "2022-03-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/la-joya-trustee-convicted-extortion",
+"title": "La Joya trustee convicted of extortion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2022-03-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.342881+00:00",
+"day": "2022-03-03",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/missouri-man-found-guilty-pandemic-fraud-witness-tampering-clean-air-act-violations",
+"title": "Missouri Man Found Guilty of Pandemic Fraud, Witness Tampering, Clean Air Act Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-08-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.390932+00:00",
+"day": "2024-08-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/ocala-man-charged-seamans-manslaughter-and-paycheck-protection-program-fraud",
+"title": "Ocala Man Charged with Seaman’s Manslaughter and Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-08-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.478667+00:00",
+"day": "2024-08-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwi/pr/madison-man-sentenced-28-months-stealing-paycheck-protection-program-funds",
+"title": "Madison Man Sentenced to 28 Months for Stealing Paycheck Protection Program Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-08-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.390877+00:00",
+"day": "2024-08-30",
+"bf": 1
+}
+]

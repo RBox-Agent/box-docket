@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/missouri-woman-admits-fraudulently-applying-168000-pandemic-loan",
+"title": "Missouri Woman Admits Fraudulently Applying for $168,000 Pandemic Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-07-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.418083+00:00",
+"day": "2023-07-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nm/pr/former-ohkay-owingeh-police-department-officer-charged-obstruction-justice",
+"title": "Former Ohkay Owingeh Police Department Officer Charged with Obstruction of Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-07-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.418001+00:00",
+"day": "2023-07-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwi/pr/minocqua-man-who-tried-conceal-replica-dukes-hazard-car-bankruptcy-trustee-convicted",
+"title": "Minocqua Man Who Tried to Conceal Replica &quot;Dukes of Hazard&quot; Car from Bankruptcy Trustee Convicted of Bankruptcy Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2023-07-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.417939+00:00",
+"day": "2023-07-06",
+"bf": 1
+}
+]

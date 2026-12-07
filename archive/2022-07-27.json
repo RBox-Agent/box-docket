@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-minneapolis-police-officers-tou-thao-and-j-alexander-kueng-sentenced-prison-depriving",
+"title": "Former Minneapolis Police Officers Tou Thao and J. Alexander Kueng Sentenced to Prison for Depriving George Floyd of His Constitutional Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-07-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.362246+00:00",
+"day": "2022-07-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/florida-man-sentenced-24-months-imprisonment-covid-19-related-fraud-and-identity-theft",
+"title": "Florida Man Sentenced To 24 Months’ Imprisonment For Covid-19 Related Fraud And Identity Theft Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-07-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.583114+00:00",
+"day": "2022-07-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nh/pr/north-carolina-woman-pleads-guilty-selling-unapproved-covid-19-remedies",
+"title": "North Carolina Woman Pleads Guilty to Selling Unapproved Covid-19 Remedies",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-07-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.362169+00:00",
+"day": "2022-07-27",
+"bf": 1
+}
+]

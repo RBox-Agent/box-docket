@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-az/pr/four-charged-covid-19-fraud",
+"title": "Four Charged with Covid-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.494878+00:00",
+"day": "2020-12-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-az/pr/scottsdale-man-charged-covid-19-fraud",
+"title": "Scottsdale Man Charged with Covid-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.494919+00:00",
+"day": "2020-12-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/former-california-unemployment-office-worker-charged-scheme-steal-hundreds-thousands",
+"title": "Former California Unemployment Office Worker Charged in Scheme to Steal Hundreds of Thousands of Dollars in Pandemic Unemployment Aid",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.362066+00:00",
+"day": "2020-12-17",
+"bf": 1
+}
+]

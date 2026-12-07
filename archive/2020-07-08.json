@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-announces-findings-investigation-narcotics-bureau-springfield",
+"title": "Justice Department Announces Findings of Investigation into Narcotics Bureau of Springfield, Massachusetts Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2020-07-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.569094+00:00",
+"day": "2020-07-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ut/pr/two-utahns-charged-covid-relief-fraud-after-failing-disclose-applicant-was-under-federal",
+"title": "Two Utahns Charged With Covid-Relief Fraud After Failing To Disclose Applicant Was Under Federal Indictment",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-07-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.431517+00:00",
+"day": "2020-07-08",
+"bf": 1
+}
+]

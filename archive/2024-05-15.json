@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-mississippi-officer-pleads-guilty-using-excessive-force",
+"title": "Former Mississippi Officer Pleads Guilty to Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-05-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.350216+00:00",
+"day": "2024-05-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/bakersfield-man-sentenced-stealing-over-160000-covid-19-relief-money",
+"title": "Bakersfield Man Sentenced for Stealing over $160,000 in COVID-19 Relief Money",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-05-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.350294+00:00",
+"day": "2024-05-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/former-chester-housing-authority-director-public-housing-his-chief-assistant-and",
+"title": "Former Chester Housing Authority Director of Public Housing, His Chief Assistant, and Contractor Sentenced for Bribery and Fraud Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-05-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.350172+00:00",
+"day": "2024-05-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/former-deputy-sheriff-and-dea-task-force-officer-pleads-guilty-conspiring-distribute",
+"title": "Former Deputy Sheriff And DEA Task Force Officer Pleads Guilty To Conspiring To Distribute Narcotics, Defrauding The United States, And Tax Evasion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-05-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.350101+00:00",
+"day": "2024-05-15",
+"bf": 1
+}
+]

@@ -1,0 +1,98 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-tennessee-supervisory-corrections-officer-pleads-guilty-civil-rights-violations",
+"title": "Former Tennessee Supervisory Corrections Officer Pleads Guilty to Civil Rights Violations for Assaulting Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.367853+00:00",
+"day": "2022-04-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-az/pr/gilbert-man-sentenced-prison-ppp-fraud",
+"title": "Gilbert Man Sentenced to Prison for PPP Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.367890+00:00",
+"day": "2022-04-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/dc-man-pleads-guilty-attempting-steal-more-30-million-covid-19-funds",
+"title": "D.C. Man Pleads Guilty to Attempting to Steal More than $31 Million in COVID-19 Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.559193+00:00",
+"day": "2022-04-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/former-village-brewster-police-department-officer-pleads-guilty-bribery-scheme",
+"title": "Former Village of Brewster Police Department Officer Pleads Guilty to Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.523774+00:00",
+"day": "2022-04-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdtn/pr/former-trousdale-turner-supervisory-corrections-officer-pleads-guilty-civil-rights",
+"title": "Former Trousdale Turner Supervisory Corrections Officer Pleads Guilty To Civil Rights Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.523912+00:00",
+"day": "2022-04-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/federal-jury-convicts-illinois-man-connection-killing-special-deputy-us-marshal-jacob",
+"title": "Federal Jury Convicts Illinois Man in Connection With the Killing of Special Deputy U.S. Marshal Jacob Keltner",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2022-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.368001+00:00",
+"day": "2022-04-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/former-dallas-police-officer-sentenced-30-months-lying-about-conversations-ok-corral",
+"title": "Former Dallas Police Officer Sentenced to 30 Months for Lying About Conversations With Ok Corral Owner",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.559279+00:00",
+"day": "2022-04-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/mayor-guayama-pleads-guilty-accepting-bribes-exchange-executing-municipal-contracts-and",
+"title": "Mayor of Guayama Pleads Guilty to Accepting Bribes in Exchange for Executing Municipal Contracts and Approving Invoice Payments",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.523834+00:00",
+"day": "2022-04-08",
+"bf": 1
+}
+]

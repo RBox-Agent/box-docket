@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/dudley-man-arrested-theft-and-misuse-covid-19-pandemic-assistance",
+"title": "Dudley Man Arrested for Theft and Misuse of COVID-19 Pandemic Assistance",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-05-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.360963+00:00",
+"day": "2021-05-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/six-charged-fraudulently-seeking-obtain-9-million-covid-relief-funding",
+"title": "Six Charged with Fraudulently Seeking to Obtain $9 Million in COVID-Relief Funding",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-05-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.382875+00:00",
+"day": "2021-05-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/texan-sentenced-cares-act-unemployment-fraud-scheme",
+"title": "Texan sentenced in CARES Act unemployment fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.360903+00:00",
+"day": "2021-05-04",
+"bf": 1
+}
+]

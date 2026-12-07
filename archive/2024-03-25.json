@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-seeks-court-order-stop-california-department-corrections-requiring",
+"title": "Justice Department Seeks Court Order to Stop California Department of Corrections from Requiring Correctional Officers to Violate Religious Beliefs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-03-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.344197+00:00",
+"day": "2024-03-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/us-justice-department-seeks-court-order-stop-cdcr-requiring-correctional-officers",
+"title": "The U.S. Justice Department Seeks Court Order to Stop CDCR from Requiring Correctional Officers to Violate Religious Beliefs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-03-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.375346+00:00",
+"day": "2024-03-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ut/pr/utah-county-businessman-accused-scamming-18m-covid-19-relief-funds-arrested-and-charged",
+"title": "Utah County Businessman Accused of Scamming $1.8M in COVID-19 Relief Funds is Arrested and Charged Federally",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-03-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.375438+00:00",
+"day": "2024-03-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/rochester-woman-pleads-guilty-defrauding-irs-and-nys-tax-department-during-covid",
+"title": "Rochester woman pleads guilty to defrauding the IRS and NYS Tax Department during COVID",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.375495+00:00",
+"day": "2024-03-25",
+"bf": 1
+}
+]

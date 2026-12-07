@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/former-missouri-state-representative-pleads-guilty-using-campaign-funds-his-own",
+"title": "Former Missouri State Representative pleads guilty to using campaign funds for his own personal use and expenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2020-11-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.407804+00:00",
+"day": "2020-11-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/grand-jury-indicts-former-ferguson-police-officer-accused-assaulting-suspect",
+"title": "Grand jury indicts former Ferguson police officer accused of assaulting suspect",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-11-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.506955+00:00",
+"day": "2020-11-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mn/pr/former-minneapolis-police-officer-charged-illegally-acquiring-controlled-substances",
+"title": "Former Minneapolis Police Officer Charged With Illegally Acquiring Controlled Substances, Extortion, Violation Of Civil Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-11-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.506891+00:00",
+"day": "2020-11-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwi/pr/former-rusk-county-employee-sentenced-5-years-embezzling-over-700000",
+"title": "Former Rusk County Employee Sentenced to 5 Years for Embezzling Over $700,000",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-11-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.407849+00:00",
+"day": "2020-11-06",
+"bf": 1
+}
+]

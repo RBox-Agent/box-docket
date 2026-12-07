@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/texas-man-charged-covid-relief-fraud-false-statements-and-money-laundering",
+"title": "Texas Man Charged with COVID-Relief Fraud, False Statements and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-06-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.474208+00:00",
+"day": "2020-06-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/la-county-public-official-sentenced-one-year-federal-prison-accepting-bribes-and",
+"title": "L.A. County Public Official Sentenced to One Year in Federal Prison for Accepting Bribes and Cheating on Income Tax Returns",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-06-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.585018+00:00",
+"day": "2020-06-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/los-angeles-city-councilman-jose-huizar-arrested-federal-rico-charge-alleges-he-agreed",
+"title": "Los Angeles City Councilman Jose Huizar Arrested on Federal RICO Charge that Alleges He Agreed to Accept At Least $1.5 Million in Illicit Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-06-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.474143+00:00",
+"day": "2020-06-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtx/pr/collin-county-man-charged-covid-relief-fraud-false-statements-and-money-laundering",
+"title": "Collin County Man Charged with Covid-Relief Fraud, False Statements and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-06-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.585101+00:00",
+"day": "2020-06-23",
+"bf": 1
+}
+]

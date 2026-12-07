@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edwa/pr/mead-man-sentenced-nearly-4-years-federal-prison-stealing-over-750000-covid-relief",
+"title": "Mead Man Sentenced to Nearly 4 Years in Federal Prison for Stealing over $750,000 From COVID Relief Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-11-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.584840+00:00",
+"day": "2024-11-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/boston-man-sentenced-prison-fraudulently-obtaining-nearly-50000-covid-relief-funds",
+"title": "Boston Man Sentenced to Prison for Fraudulently Obtaining Nearly $50,000 in COVID-Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-11-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.584942+00:00",
+"day": "2024-11-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/man-pleads-guilty-fraudulently-obtaining-over-1-million-covid-19-relief-and",
+"title": "Man Pleads Guilty to Fraudulently Obtaining Over $1 Million in COVID-19 Relief and Unemployment Compensation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-11-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.584777+00:00",
+"day": "2024-11-18",
+"bf": 1
+}
+]

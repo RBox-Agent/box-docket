@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/stoneham-woman-pleads-guilty-identity-theft-and-unemployment-fraud-related-covid-19",
+"title": "Stoneham Woman Pleads Guilty to Identity Theft and Unemployment Fraud Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-08-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.477171+00:00",
+"day": "2021-08-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mt/pr/two-montana-men-charged-1-million-covid-19-relief-fraud-scheme",
+"title": "Two Montana men charged with $1 million COVID-19 relief fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-08-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.390032+00:00",
+"day": "2021-08-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/stonecrest-man-sentenced-jail-defrauding-usda-covid-19-relief-program",
+"title": "Stonecrest man sentenced to jail for defrauding the USDA COVID-19 relief program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-08-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.477111+00:00",
+"day": "2021-08-03",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-public-official-pleads-guilty-conspiracy-commit-wire-and-honest-services-fraud",
+"title": "Former Public Official Pleads Guilty to Conspiracy to Commit Wire and Honest Services Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.415671+00:00",
+"day": "2024-06-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edok/pr/former-sheriffs-deputy-pleads-guilty-falsifying-records-obstruct-federal-investigation",
+"title": "Former Sheriff&#039;s Deputy Pleads Guilty To Falsifying Records To Obstruct A Federal Investigation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.591840+00:00",
+"day": "2024-06-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/former-director-new-york-city-mayors-office-arrested-participating-bank-fraud-scheme",
+"title": "Former Director At New York City Mayor’s Office Arrested For Participating In Bank Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-06-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.591749+00:00",
+"day": "2024-06-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/pair-arrested-extensive-cares-act-fraud-conspiracy",
+"title": "Pair arrested for extensive CARES Act fraud conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-06-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.591798+00:00",
+"day": "2024-06-06",
+"bf": 1
+}
+]

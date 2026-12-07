@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/man-charged-19-million-covid-relief-fraud",
+"title": "Man Charged with $1.9 Million COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.486618+00:00",
+"day": "2021-01-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/six-charged-connection-3-million-paycheck-protection-program-fraud-scheme",
+"title": "Six Charged in Connection with a $3 Million Paycheck Protection Program Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.488333+00:00",
+"day": "2021-01-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/man-pleads-guilty-25-million-coronavirus-fraud",
+"title": "Man Pleads Guilty to $2.5 Million Coronavirus Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.488242+00:00",
+"day": "2021-01-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/six-charged-connection-27-million-paycheck-protection-program-fraud-scheme",
+"title": "Six charged in connection with a $2.7 million Paycheck Protection Program fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.488406+00:00",
+"day": "2021-01-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-atlantic-city-mayor-sentenced-one-month-prison-11-months-home-confinement",
+"title": "Former Atlantic City Mayor Sentenced to One Month in Prison, 11 Months of Home Confinement, for Defrauding Contributors to Youth Basketball Team",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.505752+00:00",
+"day": "2021-01-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/tennessee-man-who-shot-charleston-police-officer-sentenced-210-months-federal-prison",
+"title": "Tennessee Man Who Shot Charleston Police Officer Sentenced to 210 Months in Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-01-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.488446+00:00",
+"day": "2021-01-28",
+"bf": 1
+}
+]

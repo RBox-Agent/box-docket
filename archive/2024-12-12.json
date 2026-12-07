@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-finds-civil-rights-violations-mount-vernon-new-york-police-department",
+"title": "Justice Department Finds Civil Rights Violations by the Mount Vernon, New York, Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-12-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.431640+00:00",
+"day": "2024-12-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-secures-agreement-protect-students-washington-state-school-district",
+"title": "Justice Department Secures Agreement to Protect Students in Washington State School District from Harassment based on Sex, Race and National Origin",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2024-12-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.401519+00:00",
+"day": "2024-12-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/michigan-businessman-convicted-ppp-loan-fraud",
+"title": "Michigan Businessman Convicted of PPP Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-12-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.401396+00:00",
+"day": "2024-12-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edky/pr/former-kentucky-police-officer-sentenced-civil-rights-violations",
+"title": "Former Kentucky Police Officer Sentenced for Civil Rights Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-12-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.431682+00:00",
+"day": "2024-12-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-hi/pr/kapaa-woman-indicted-scheme-defraud-coronavirus-rental-and-utility-assistance-program",
+"title": "Kapaa Woman Indicted for Scheme to Defraud Coronavirus Rental and Utility Assistance Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-12-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.401638+00:00",
+"day": "2024-12-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/us-attorney-announces-findings-civil-rights-violations-mount-vernon-police-department",
+"title": "U.S. Attorney Announces Findings Of Civil Rights Violations By The Mount Vernon Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-12-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.431763+00:00",
+"day": "2024-12-12",
+"bf": 1
+}
+]

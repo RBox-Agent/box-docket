@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/los-angeles-county-sheriffs-deputy-charged-federal-civil-rights-violation-violent",
+"title": "Los Angeles County Sheriff’s Deputy Charged with Federal Civil Rights Violation for Violent Altercation with Woman",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-09-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.495637+00:00",
+"day": "2024-09-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/boston-woman-pleads-guilty-fraudulently-obtaining-covid-relief-funds",
+"title": "Boston Woman Pleads Guilty to Fraudulently Obtaining COVID-Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.505531+00:00",
+"day": "2024-09-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdal/pr/dothan-woman-sentenced-more-five-years-federal-prison-her-role-covid-19-era",
+"title": "Dothan Woman Sentenced to More Than Five Years in Federal Prison for Her Role in a COVID-19 Era Unemployment Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.480998+00:00",
+"day": "2024-09-04",
+"bf": 1
+}
+]

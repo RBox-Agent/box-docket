@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/foreign-operators-and-technical-superintendent-mv-dali-indicted-roles-key-bridge-crash",
+"title": "Foreign Operators and Technical Superintendent of M/V Dali Indicted for Roles in Key Bridge Crash",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-05-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.534782+00:00",
+"day": "2026-05-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-hi/pr/kapaa-woman-sentenced-40-months-prison-and-ordered-pay-over-126-thousand-dollars-scheme",
+"title": "Kapaa Woman Sentenced to 40 Months in Prison and Ordered to Pay Over 126 Thousand Dollars for Scheme to Defraud COVID-19 Pandemic Rental and Utility Assistance Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-05-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.430955+00:00",
+"day": "2026-05-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-department-labor-employee-pleads-guilty-fraudulently-obtaining-over-40000",
+"title": "Former Department of Labor Employee Pleads Guilty to Fraudulently Obtaining Over $40,000 in Pandemic Unemployment Assistance Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-05-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.430846+00:00",
+"day": "2026-05-12",
+"bf": 1
+}
+]

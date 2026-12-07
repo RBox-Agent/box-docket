@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-law-enforcement-officer-sentenced-bribery-and-other-offenses",
+"title": "Former Law Enforcement Officer Sentenced for Bribery and Other Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.569189+00:00",
+"day": "2022-03-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/individual-indicted-and-arrested-laundering-more-360000-unemployment-benefits-and",
+"title": "Individual Indicted and Arrested for Laundering More Than $360,000 of Unemployment Benefits and Pandemic Unemployment Assistance Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-03-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.569307+00:00",
+"day": "2022-03-11",
+"bf": 1
+}
+]

@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-judge-arrested-bribery-and-obstruction-justice",
+"title": "Former Judge Arrested for Bribery and Obstruction of Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-01-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.489525+00:00",
+"day": "2023-01-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/acton-man-pleads-guilty-using-stolen-identities-obtain-covid-relief-funds",
+"title": "Acton Man Pleads Guilty to Using Stolen Identities to Obtain COVID Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-01-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.489472+00:00",
+"day": "2023-01-05",
+"bf": 1
+}
+]

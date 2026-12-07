@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/man-charged-connection-fraudulent-covid-19-relief-loan-applications-totaling-more-339m",
+"title": "Man Charged in Connection with Fraudulent COVID-19 Relief Loan Applications Totaling More than $3.39M",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-05-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.487192+00:00",
+"day": "2025-05-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/atlanta-man-arrested-connection-more-3-million-cares-act-fraud-scheme",
+"title": "Atlanta Man Arrested in Connection with More than $3 Million CARES Act Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-05-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.487114+00:00",
+"day": "2025-05-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nh/pr/manchester-man-sentenced-defrauding-state-and-federal-taxpayers-nearly-300k-pandemic",
+"title": "Manchester Man Sentenced for Defrauding State and Federal Taxpayers of Nearly $300K in Pandemic Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-05-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.487048+00:00",
+"day": "2025-05-19",
+"bf": 1
+}
+]

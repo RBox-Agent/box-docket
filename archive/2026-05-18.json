@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/northern-virginia-duo-pleads-guilty-defrauding-pandemic-relief-programs",
+"title": "Northern Virginia duo pleads guilty to defrauding pandemic relief programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-05-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.410630+00:00",
+"day": "2026-05-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-fulton-county-sheriffs-office-sergeant-charged-excessive-use-force",
+"title": "Former Fulton County Sheriff’s Office sergeant charged with excessive use of force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-05-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.501285+00:00",
+"day": "2026-05-18",
+"bf": 1
+}
+]

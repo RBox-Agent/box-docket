@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edky/pr/former-executive-director-stanford-housing-authority-sentenced-wire-fraud-and-0",
+"title": "Former Executive Director of Stanford Housing Authority Sentenced for Wire Fraud and Federal Funding Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-07-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.419827+00:00",
+"day": "2026-07-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/third-georgia-state-representative-pleads-guilty-pandemic-unemployment-fraud",
+"title": "Third Georgia State Representative Pleads Guilty to Pandemic Unemployment Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2026-07-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.419782+00:00",
+"day": "2026-07-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/oregon-department-corrections-officer-charged-cyberstalking",
+"title": "Oregon Department of Corrections Officer Charged with Cyberstalking",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-07-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.546995+00:00",
+"day": "2026-07-30",
+"bf": 1
+}
+]

@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/former-tribal-police-officer-indicted-using-excessive-force-and-falsifying-report",
+"title": "Former Tribal Police Officer Indicted for Using Excessive Force and Falsifying a Report",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-08-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.503608+00:00",
+"day": "2026-08-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/former-missouri-pastor-convicted-all-charges-related-pandemic-auto-personal-loan-fraud",
+"title": "Former Missouri Pastor Convicted of All Charges Related to Pandemic, Auto, Personal Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-08-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.503667+00:00",
+"day": "2026-08-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/massachusetts-mayor-indicted-federal-grand-jury-pandemic-loan-fraud-and-money-laundering",
+"title": "Massachusetts Mayor Indicted by Federal Grand Jury for Pandemic Loan Fraud and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-08-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.437345+00:00",
+"day": "2026-08-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/massachusetts-state-representative-charged-pandemic-loan-fraud-and-money-laundering",
+"title": "Massachusetts State Representative Charged With Pandemic Loan Fraud and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2026-08-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.437405+00:00",
+"day": "2026-08-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/dallas-medical-clinic-pay-75-million-resolve-covid-19-testing-overbilling-allegations",
+"title": "Dallas medical clinic to pay $7.5 million to resolve COVID-19 testing overbilling allegations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-08-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.503542+00:00",
+"day": "2026-08-26",
+"bf": 1
+}
+]

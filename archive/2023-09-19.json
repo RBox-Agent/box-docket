@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/new-haven-man-sentenced-37-months-prison-ppp-loan-fraud-money-laundering-and-drug",
+"title": "New Haven Man Sentenced to 37 Months in Prison for PPP Loan Fraud, Money Laundering, and Drug Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-09-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.336039+00:00",
+"day": "2023-09-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/former-congressman-sentenced-22-months-prison-insider-trading",
+"title": "Former Congressman Sentenced To 22 Months In Prison For Insider Trading",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-09-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.378332+00:00",
+"day": "2023-09-19",
+"bf": 1
+}
+]

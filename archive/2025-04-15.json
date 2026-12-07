@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-state-trooper-pleads-guilty-conspiracy-falsify-cdl-test-scores",
+"title": "Former State Trooper Pleads Guilty to Conspiracy to Falsify CDL Test Scores",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-04-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.525495+00:00",
+"day": "2025-04-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/owner-new-jersey-businesses-admits-fraudulently-obtaining-over-32-million-paycheck",
+"title": "Owner of New Jersey Businesses Admits to Fraudulently Obtaining Over $3.2 Million from The Paycheck Protection Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-04-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.525659+00:00",
+"day": "2025-04-15",
+"bf": 1
+}
+]

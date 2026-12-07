@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/washington-tech-executive-sentenced-covid-19-relief-fraud-scheme",
+"title": "Washington Tech Executive Sentenced for Covid-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-08-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.453349+00:00",
+"day": "2021-08-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/former-norfolk-sheriff-convicted-public-corruption-charges",
+"title": "Former Norfolk Sheriff Convicted of Public Corruption Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-08-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.453444+00:00",
+"day": "2021-08-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/washington-tech-executive-sentenced-prison-covid-19-relief-fraud-scheme",
+"title": "Washington tech executive sentenced to prison for COVID-19 relief fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-08-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.453404+00:00",
+"day": "2021-08-24",
+"bf": 1
+}
+]

@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/usao-co/pr/denver-man-charged-covid-relief-loan-fraud",
+"title": "Denver Man Charged with COVID Relief Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-06-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.375087+00:00",
+"day": "2021-06-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-police-officer-charged-overtime-fraud-scheme-0",
+"title": "Former Boston Police Officer Charged in Overtime Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-06-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.375045+00:00",
+"day": "2021-06-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-police-sergeant-pleads-guilty-overtime-fraud",
+"title": "Former Boston Police Sergeant Pleads Guilty to Overtime Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-06-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.374998+00:00",
+"day": "2021-06-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/oregon-man-pleads-guilty-after-pocketing-millions-covid-relief-funds",
+"title": "Oregon Man Pleads Guilty After Pocketing Millions in Covid-Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-06-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.398866+00:00",
+"day": "2021-06-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/former-florence-county-sheriff-s-lieutenant-sentenced-just-over-year-federal-prison-after",
+"title": "Former Florence County Sheriff’s Lieutenant Sentenced to Just Over a Year in Federal Prison after Joint Investigation into Public Corruption and Illegal Gambling",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-06-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.398817+00:00",
+"day": "2021-06-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/two-former-tennessee-correctional-officers-sentenced-civil-rights-offenses",
+"title": "Two Former Tennessee Correctional Officers Sentenced for Civil Rights Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-06-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.375138+00:00",
+"day": "2021-06-17",
+"bf": 1
+}
+]

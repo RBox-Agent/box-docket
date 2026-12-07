@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-dc-government-employee-sentenced-role-bribery-schemes",
+"title": "Former D.C. Government Employee Sentenced for Role in Bribery Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.471671+00:00",
+"day": "2023-11-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/doctor-pleads-guilty-unlawful-drug-distribution-false-statement-medicare-and-paycheck",
+"title": "Doctor Pleads Guilty To Unlawful Drug Distribution, False Statement To Medicare, And Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.471624+00:00",
+"day": "2023-11-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdar/pr/hot-spring-county-sheriff-arrested-criminal-complaint-obstruction",
+"title": "Hot Spring County Sheriff Arrested on Criminal Complaint for Obstruction",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-11-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.471556+00:00",
+"day": "2023-11-06",
+"bf": 1
+}
+]

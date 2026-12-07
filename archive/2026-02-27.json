@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/indictment-returned-against-dc-jail-inmate-who-stabbed-corrections-officer-august-2025",
+"title": "Indictment Returned Against D.C. Jail Inmate Who Stabbed Corrections Officer in August 2025",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-02-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.459855+00:00",
+"day": "2026-02-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/new-rochelle-man-sentenced-following-trial-convictions-pandemic-fraud",
+"title": "New Rochelle Man Sentenced Following Trial Convictions for Pandemic Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-02-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.459763+00:00",
+"day": "2026-02-27",
+"bf": 1
+}
+]

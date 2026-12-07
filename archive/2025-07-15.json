@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/debtors-who-failed-disclose-foreign-assets-lose-bankruptcy-discharge-after-us-trustee",
+"title": "Debtors Who Failed to Disclose Foreign Assets Lose Bankruptcy Discharge After U.S. Trustee Program Investigation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "investigated",
+"pub": "2025-07-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.505004+00:00",
+"day": "2025-07-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/former-federal-correctional-officer-pleads-guilty-attempting-smuggle-contraband",
+"title": "Former Federal Correctional Officer Pleads Guilty to Attempting to Smuggle Contraband into Metropolitan Detention Center in Brooklyn",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-07-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.504902+00:00",
+"day": "2025-07-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/weymouth-man-pleads-guilty-covid-unemployment-and-loan-fraud",
+"title": "Weymouth Man Pleads Guilty to COVID Unemployment Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-07-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.424224+00:00",
+"day": "2025-07-15",
+"bf": 1
+}
+]

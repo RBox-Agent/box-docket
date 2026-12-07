@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-san-diego-police-officer-and-three-co-defendants-plead-guilty-multiple-crimes-stemming",
+"title": "Former San Diego Police Officer and Three Co-Defendants Plead Guilty to Multiple Crimes Stemming from Years-Long Operation of Illicit Massage Businesses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-04-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.589624+00:00",
+"day": "2023-04-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/new-orleans-man-charged-federal-cares-act-fraud",
+"title": "New Orleans Man Charged With Federal Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-04-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.505679+00:00",
+"day": "2023-04-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/former-san-diego-police-officer-and-others-plead-guilty-crimes-stemming-operation",
+"title": "Former San Diego Police Officer and Others Plead Guilty to Crimes Stemming from Operation of Illicit Massage Businesses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-04-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.555360+00:00",
+"day": "2023-04-04",
+"bf": 1
+}
+]

@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edny/pr/congressman-george-santos-charged-fraud-money-laundering-theft-public-funds-and-false",
+"title": "Congressman George Santos Charged with Fraud, Money Laundering, Theft of Public Funds, and False Statements",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-05-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.468965+00:00",
+"day": "2023-05-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-president-massachusetts-state-police-union-and-former-lobbyist-sentenced-prison",
+"title": "Former President of Massachusetts State Police Union and Former Lobbyist Sentenced to Prison for RICO, Fraud, Obstruction and Tax Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-05-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.348571+00:00",
+"day": "2023-05-10",
+"bf": 1
+}
+]

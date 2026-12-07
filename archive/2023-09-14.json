@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/norfolk-man-convicted-drug-firearm-and-covid-fraud-charges",
+"title": "Norfolk Man Convicted of Drug, Firearm, and COVID Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-09-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.440206+00:00",
+"day": "2023-09-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/maryland-and-virginia-men-facing-federal-charges-fraudulently-obtaining-more-550000",
+"title": "Maryland and Virginia Men Facing Federal Charges for Fraudulently Obtaining More Than $550,000 in COVID-19 Cares Act Unemployment Insurance Benefits Using the Personal Information of Identity Theft Victims",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-09-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.517711+00:00",
+"day": "2023-09-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/florida-man-admits-fraudulently-obtaining-more-15-million-unemployment-benefits-and-eidl",
+"title": "Florida Man Admits to Fraudulently Obtaining More Than $1.5 Million in Unemployment Benefits and EIDL Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-09-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.517521+00:00",
+"day": "2023-09-14",
+"bf": 1
+}
+]

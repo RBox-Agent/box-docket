@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/nasa-jpl-employee-agrees-plead-guilty-defrauding-covid-19-economic-relief-program",
+"title": "NASA-JPL Employee Agrees to Plead Guilty to Defrauding COVID-19 Economic Relief Program, Using Some Proceeds to Grow Marijuana",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-07-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.515737+00:00",
+"day": "2023-07-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/former-louisiana-resident-pleads-guilty-cares-act-fraud-and-sentenced-probation",
+"title": "Former Louisiana Resident Pleads Guilty to Cares Act Fraud and Sentenced to Probation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-07-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.420204+00:00",
+"day": "2023-07-24",
+"bf": 1
+}
+]

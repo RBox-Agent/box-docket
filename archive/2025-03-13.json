@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ednc/pr/raleigh-company-pay-more-2-million-resolve-false-claims-act-liability-related-improper",
+"title": "Raleigh Company To Pay More Than $2 Million To Resolve False Claims Act Liability Related to Improper Paycheck Protection Program Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2025-03-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.502736+00:00",
+"day": "2025-03-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/former-baltimore-city-council-candidate-convicted-bank-fraud-and-false-statements",
+"title": "Former Baltimore City Council Candidate Convicted of Bank Fraud and False Statements in Connection with Scheme to Obtain Nearly $1.7 Million in Economic Injury Disaster Loans and Paycheck Protection Program Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-03-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.502512+00:00",
+"day": "2025-03-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/tampa-man-arrested-stealing-more-half-million-dollars-covid-relief-funds",
+"title": "Tampa Man Arrested For Stealing More Than Half A Million Dollars In COVID Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-03-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.502580+00:00",
+"day": "2025-03-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/roanoke-woman-pleads-guilty-paycheck-protection-fraud-scheme",
+"title": "Roanoke Woman Pleads Guilty in Paycheck Protection Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-03-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.519850+00:00",
+"day": "2025-03-13",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ks/pr/kansas-businessman-employee-indicted-ppp-fraud",
+"title": "Kansas businessman &amp; employee indicted for PPP fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-12-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.561513+00:00",
+"day": "2025-12-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-state-senator-pleads-guilty-obstruction-justice",
+"title": "Former State Senator Pleads Guilty to Obstruction of Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2025-12-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.434300+00:00",
+"day": "2025-12-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/chester-woman-sentenced-filing-fraudulent-claims-pandemic-fraud-scheme",
+"title": "Chester Woman Sentenced For Filing Fraudulent Claims In Pandemic Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-12-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.541809+00:00",
+"day": "2025-12-19",
+"bf": 1
+}
+]

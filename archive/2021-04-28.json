@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/quincy-man-sentenced-covid-19-related-offense",
+"title": "Quincy Man Sentenced for COVID-19 Related Offense",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-04-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.591491+00:00",
+"day": "2021-04-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdal/pr/montgomery-woman-charged-covid-19-loan-fraud",
+"title": "Montgomery Woman Charged With Covid-19 Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-04-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.591536+00:00",
+"day": "2021-04-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/manhattan-man-arrested-58-million-scheme-defraud-loan-program-intended-help-small",
+"title": "Manhattan Man Arrested For $5.8 Million Scheme To Defraud Loan Program Intended To Help Small Businesses During COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-04-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.434403+00:00",
+"day": "2021-04-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/23-indicted-federal-cares-act-unemployment-fraud-charges",
+"title": "23 Indicted on Federal CARES Act Unemployment Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-04-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.434440+00:00",
+"day": "2021-04-28",
+"bf": 1
+}
+]

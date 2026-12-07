@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-co/pr/boulder-man-sentenced-prison-covid-fraud",
+"title": "Boulder Man Sentenced to Prison for Covid Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-02-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.376783+00:00",
+"day": "2023-02-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/luzerne-county-man-sentenced-30-months-imprisonment-pandemic-fraud-offenses",
+"title": "Luzerne County Man Sentenced To 30 Months’ Imprisonment For Pandemic Fraud Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-02-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.376707+00:00",
+"day": "2023-02-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtx/pr/el-paso-ice-officer-sentenced-bribery-case",
+"title": "El Paso ICE Officer Sentenced in Bribery Case",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-02-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.376743+00:00",
+"day": "2023-02-07",
+"bf": 1
+}
+]

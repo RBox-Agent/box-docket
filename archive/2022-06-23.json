@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/former-adelanto-mayor-pro-tem-found-guilty-accepting-10000-cash-bribe-and-attempted",
+"title": "Former Adelanto Mayor Pro Tem Found Guilty of Accepting $10,000 Cash Bribe and Attempted Arson of His Own Restaurant",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-06-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.580535+00:00",
+"day": "2022-06-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edky/pr/kentucky-state-trooper-indicted-conspiracy-and-obstruction",
+"title": "Kentucky State Trooper Indicted for Conspiracy and Obstruction",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-06-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.580632+00:00",
+"day": "2022-06-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ednc/pr/warren-county-felon-who-shot-deputy-sentenced-120-months-imprisonment",
+"title": "Warren County Felon Who Shot at Deputy Sentenced to 120 Months Imprisonment",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-06-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.589845+00:00",
+"day": "2022-06-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/georgia-man-charged-fraud-seeking-millions-dollars-covid-19-relief-funding",
+"title": "Georgia man charged with fraud in seeking millions of dollars in COVID-19 relief funding",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-06-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.589799+00:00",
+"day": "2022-06-23",
+"bf": 1
+}
+]

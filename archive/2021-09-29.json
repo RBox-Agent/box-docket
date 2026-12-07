@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/two-defendants-charged-separate-covid-19-vaccination-record-card-frauds-0",
+"title": "Two Defendants Charged in Separate, Covid-19 Vaccination Record Card Frauds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.389511+00:00",
+"day": "2021-09-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/two-men-charged-fraud-involving-more-1-million-unemployment-compensation",
+"title": "Two Men Charged With Fraud Involving More Than $1 Million in Unemployment Compensation and the CARES Act",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.389621+00:00",
+"day": "2021-09-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdil/pr/former-alorton-police-officer-pleads-guilty-obtaining-funds-village-alorton-police",
+"title": "Former Alorton Police Officer Pleads Guilty to Obtaining Funds From the Village of Alorton Police Department by Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.389692+00:00",
+"day": "2021-09-29",
+"bf": 1
+}
+]

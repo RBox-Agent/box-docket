@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/franklin-county-woman-admits-committing-pandemic-loan-fraud-while-charged-unrelated",
+"title": "Franklin County Woman Admits Committing Pandemic Loan Fraud While Charged in Unrelated $727,000 Embezzlement",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-09-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.385798+00:00",
+"day": "2022-09-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/former-chicago-police-officer-charged-federal-civil-rights-violation",
+"title": "Former Chicago Police Officer Charged With Federal Civil Rights Violation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-09-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.412065+00:00",
+"day": "2022-09-28",
+"bf": 1
+}
+]

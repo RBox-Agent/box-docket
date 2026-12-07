@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-md/pr/maryland-accountant-sentenced-federal-prison-connection-24-million-covid-relief-fraud",
+"title": "Maryland Accountant Sentenced to Federal Prison in Connection With $24-Million COVID Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-09-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.474504+00:00",
+"day": "2025-09-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/kansas-city-woman-sentenced-11-years-covid-19-fraud-and-identity-theft",
+"title": "Kansas City Woman Sentenced to 11 Years for Covid-19 Fraud and Identity Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-09-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.344987+00:00",
+"day": "2025-09-30",
+"bf": 1
+}
+]

@@ -1,0 +1,110 @@
+[
+{
+"link": "https://www.justice.gov/usao-edky/pr/london-man-sentenced-money-laundering-conspiracy-involving-covid-relief-loans",
+"title": "London Man Sentenced for Money Laundering Conspiracy Involving COVID Relief Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-11-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.337173+00:00",
+"day": "2025-11-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/felon-who-caused-serious-accident-after-st-louis-police-chase-sentenced-70-months",
+"title": "Felon who Caused Serious Accident After St. Louis Police Chase Sentenced to 70 Months in Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-11-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.411209+00:00",
+"day": "2025-11-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edok/pr/former-okfuskee-county-jailer-pleads-guilty-deprivation-rights-under-color-law",
+"title": "Former Okfuskee County Jailer Pleads Guilty To Deprivation Of Rights Under Color Of Law For Assaulting An Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-11-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.369000+00:00",
+"day": "2025-11-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/alabama-corporation-settles-paycheck-protection-program-false-claims",
+"title": "Alabama corporation settles Paycheck Protection Program false claims",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2025-11-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.411480+00:00",
+"day": "2025-11-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/idaho-construction-company-settles-paycheck-protection-program-loan-allegations",
+"title": "Idaho construction company settles paycheck protection program loan allegations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-11-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.411393+00:00",
+"day": "2025-11-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-suffolk-county-corrections-officer-pleads-guilty-covid-unemployment-and-loan",
+"title": "Former Suffolk County Corrections Officer Pleads Guilty to COVID Unemployment and Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-11-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.411286+00:00",
+"day": "2025-11-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ut/pr/utah-businessman-sentenced-prison-defrauding-covid-19-paycheck-protection-program-out-0",
+"title": "Utah Businessman Sentenced to Prison for Defrauding the COVID-19 Paycheck Protection Program Out of $437,230",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-11-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.368768+00:00",
+"day": "2025-11-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/former-school-district-accountant-sentenced-embezzlement-funds-savannah-school",
+"title": "Former School District Accountant Sentenced for Embezzlement of Funds from Savannah School District and His Employees",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2025-11-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.411507+00:00",
+"day": "2025-11-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/two-foreign-controlled-companies-agree-pay-175-million-resolve-false-claims-act",
+"title": "Two foreign-controlled companies agree to pay $1.75 million to resolve False Claims Act allegations related to receipt of Paycheck Protection Program loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-11-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.368939+00:00",
+"day": "2025-11-25",
+"bf": 1
+}
+]

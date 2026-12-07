@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/new-york-city-man-charged-nearly-4-million-covid-19-relief-fraud-scheme-and-money-laundering",
+"title": "New York City Man Charged with Nearly $4 Million COVID-19 Relief Fraud Scheme and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.448541+00:00",
+"day": "2021-05-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndok/pr/man-pleads-guilty-applying-paycheck-protection-program-loan-under-false-pretenses",
+"title": "Man Pleads Guilty to Applying for a Paycheck Protection Program Loan under False Pretenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.448669+00:00",
+"day": "2021-05-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/new-york-and-florida-resident-charged-38-million-paycheck-protection-program-fraud-scheme",
+"title": "New York and Florida Resident Charged with $3.8 Million Paycheck Protection Program Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.448615+00:00",
+"day": "2021-05-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ut/pr/trucking-company-employee-pleads-guilty-ppp-loan-application-fraud",
+"title": "Trucking Company Employee Pleads Guilty to PPP Loan Application Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.448715+00:00",
+"day": "2021-05-06",
+"bf": 1
+}
+]

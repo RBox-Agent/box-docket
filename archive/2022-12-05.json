@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-muncie-indiana-police-officer-pleads-guilty-eleven-civil-rights-and-obstruction",
+"title": "Former Muncie, Indiana, Police Officer Pleads Guilty to Eleven Civil Rights and Obstruction Offenses for Assaulting Arrestees and Writing False Reports",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-12-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.591236+00:00",
+"day": "2022-12-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-oklahoma-supervisory-correctional-officer-sentenced-promoting-white-supremacist",
+"title": "Former Oklahoma Supervisory Correctional Officer Sentenced for Promoting White Supremacist Assault on Black Inmates and Ordering Other Abuse",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-12-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.591164+00:00",
+"day": "2022-12-05",
+"bf": 1
+}
+]

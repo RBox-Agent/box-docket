@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/city-officials-charged-accepting-bribes",
+"title": "City Officials Charged with Accepting Bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-05-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.471503+00:00",
+"day": "2020-05-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-philadelphia-judge-elections-convicted-conspiring-violate-civil-rights-and-bribery",
+"title": "Former Philadelphia Judge of Elections Convicted of Conspiring to Violate Civil Rights and Bribery",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-05-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.510570+00:00",
+"day": "2020-05-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/atlanta-man-charged-misrepresenting-his-employer-he-had-tested-positive-covid-19",
+"title": "Atlanta man charged for misrepresenting to his employer that he had tested positive for COVID-19",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-05-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.510644+00:00",
+"day": "2020-05-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/calexico-city-officials-charged-corruption",
+"title": "Calexico City Officials Charged With Corruption",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-05-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.471462+00:00",
+"day": "2020-05-21",
+"bf": 1
+}
+]

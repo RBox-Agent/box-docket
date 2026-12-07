@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/armed-felon-who-fled-police-sentenced-10-years-prison",
+"title": "Armed Felon who Fled Police Sentenced to 10 Years in Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-07-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.400394+00:00",
+"day": "2024-07-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtn/pr/alabama-woman-sentenced-18-months-imprisonment-covid-19-unemployment-insurance-fraud",
+"title": "Alabama Woman Sentenced To 18 Months’ Imprisonment For COVID-19 Unemployment Insurance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-07-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.375629+00:00",
+"day": "2024-07-24",
+"bf": 1
+}
+]

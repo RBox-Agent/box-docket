@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-las-vegas-city-councilwoman-charged-charity-fraud-scheme",
+"title": "Former Las Vegas City Councilwoman Charged for Charity Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-07-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.553793+00:00",
+"day": "2024-07-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/businessman-arrested-multi-million-dollar-fraud-scheme-defraud-pandemic-relief-programs",
+"title": "Businessman Arrested for Multi-Million Dollar Fraud Scheme to Defraud Pandemic Relief Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-07-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.553865+00:00",
+"day": "2024-07-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/floral-company-pays-125-million-resolve-false-claims-act-allegations-defrauding",
+"title": "Floral Company Pays $1.25 Million To Resolve False Claims Act Allegations Of Defrauding Unemployment Insurance Program During Covid-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-07-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.534343+00:00",
+"day": "2024-07-17",
+"bf": 1
+}
+]

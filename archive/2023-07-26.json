@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-dc-police-union-vice-chairman-sentenced-time-and-attendance-fraud-scheme",
+"title": "Former D.C. Police Union Vice Chairman Sentenced for Time and Attendance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-07-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.447660+00:00",
+"day": "2023-07-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/ocala-woman-indicted-fraud-relating-covid-19-relief-funds",
+"title": "Ocala Woman Indicted For Fraud Relating To COVID-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-07-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.377752+00:00",
+"day": "2023-07-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ne/pr/former-oakland-police-chief-sentenced-misuse-public-funds",
+"title": "Former Oakland Police Chief Sentenced for Misuse of Public Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-07-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.447699+00:00",
+"day": "2023-07-26",
+"bf": 1
+}
+]

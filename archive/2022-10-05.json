@@ -1,0 +1,86 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/former-southeast-missouri-police-officer-indicted-civil-rights-charges",
+"title": "Former Southeast Missouri Police Officer Indicted on Civil Rights Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.426891+00:00",
+"day": "2022-10-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/defendant-sentenced-18-months-prison-sabotage-nypd-vehicle-and-covid-19-related-fraud",
+"title": "Defendant Sentenced to 18 Months in Prison for Sabotage of NYPD Vehicle and COVID-19 Related Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.534082+00:00",
+"day": "2022-10-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/california-man-sentenced-prison-multimillion-dollar-tax-fraud-scheme-involving",
+"title": "California Man Sentenced to Prison for Multimillion Dollar Tax Fraud Scheme Involving Professional Athletes and PPP Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.426835+00:00",
+"day": "2022-10-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/lebanon-county-man-indicted-covid-19-unemployment-fraud-charges",
+"title": "Lebanon County Man Indicted On COVID-19 Unemployment Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.533895+00:00",
+"day": "2022-10-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/former-local-bakery-owner-admits-stealing-identity-deceased-baby-15m-pandemic-relief",
+"title": "Former local bakery owner admits to stealing identity of deceased baby, $1.5M pandemic relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2022-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.534016+00:00",
+"day": "2022-10-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdky/pr/paducah-man-sentenced-21-months-federal-prison-cares-act-fraud",
+"title": "Paducah Man Sentenced to 21 Months in Federal Prison for CARES Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.426700+00:00",
+"day": "2022-10-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdpa/pr/chicago-man-indicted-fraud-charges-related-pandemic-unemployment-benefits",
+"title": "Chicago Man Indicted on Fraud Charges Related to Pandemic Unemployment Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-10-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.426764+00:00",
+"day": "2022-10-05",
+"bf": 1
+}
+]

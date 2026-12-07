@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/waterbury-man-admits-theft-pandemic-unemployment-benefits",
+"title": "Waterbury Man Admits Theft of Pandemic Unemployment Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2023-05-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.468913+00:00",
+"day": "2023-05-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ednc/pr/raleigh-woman-pleads-guilty-using-her-real-estate-business-fraudulently-obtain-ppp",
+"title": "Raleigh Woman Pleads Guilty to Using Her Real Estate Business to Fraudulently Obtain PPP Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-05-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.546518+00:00",
+"day": "2023-05-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdla/pr/former-west-baton-rouge-parish-sheriffs-office-employee-charged-theft-over-150000",
+"title": "Former West Baton Rouge Parish Sheriff’s Office Employee Charged with Theft of Over $150,000 in Official Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-05-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.546375+00:00",
+"day": "2023-05-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/local-attorney-sentenced-27-months-imprisonment-pandemic-relief-fraud-mail-fraud-and",
+"title": "Local Attorney Sentenced To 27 Months’ Imprisonment For Pandemic Relief Fraud, Mail Fraud And Tax Evasion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-05-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.546457+00:00",
+"day": "2023-05-11",
+"bf": 1
+}
+]

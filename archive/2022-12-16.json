@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-secures-settlement-san-bernardino-city-school-district-protect-rights",
+"title": "Justice Department Secures Settlement with San Bernardino City School District to Protect the Rights of English Learner Students",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2022-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.579442+00:00",
+"day": "2022-12-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/pennsylvania-inmate-sentenced-11-months-prison-pandemic-unemployment-fraud",
+"title": "Pennsylvania Inmate Sentenced To 11 Months In Prison For Pandemic Unemployment Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.579214+00:00",
+"day": "2022-12-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/three-former-toledo-city-council-members-plead-guilty-conspiracy-and-bribery-charges",
+"title": "Three Former Toledo City Council Members Plead Guilty to Conspiracy and Bribery Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.380103+00:00",
+"day": "2022-12-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/two-charged-submitting-fake-covid-19-testing-claims",
+"title": "Two Charged With Submitting Fake COVID-19 Testing Claims",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.380212+00:00",
+"day": "2022-12-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/former-chairman-riviera-beach-housing-authority-pleads-guilty-extortion-kickback-0",
+"title": "Former Chairman of Riviera Beach Housing Authority Pleads Guilty to Extortion for Kickback Payments",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.579324+00:00",
+"day": "2022-12-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/south-florida-man-convicted-covid-19-relief-fraud-used-money-lavish-purchases",
+"title": "South Florida Man Convicted of Covid-19 Relief Fraud—Used Money for Lavish Purchases",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-12-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.380163+00:00",
+"day": "2022-12-16",
+"bf": 1
+}
+]

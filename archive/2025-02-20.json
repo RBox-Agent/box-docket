@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/sacramento-man-charged-multimillion-dollar-bank-fraud-and-pandemic-loan-fraud-scheme",
+"title": "Sacramento Man Charged With Multimillion-Dollar Bank Fraud and Pandemic Loan Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-02-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.569834+00:00",
+"day": "2025-02-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/29-plead-guilty-conspiracy-commit-wire-fraud-5m-covid-fraud-investigation",
+"title": "29 Plead Guilty to Conspiracy to Commit Wire Fraud in $5M COVID Fraud Investigation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-02-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.439905+00:00",
+"day": "2025-02-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/former-taney-county-official-pleads-guilty-stealing-260000",
+"title": "Former Taney County Official Pleads Guilty to Stealing $260,000",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-02-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.590998+00:00",
+"day": "2025-02-20",
+"bf": 1
+}
+]

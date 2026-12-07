@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-md/pr/baltimore-police-officer-facing-federal-indictment-stealing-1000-informant-funds",
+"title": "Baltimore Police Officer Facing Federal Indictment for Stealing $1,000 in Informant Funds from The Baltimore Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-10-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.402927+00:00",
+"day": "2021-10-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/bayside-state-prison-corrections-officer-arrested-conspiracy-violate-civil-rights",
+"title": "Bayside State Prison Corrections Officer Arrested for Conspiracy to Violate Civil Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-10-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.402864+00:00",
+"day": "2021-10-01",
+"bf": 1
+}
+]

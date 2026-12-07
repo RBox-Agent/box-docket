@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/south-la-man-pleads-guilty-scheming-defraud-irs-out-93-million-bogus-covid-19-business",
+"title": "South L.A. Man Pleads Guilty to Scheming to Defraud IRS Out of $9.3 Million via Bogus COVID-19 Business-Relief Tax Credits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-10-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.390460+00:00",
+"day": "2026-10-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/felon-who-sparked-police-chase-through-downtown-st-louis-sentenced-13-years-prison",
+"title": "Felon Who Sparked Police Chase Through Downtown St. Louis Sentenced to 13 Years in Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-10-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.390514+00:00",
+"day": "2026-10-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/convicted-felon-sentenced-orchestrating-3-million-covid-fraud-scheme",
+"title": "Convicted Felon Sentenced for Orchestrating $3 Million COVID Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-10-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.534704+00:00",
+"day": "2026-10-21",
+"bf": 1
+}
+]

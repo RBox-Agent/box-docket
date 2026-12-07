@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-announces-civil-rights-investigation-rankin-county-mississippi-and-rankin",
+"title": "Justice Department Announces Civil Rights Investigation of Rankin County, Mississippi, and Rankin County Sheriff’s Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2024-09-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.483460+00:00",
+"day": "2024-09-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-az/pr/three-individuals-sentenced-fraudulently-obtaining-pandemic-unemployment-assistance",
+"title": "Three Individuals Sentenced for Fraudulently Obtaining Pandemic Unemployment Assistance on Behalf of Ineligible Persons, Including Prison Inmates",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.483550+00:00",
+"day": "2024-09-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/businessman-pleads-guilty-theft-pandemic-relief-funds",
+"title": "Businessman Pleads Guilty to Theft of Pandemic Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.585240+00:00",
+"day": "2024-09-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/remarks-united-states-attorney-todd-gee-announcing-pattern-or-practice-investigation-0",
+"title": "Remarks of United States Attorney Todd Gee Announcing a Pattern or Practice Investigation of the Rankin County, Mississippi Sheriff’s Department and Rankin County",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "investigated",
+"pub": "2024-09-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.483370+00:00",
+"day": "2024-09-19",
+"bf": 1
+}
+]

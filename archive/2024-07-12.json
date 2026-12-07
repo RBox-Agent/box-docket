@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/california-man-pleads-guilty-federal-cares-act-fraud",
+"title": "California Man Pleads Guilty to Federal Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-07-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.355353+00:00",
+"day": "2024-07-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edwi/pr/former-waukesha-county-sheriffs-office-lieutenant-pleads-guilty-smuggling-contraband",
+"title": "Former Waukesha County Sheriff’s Office Lieutenant Pleads Guilty to Smuggling Contraband",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-07-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.355503+00:00",
+"day": "2024-07-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-georgia-insurance-commissioner-sentenced-prison",
+"title": "Former Georgia Insurance Commissioner Sentenced to Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-07-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.355401+00:00",
+"day": "2024-07-12",
+"bf": 1
+}
+]

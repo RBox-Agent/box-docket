@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-inkster-mayor-pleads-guilty-agreeing-accept-100000-bribes",
+"title": "FORMER INKSTER MAYOR PLEADS GUILTY TO AGREEING TO ACCEPT $100,000 IN BRIBES",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-09-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.583617+00:00",
+"day": "2024-09-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/texas-businessman-accused-19-million-covid-test-kit-fraud",
+"title": "Texas Businessman Accused of $1.9 Million COVID Test Kit Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-09-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.583696+00:00",
+"day": "2024-09-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/jury-votes-acquit-rensselaer-county-officials",
+"title": "Jury Votes to Acquit Rensselaer County Officials",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2024-09-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.583775+00:00",
+"day": "2024-09-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/sheriffs-deputies-allegedly-tipped-dea-target",
+"title": "Sheriff’s Deputies Allegedly Tipped Off DEA Target",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2024-09-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.409241+00:00",
+"day": "2024-09-25",
+"bf": 1
+}
+]

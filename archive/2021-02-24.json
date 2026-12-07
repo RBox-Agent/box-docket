@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-massachusetts-state-representative-pleads-guilty-embezzling-campaign-funds-bank",
+"title": "Former Massachusetts State Representative Pleads Guilty to Embezzling Campaign Funds, Bank Fraud and Tax Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2021-02-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.534171+00:00",
+"day": "2021-02-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/moss-point-mayor-and-wife-plead-guilty-federal-fraud-charges",
+"title": "Moss Point Mayor and Wife Plead Guilty to Federal Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-02-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.534123+00:00",
+"day": "2021-02-24",
+"bf": 1
+}
+]

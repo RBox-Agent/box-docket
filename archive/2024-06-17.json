@@ -1,0 +1,86 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-maryland-police-officer-found-guilty-federal-civil-rights-violation",
+"title": "Former Maryland Police Officer Found Guilty of Federal Civil Rights Violation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.361879+00:00",
+"day": "2024-06-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/woman-pleads-guilty-covid-19-vaccine-card-fraud-scheme",
+"title": "Woman Pleads Guilty to COVID-19 Vaccine Card Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.428627+00:00",
+"day": "2024-06-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-maryland-police-officer-found-guilty-excessive-force",
+"title": "Former Maryland Police Officer Found Guilty of Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-06-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.361967+00:00",
+"day": "2024-06-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/new-york-woman-pleads-guilty-covid-19-vaccine-card-fraud-scheme",
+"title": "New York Woman Pleads Guilty to COVID-19 Vaccine Card Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.428722+00:00",
+"day": "2024-06-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/fredericksburg-man-pleads-guilty-defrauding-covid-19-relief-program",
+"title": "Fredericksburg man pleads guilty to defrauding COVID-19 relief program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.428677+00:00",
+"day": "2024-06-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/amarillo-city-employee-pleads-guilty-embezzling-465000-homeless-program",
+"title": "Amarillo City Employee Pleads Guilty to Embezzling $465,000 From Homeless Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-06-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.361927+00:00",
+"day": "2024-06-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/portland-man-sentenced-federal-prison-distributing-fentanyl-and-stealing-covid-relief",
+"title": "Portland Man Sentenced to Federal Prison for Distributing Fentanyl and Stealing Covid Relief Program Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.361844+00:00",
+"day": "2024-06-17",
+"bf": 1
+}
+]

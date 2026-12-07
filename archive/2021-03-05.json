@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edtx/pr/correctional-officer-and-inmate-sentenced-prison-bribery-and-smuggling-scheme",
+"title": "Correctional Officer and Inmate Sentenced to Prison for Bribery and Smuggling Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-03-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.340608+00:00",
+"day": "2021-03-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/hull-man-arrested-fraud-charge-arising-fraudulent-cares-act-small-business-loans",
+"title": "Hull Man Arrested on Fraud Charge Arising From Fraudulent CARES Act Small Business Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-03-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.489833+00:00",
+"day": "2021-03-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/local-alleged-drug-dealers-also-charged-falsely-obtaining-tens-thousands-dollars",
+"title": "Local alleged drug dealers also charged with falsely obtaining tens of thousands of dollars through Pandemic Unemployment Assistance",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-03-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.489762+00:00",
+"day": "2021-03-05",
+"bf": 1
+}
+]

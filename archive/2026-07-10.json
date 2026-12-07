@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/former-deputy-us-marshal-sentenced-assault-prisoner-louisiana-courthouse",
+"title": "Former Deputy U.S. Marshal Sentenced for Assault on Prisoner in Louisiana Courthouse",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.342704+00:00",
+"day": "2026-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ednc/pr/dunn-housing-authority-director-sentenced-federal-prison-stealing-taxpayer-funds",
+"title": "Dunn Housing Authority Director Sentenced to Federal Prison for Stealing Taxpayer Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.440589+00:00",
+"day": "2026-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/former-anne-arundel-county-police-officer-sentenced-connection-insurance-fraud-scheme",
+"title": "Former Anne Arundel County Police Officer Sentenced in Connection With Insurance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.440640+00:00",
+"day": "2026-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/former-spartanburg-county-sheriffs-office-no-show-cousin-and-chaplain-sentenced-public",
+"title": "Former Spartanburg County Sheriff’s Office “No Show” Cousin and Chaplain Sentenced in Public Corruption Scheme Orchestrated by former Sheriff Chuck Wright",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.440728+00:00",
+"day": "2026-07-10",
+"bf": 1
+}
+]

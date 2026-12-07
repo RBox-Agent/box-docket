@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/department-justice-sues-city-boston-mayor-michelle-wu-over-sanctuary-city-laws",
+"title": "Department of Justice Sues City of Boston, Mayor Michelle Wu Over Sanctuary City Laws",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2025-09-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.468618+00:00",
+"day": "2025-09-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/department-state-employee-sentenced-transmitting-national-defense-information-suspected",
+"title": "Department of State Employee Sentenced for Transmitting National Defense Information to Suspected Chinese Government Agents",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-09-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.374959+00:00",
+"day": "2025-09-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-senior-aide-newark-mayor-admits-conspiracy-commit-honest-services-fraud",
+"title": "Former Senior Aide to Newark Mayor Admits Conspiracy to Commit Honest Services Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2025-09-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.374886+00:00",
+"day": "2025-09-04",
+"bf": 1
+}
+]

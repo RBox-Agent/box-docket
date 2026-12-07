@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/university-city-man-sentenced-5-years-prison-missouri-medicaid-pandemic-loan-fraud",
+"title": "University City Man Sentenced to 5 Years in Prison for Missouri Medicaid, Pandemic Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-06-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.476110+00:00",
+"day": "2023-06-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ne/pr/grand-island-man-convicted-possession-fraudulent-covid-19-vaccination-cards-bearing",
+"title": "Grand Island Man Convicted for Possession of Fraudulent COVID-19 Vaccination Cards Bearing Official U.S. Insignia",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.451884+00:00",
+"day": "2023-06-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/former-mayor-aguas-buenas-sentenced-accepting-bribes",
+"title": "Former Mayor of Aguas Buenas Sentenced for Accepting Bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-06-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.451819+00:00",
+"day": "2023-06-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/augusta-man-sentenced-prison-covid-19-scheme-netted-more-45-million-loans-and-grants",
+"title": "Augusta man sentenced to prison for COVID-19 scheme that netted more than $4.5 million in loans and grants",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.476059+00:00",
+"day": "2023-06-21",
+"bf": 1
+}
+]

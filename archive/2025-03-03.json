@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/shelton-man-admits-fraudulently-obtaining-covid-19-relief-funds",
+"title": "Shelton Man Admits Fraudulently Obtaining COVID-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-03-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.501009+00:00",
+"day": "2025-03-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-dc-public-official-sentenced-15-months-bank-fraud",
+"title": "Former D.C. Public Official Sentenced to 15 Months for Bank Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-03-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.500868+00:00",
+"day": "2025-03-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/nigerian-man-charged-defrauding-unemployment-insurance-paycheck-protection-programs",
+"title": "Nigerian Man Charged With Defrauding Unemployment Insurance, Paycheck Protection Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-03-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.500936+00:00",
+"day": "2025-03-03",
+"bf": 1
+}
+]

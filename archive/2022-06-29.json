@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ednc/pr/fugitive-indicted-covid-fraud",
+"title": "Fugitive Indicted for COVID Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-06-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.528984+00:00",
+"day": "2022-06-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/metro-atlanta-man-charged-money-laundering-related-covid-19-unemployment-insurance",
+"title": "Metro Atlanta man charged with money laundering related to COVID-19 Unemployment Insurance benefit fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-06-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.359279+00:00",
+"day": "2022-06-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndwv/pr/former-police-clerk-admits-perjury",
+"title": "Former Police Clerk admits to Perjury",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2022-06-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.529034+00:00",
+"day": "2022-06-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/charlotte-woman-pleads-guilty-wire-fraud-conspiracy-falsely-obtaining-coronavirus",
+"title": "Charlotte Woman Pleads Guilty To Wire Fraud Conspiracy For Falsely Obtaining Coronavirus Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-06-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.359387+00:00",
+"day": "2022-06-29",
+"bf": 1
+}
+]

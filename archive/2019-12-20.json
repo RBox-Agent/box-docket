@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-co/pr/police-impersonator-sentenced-federal-prison-illegally-obtaining-cell-phone-records",
+"title": "Police Impersonator Sentenced To Federal Prison For Illegally Obtaining Cell Phone Records",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2019-12-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.579908+00:00",
+"day": "2019-12-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/former-correctional-officer-admits-accepting-bribes-federal-prison-inmate",
+"title": "Former correctional officer admits accepting bribes from federal prison inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2019-12-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.390609+00:00",
+"day": "2019-12-20",
+"bf": 1
+}
+]

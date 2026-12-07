@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edny/pr/three-current-and-former-nypd-police-officers-charged-towing-company-bribery-scheme",
+"title": "Three Current and Former NYPD Police Officers Charged with Towing Company Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-05-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.588691+00:00",
+"day": "2021-05-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nh/pr/north-carolina-woman-arrested-selling-unapproved-remedies-covid-19",
+"title": "North Carolina Woman Arrested for Selling Unapproved Remedies for Covid-19",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-05-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.588756+00:00",
+"day": "2021-05-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/former-superintendent-rockbridge-county-regional-jail-sentenced-federal-civil-rights",
+"title": "Former Superintendent of Rockbridge County Regional Jail Sentenced on Federal Civil Rights and Bribery Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.588624+00:00",
+"day": "2021-05-11",
+"bf": 1
+}
+]

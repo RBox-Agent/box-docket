@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-state-trooper-sentenced-prison-conspiracy-falsify-cdl-test-scores",
+"title": "Former State Trooper Sentenced to Prison for Conspiracy to Falsify CDL Test Scores",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-08-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.467686+00:00",
+"day": "2025-08-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/suffolk-county-sheriff-steven-tompkins-indicted-alleged-extortion",
+"title": "Suffolk County Sheriff Steven Tompkins Indicted for Alleged Extortion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2025-08-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.465497+00:00",
+"day": "2025-08-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdok/pr/former-mustang-public-schools-payroll-services-director-serve-18-months-federal-prison",
+"title": "Former Mustang Public Schools Payroll Services Director to Serve 18 Months in Federal Prison After Defrauding School District and Filing False Tax Return",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "alleged",
+"pub": "2025-08-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.396207+00:00",
+"day": "2025-08-08",
+"bf": 1
+}
+]

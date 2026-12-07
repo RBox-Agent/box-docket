@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/justice-department-and-la-county-sheriffs-department-settle-lawsuit",
+"title": "Justice Department and LA County Sheriff’s Department Settle Lawsuit",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-08-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.387932+00:00",
+"day": "2026-08-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edky/pr/former-manager-fraternal-order-police-lodges-sentenced-wire-fraud",
+"title": "Former Manager of Fraternal Order of Police Lodges Sentenced for Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-08-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.575653+00:00",
+"day": "2026-08-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/bergen-county-man-sentenced-24-months-imprisonment-covid-19-relief-program-fraud",
+"title": "Bergen County Man Sentenced to 24 Months’ Imprisonment for Covid-19 Relief Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-08-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.388002+00:00",
+"day": "2026-08-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/adult-entertainment-clubs-agree-pay-354176-resolve-allegations-related-pandemic-loan",
+"title": "Adult entertainment clubs agree to pay $354,176 to resolve allegations related to pandemic loan eligibility",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-08-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.551132+00:00",
+"day": "2026-08-13",
+"bf": 1
+}
+]

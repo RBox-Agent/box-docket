@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/owner-new-jersey-businesses-charged-32-million-paycheck-protection-program-fraud-scheme",
+"title": "Owner of New Jersey Businesses Charged with $3.2 Million Paycheck Protection Program Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-11-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.455009+00:00",
+"day": "2023-11-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/pennsylvania-man-admits-48-million-cares-act-loan-fraud-scheme",
+"title": "Pennsylvania Man Admits $4.8 Million Cares Act Loan Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-11-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.455090+00:00",
+"day": "2023-11-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/four-people-sentenced-multimillion-dollar-ppp-scheme",
+"title": "Four People Sentenced in Multimillion-Dollar PPP Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.454933+00:00",
+"day": "2023-11-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/texas-man-pleads-guilty-fraudulently-obtaining-more-400000-covid-19-economic",
+"title": "Texas Man Pleads Guilty to Fraudulently Obtaining more than $400,000 in COVID-19 Economic Assistance Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.428099+00:00",
+"day": "2023-11-15",
+"bf": 1
+}
+]

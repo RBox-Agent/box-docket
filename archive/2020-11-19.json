@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/warren-county-businessman-arrested-fraudulently-obtaining-nearly-2-million-loans-meant",
+"title": "Warren County Businessman Arrested for Fraudulently Obtaining Nearly $2 Million in Loans Meant to Help Small Businesses During COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.423352+00:00",
+"day": "2020-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/federal-jury-convicts-man-pointing-laser-san-diego-police-helicopter",
+"title": "Federal Jury Convicts Man for Pointing Laser at San Diego Police Helicopter",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.423436+00:00",
+"day": "2020-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/former-fci-miami-correctional-officer-involved-bribery-scheme-sentenced-70-months",
+"title": "Former FCI-Miami Correctional Officer Involved in Bribery Scheme Sentenced to 70 Months’ Imprisonment",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.423512+00:00",
+"day": "2020-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/cincinnati-city-council-member-arrested-charged-accepting-40k-bribes",
+"title": "Cincinnati city council member arrested, charged with accepting $40k in bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.386031+00:00",
+"day": "2020-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/western-district-washington-receives-funding-hire-dedicated-prosecutor-combat-cares-act",
+"title": "Western District of Washington receives funding to hire dedicated prosecutor to combat Cares Act Unemployment Insurance fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2020-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.386184+00:00",
+"day": "2020-11-19",
+"bf": 1
+}
+]

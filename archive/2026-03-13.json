@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/former-navy-servicemember-sentenced-two-years-prison-defrauding-pandemic-relief",
+"title": "Former Navy servicemember sentenced to two years in prison for defrauding a pandemic relief program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-03-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.521481+00:00",
+"day": "2026-03-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-usps-employees-pleads-guilty-stealing-mail-and-committing-ppp-loan-fraud",
+"title": "Former USPS employees plead guilty to stealing mail and committing PPP loan fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-03-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.521298+00:00",
+"day": "2026-03-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/greer-man-sentenced-federal-prison-wire-fraud-and-money-laundering-related-cares-act",
+"title": "Greer Man Sentenced to Federal Prison for Wire Fraud, Money Laundering related to Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-03-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.521368+00:00",
+"day": "2026-03-13",
+"bf": 1
+}
+]

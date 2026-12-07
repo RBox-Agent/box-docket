@@ -221,7 +221,7 @@ sl = ''
 for k, v in LANES.items():
     sl += f'<h2>{v}</h2><ul class="srcs">' + ''.join(f'<li><a href="{E(base(u),quote=True)}" target="_blank" rel="noopener noreferrer">{E(n)}</a></li>' for n, l, u in FEEDS if l == k) + '</ul>'
 files['sources.html'] = (head('Box Docket // Sources', '', '<meta name="robots" content="noindex,nofollow">') +
-  '<header class="panel"><p class="eyebrow">DOCKET // INTERNAL</p><h1>SOURCES</h1><p class="small">"News search" lines are news searches that pick up local papers, TV stations and boards across the country. The source name on each file is the outlet that published it.</p></header>'
+  '<header class="panel"><p class="eyebrow">DOCKET // INTERNAL</p><h1>SOURCES</h1><p class="small">Coverage: items tagged "DOJ press release (backfilled)" are US Justice Department cases back to December 2019, filtered to public officials, public bodies and COVID relief fraud. State, local and board stories from other outlets start at launch (Dec 2026), plus a few older ones. This is not a complete record. "News search" lines are news searches that pick up local papers, TV stations and boards across the country. The source name on each file is the outlet that published it.</p></header>'
   f'<section class="panel">{sl}</section>' + FOOT + '</body></html>')
 shards = defaultdict(list)
 for i in allitems: shards[i['day'][:7]].append(dict(t=i['title'], s=i['src'], l=i['link'], d=i['day'], k=i['st'], g=i.get('stt') or '', p=i.get('place') or '', a=i['lane']))

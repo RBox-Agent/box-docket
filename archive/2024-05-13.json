@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/kabbage-inc-agrees-resolve-allegations-company-defrauded-paycheck-protection-program",
+"title": "Kabbage Inc. Agrees to Resolve Allegations That the Company Defrauded the Paycheck Protection Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-05-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.460738+00:00",
+"day": "2024-05-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/calaveras-county-man-sentenced-covid-19-paycheck-protection-program-fraud",
+"title": "Calaveras County Man Sentenced for COVID-19 Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-05-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.460845+00:00",
+"day": "2024-05-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/kabbage-agrees-pay-120-million-resolve-allegations-it-defrauded-paycheck-protection",
+"title": "Kabbage Agrees to Pay up to $120 Million to Resolve Allegations that it Defrauded the Paycheck Protection Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-05-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.460616+00:00",
+"day": "2024-05-13",
+"bf": 1
+}
+]

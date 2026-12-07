@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/former-federal-corrections-officer-sentenced-lying-federal-authorities",
+"title": "Former Federal Corrections Officer Sentenced for Lying to Federal Authorities",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-07-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.551535+00:00",
+"day": "2020-07-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-hi/pr/former-honolulu-police-officer-sentenced-four-years-committing-civil-rights-offenses",
+"title": "Former Honolulu police officer sentenced to four years for committing civil rights offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-07-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.551483+00:00",
+"day": "2020-07-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/former-chicago-police-officer-sentenced-nearly-six-years-federal-prison-fraudulently",
+"title": "Former Chicago Police Officer Sentenced to Nearly Six Years in Federal Prison for Fraudulently Obtaining Search Warrants and Obstructing Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-07-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.551428+00:00",
+"day": "2020-07-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/former-rikers-correctional-officer-pleads-guilty-smuggling-contraband-inmates",
+"title": "Former Rikers Correctional Officer Pleads Guilty To Smuggling Contraband For Inmates",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-07-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.566975+00:00",
+"day": "2020-07-15",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/new-jersey-tax-preparer-arrested-fraudulently-seeking-over-124-million-covid-19-employment",
+"title": "New Jersey Tax Preparer Arrested for Fraudulently Seeking Over $124 Million in COVID-19 Employment Tax Credits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-07-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.485634+00:00",
+"day": "2023-07-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/luzerne-county-man-charged-committing-350000-covid-19-pandemic-fraud",
+"title": "Luzerne County Man Charged With Committing $350,000 In Covid-19 Pandemic Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-07-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.570172+00:00",
+"day": "2023-07-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/monroe-county-man-charged-committing-over-22-million-covid-19-pandemic-fraud",
+"title": "Monroe County Man Charged With Committing Over $2.2 Million In Covid-19 Pandemic Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-07-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.570112+00:00",
+"day": "2023-07-31",
+"bf": 1
+}
+]

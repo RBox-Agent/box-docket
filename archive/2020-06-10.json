@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/former-corrections-officer-sentenced-one-year-and-one-day-wire-fraud",
+"title": "Former Corrections Officer Sentenced To One Year And One Day For Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-06-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.371776+00:00",
+"day": "2020-06-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/former-fci-schuylkill-correctional-officer-charged-bribe-scheme-provide-tobacco-inmates",
+"title": "Former FCI Schuylkill Correctional Officer Charged In Bribe Scheme To Provide Tobacco To Inmates",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-06-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.371726+00:00",
+"day": "2020-06-10",
+"bf": 1
+}
+]

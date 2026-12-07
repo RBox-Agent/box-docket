@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/congressman-george-santos-charged-campaign-finance-fraud-scheme",
+"title": "Congressman George Santos Charged in Campaign Finance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-10-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.441978+00:00",
+"day": "2023-10-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/us-attorney-s-office-concludes-investigation-overdose-death-individual-police-custody",
+"title": "U.S. Attorney’s Office Concludes Investigation Into Overdose Death of Individual in Police Custody",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2023-10-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.442048+00:00",
+"day": "2023-10-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/bakersfield-man-pleads-guilty-stealing-over-160000-covid-19-relief-money",
+"title": "Bakersfield Man Pleads Guilty to Stealing over $160,000 in COVID-19 Relief Money",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-10-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.441820+00:00",
+"day": "2023-10-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/congressman-george-santos-charged-conspiracy-wire-fraud-false-statements-0",
+"title": "Congressman George Santos Charged With Conspiracy, Wire Fraud, False Statements, Falsification of Records, Aggravated Identity Theft, and Credit Card Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-10-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.441942+00:00",
+"day": "2023-10-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/former-cincinnati-city-council-member-sentenced-16-months-prison-bribery-attempted",
+"title": "Former Cincinnati City Council member sentenced to 16 months in prison for bribery, attempted extortion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-10-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.441876+00:00",
+"day": "2023-10-10",
+"bf": 1
+}
+]

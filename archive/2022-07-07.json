@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-minneapolis-police-officer-derek-chauvin-sentenced-more-20-years-prison-depriving",
+"title": "Former Minneapolis Police Officer Derek Chauvin Sentenced to More Than 20 Years in Prison for Depriving George Floyd and a Minor Victim of their Constitutional Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-07-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.553312+00:00",
+"day": "2022-07-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edky/pr/woodford-county-man-sentenced-42-months-fraudulently-obtaining-covid-relief-loans",
+"title": "Woodford County Man Sentenced to 42 Months for Fraudulently Obtaining COVID Relief Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-07-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.415225+00:00",
+"day": "2022-07-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/hampton-man-sentenced-covid-19-loan-fraud-while-bop-halfway-house",
+"title": "Hampton Man Sentenced for COVID-19 Loan Fraud While in BOP Halfway House",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-07-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.553150+00:00",
+"day": "2022-07-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/six-people-charged-fraudulently-obtaining-loans-meant-help-small-businesses-during-covid",
+"title": "Six People Charged with Fraudulently Obtaining Loans Meant To Help Small Businesses During COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-07-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.553476+00:00",
+"day": "2022-07-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/former-mayor-guayama-puerto-rico-sentenced-accepting-bribes",
+"title": "Former Mayor of Guayama, Puerto Rico Sentenced for Accepting Bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-07-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.415178+00:00",
+"day": "2022-07-07",
+"bf": 1
+}
+]

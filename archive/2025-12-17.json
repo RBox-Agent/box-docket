@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-ak/pr/two-alaska-state-troopers-indicted-federal-criminal-civil-rights-violations",
+"title": "Two Alaska State Troopers indicted on federal criminal civil rights violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.557055+00:00",
+"day": "2025-12-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nm/pr/texas-man-pleads-guilty-covid-19-unemployment-fraud-scheme-new-mexico",
+"title": "Texas Man Pleads Guilty to COVID-19 Unemployment Fraud Scheme in New Mexico",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.438767+00:00",
+"day": "2025-12-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/us-customs-and-border-protection-officer-charged-bribery-offenses",
+"title": "U.S. Customs And Border Protection Officer Charged With Bribery Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.438688+00:00",
+"day": "2025-12-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/former-lafayette-assistant-district-attorney-sentenced-seven-years-federal-prison",
+"title": "Former Lafayette Assistant District Attorney Sentenced to Seven Years in Federal Prison for Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.556989+00:00",
+"day": "2025-12-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/texas-woman-sentenced-quarter-million-dollar-covid-fraud",
+"title": "Texas Woman Sentenced for Quarter Million Dollar COVID Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.453296+00:00",
+"day": "2025-12-17",
+"bf": 1
+}
+]

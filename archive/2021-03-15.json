@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/tech-executive-pleads-guilty-wire-fraud-and-money-laundering-connection-ppp-loans",
+"title": "Tech Executive Pleads Guilty to Wire Fraud and Money Laundering in Connection with PPP Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-03-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.460092+00:00",
+"day": "2021-03-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/three-former-orangeburg-county-sheriff-s-office-deputies-sentenced-federal-prison-their",
+"title": "Three Former Orangeburg County Sheriff’s Office Deputies Sentenced to Federal Prison for Their Roles in Narcotics Conspiracies and Visa Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-03-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.432759+00:00",
+"day": "2021-03-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/washington-state-tech-executive-pleads-guilty-wire-fraud-and-money-laundering",
+"title": "Washington State tech executive pleads guilty to wire fraud and money laundering in connection with PPP loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-03-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.460036+00:00",
+"day": "2021-03-15",
+"bf": 1
+}
+]

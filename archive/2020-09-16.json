@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndil/pr/former-illinois-state-senator-pleads-guilty-federal-tax-charge",
+"title": "Former Illinois State Senator Pleads Guilty to Federal Tax Charge",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-09-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.512121+00:00",
+"day": "2020-09-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-paraguayan-congresswoman-and-husband-admit-roles-international-money-laundering",
+"title": "Former Paraguayan Congresswoman and Husband Admit Roles in International Money Laundering Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-09-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.512213+00:00",
+"day": "2020-09-16",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/state-employee-charged-over-1-million-unemployment-fraud-scheme",
+"title": "State Employee Charged in Over $1 million Unemployment Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-05-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.562936+00:00",
+"day": "2022-05-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/former-phoenixville-area-school-district-finance-director-sentenced-over-one-year",
+"title": "Former Phoenixville-Area School District Finance Director Sentenced to Over One Year in Prison For Embezzling District Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2022-05-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.422717+00:00",
+"day": "2022-05-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtx/pr/18-arrested-charged-east-texas-paycheck-protection-program-related-fraud",
+"title": "18 Arrested, Charged in East Texas Paycheck Protection Program-Related Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-05-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.562997+00:00",
+"day": "2022-05-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdky/pr/greene-county-woman-sentenced-federal-prison-cares-act-fraud",
+"title": "Greene County Woman Sentenced to Federal Prison for CARES Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-05-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.422681+00:00",
+"day": "2022-05-18",
+"bf": 1
+}
+]

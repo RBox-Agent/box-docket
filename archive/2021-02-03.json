@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdil/pr/former-illinois-state-senator-gubernatorial-candidate-sam-mccann-indicted-alleged",
+"title": "Former Illinois State Senator, Gubernatorial Candidate Sam McCann Indicted for Alleged Fraudulent Use of Campaign Funds, Money Laundering, Tax Evasion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2021-02-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.399560+00:00",
+"day": "2021-02-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdil/pr/springfield-woman-indicted-charges-fraud-related-small-business-administration-covid-19",
+"title": "Springfield Woman Indicted on Charges of Fraud Related to Small Business Administration COVID-19 Disaster Loan Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-02-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.399664+00:00",
+"day": "2021-02-03",
+"bf": 1
+}
+]

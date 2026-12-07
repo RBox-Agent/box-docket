@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/woman-sentenced-over-five-years-covid-19-relief-fraud-scheme",
+"title": "Woman Sentenced to Over Five Years for COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.439958+00:00",
+"day": "2022-04-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/former-state-employee-sentenced-two-years-prison-role-2-million-scheme-defraud-office",
+"title": "Former State Employee Sentenced to Two Years in Prison for Role in $2 Million Scheme to Defraud the Office of AIDS",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.440029+00:00",
+"day": "2022-04-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/former-deputy-sheriff-pleads-guilty-making-false-statement",
+"title": "Former Deputy Sheriff Pleads Guilty to Making False Statement",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-04-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.574213+00:00",
+"day": "2022-04-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/boston-police-officer-agrees-plead-guilty-tax-charge",
+"title": "Boston Police Officer Agrees to Plead Guilty to Tax Charge",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-04-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.440081+00:00",
+"day": "2022-04-07",
+"bf": 1
+}
+]

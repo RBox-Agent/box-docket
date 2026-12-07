@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/sheriff-and-three-men-charged-bribery-scheme-involving-purchase-law-enforcement-badges-and",
+"title": "Sheriff and Three Men Charged in Bribery Scheme Involving Purchase of Law-Enforcement Badges and Credentials",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-06-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.438546+00:00",
+"day": "2023-06-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/virginia-sheriff-three-others-indicted-federal-bribery-charges",
+"title": "Virginia Sheriff, Three Others Indicted on Federal Bribery Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-06-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.438587+00:00",
+"day": "2023-06-29",
+"bf": 1
+}
+]

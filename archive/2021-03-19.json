@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndil/pr/federal-jury-convicts-former-mayor-portage-ind-bribery-charge",
+"title": "Federal Jury Convicts Former Mayor of Portage, Ind., on Bribery Charge",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2021-03-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.485980+00:00",
+"day": "2021-03-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/abel-nazario-qui-ones-pr-senator-and-former-mayor-yauco-sentenced-18-months-false",
+"title": "Abel Nazario-Quiñones, PR Senator And Former Mayor Of Yauco Sentenced To 18 Months For False Statements",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-03-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.383809+00:00",
+"day": "2021-03-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/bar-owner-charged-fraudulently-receiving-funds-cares-act-program",
+"title": "Bar owner charged with fraudulently receiving funds from CARES Act program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-03-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.485913+00:00",
+"day": "2021-03-19",
+"bf": 1
+}
+]

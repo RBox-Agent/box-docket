@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndil/pr/suburban-chicago-businessman-charged-covid-relief-fraud-0",
+"title": "Suburban Chicago Businessman Charged with COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-01-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.424639+00:00",
+"day": "2021-01-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-newark-police-officer-sentenced-nine-years-prison-conspiracy-defraud-newark",
+"title": "Former Newark Police Officer Sentenced to Nine Years in Prison for Conspiracy to Defraud Newark Conservation and Development Corporation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-01-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.424705+00:00",
+"day": "2021-01-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/two-oregon-men-face-federal-charges-pocketing-millions-covid-relief-fraud-scheme",
+"title": "Two Oregon Men Face Federal Charges for Pocketing Millions in Covid-Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2021-01-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.567224+00:00",
+"day": "2021-01-07",
+"bf": 1
+}
+]

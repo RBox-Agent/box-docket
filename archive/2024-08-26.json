@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/two-correctional-officers-indicted-civil-rights-violation-and-conspiracy-obstruct",
+"title": "Two Correctional Officers Indicted for Civil Rights Violation and Conspiracy to Obstruct Justice in Connection with Assault o Pretrial Detainee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-08-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.571511+00:00",
+"day": "2024-08-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/32-individuals-indicted-pandemic-unemployment-assistance-pua-fraud",
+"title": "32 Individuals Indicted for Pandemic Unemployment Assistance (PUA) Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-08-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.464100+00:00",
+"day": "2024-08-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/former-willard-mayor-sentenced-300000-fraud-scheme",
+"title": "Former Willard Mayor Sentenced for $300,000 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-08-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.571548+00:00",
+"day": "2024-08-26",
+"bf": 1
+}
+]

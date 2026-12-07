@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/nevada-woman-pleads-guilty-fraudulently-seeking-nearly-100m-covid-19-employment-tax-credits",
+"title": "Nevada Woman Pleads Guilty to Fraudulently Seeking Nearly $100M in COVID-19 Employment Tax Credits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-02-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.595336+00:00",
+"day": "2025-02-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/convicted-felon-admits-defrauding-covid-19-programs-while-supervised-release",
+"title": "Convicted Felon Admits To Defrauding COVID-19 Programs While On Supervised Release",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-02-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.395315+00:00",
+"day": "2025-02-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/las-vegas-woman-pleads-guilty-fraudulently-seeking-nearly-100m-covid-19-employment-tax",
+"title": "Las Vegas Woman Pleads Guilty To Fraudulently Seeking Nearly $100M In COVID-19 Employment Tax Credits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-02-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.395239+00:00",
+"day": "2025-02-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdar/pr/hot-spring-county-sheriff-pleads-guilty-concealing-material-fact-governmental-agency",
+"title": "Hot Spring County Sheriff Pleads Guilty to Concealing a Material Fact from a Governmental Agency",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-02-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.395372+00:00",
+"day": "2025-02-14",
+"bf": 1
+}
+]

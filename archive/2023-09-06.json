@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdil/pr/three-peoria-men-sentenced-paycheck-protection-program-fraud",
+"title": "Three Peoria Men Sentenced for Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-09-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.509206+00:00",
+"day": "2023-09-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/stoughton-man-sentenced-bank-fraud-scheme-related-covid-19-pandemic-assistance",
+"title": "Stoughton Man Sentenced for Bank Fraud Scheme Related to COVID-19 Pandemic Assistance",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-09-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.429482+00:00",
+"day": "2023-09-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/three-former-toledo-city-council-members-sentenced-accepting-bribery-payments",
+"title": "Three Former Toledo City Council Members Sentenced for Accepting Bribery Payments",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-09-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.429532+00:00",
+"day": "2023-09-06",
+"bf": 1
+}
+]

@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/jacksonville-man-indicted-defrauding-investors-and-obtaining-fraudulent-paycheck",
+"title": "Jacksonville Man Indicted For Defrauding Investors And Obtaining Fraudulent Paycheck Protection Program Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-07-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.545682+00:00",
+"day": "2024-07-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndin/pr/former-asset-manager-director-south-bend-housing-authority-sentenced-135-months-prison",
+"title": "Former Asset Manager Director of South Bend Housing Authority Sentenced to 135 Months in Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-07-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.545789+00:00",
+"day": "2024-07-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/albany-man-sentenced-prison-pandemic-relief-fraud",
+"title": "Albany Man Sentenced to Prison for Pandemic Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-07-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.512009+00:00",
+"day": "2024-07-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/florida-man-sentenced-three-years-prison-fraudulently-obtaining-24-million-cares-act",
+"title": "Florida Man Sentenced to Three Years in Prison for Fraudulently Obtaining $2.4 Million in CARES Act Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-07-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.511970+00:00",
+"day": "2024-07-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/kanawha-county-woman-sentenced-prison-covid-19-relief-fraud-scheme",
+"title": "Kanawha County Woman Sentenced to Prison for COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-07-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.511907+00:00",
+"day": "2024-07-25",
+"bf": 1
+}
+]

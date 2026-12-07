@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndia/pr/dubuque-man-sentenced-federal-prison-covid-19-related-unemployment-fraud",
+"title": "Dubuque Man Sentenced to Federal Prison for COVID-19 Related Unemployment Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-11-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.451455+00:00",
+"day": "2026-11-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndwv/pr/former-berkeley-county-sheriffs-office-employee-admits-guilt-multi-million-dollar",
+"title": "Former Berkeley County Sheriff’s Office Employee Admits Guilt in Multi-Million-Dollar Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2026-11-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.451289+00:00",
+"day": "2026-11-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/former-police-officer-admits-failing-report-death-and-pocketing-nearly-300000-stolen",
+"title": "Former Police Officer Admits Failing to Report Death and Pocketing Nearly $300,000 in Stolen Government Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2026-11-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.451424+00:00",
+"day": "2026-11-03",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/four-former-georgia-correctional-officers-sentenced-assaults-inmate-and-cover",
+"title": "Four Former Georgia Correctional Officers Sentenced for Assaults on Inmate and Cover-Up",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-09-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.538987+00:00",
+"day": "2022-09-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edar/pr/former-craighead-county-clerk-sentenced-57-months-prison-wire-fraud",
+"title": "Former Craighead County Clerk Sentenced to 57 Months In Prison for Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-09-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.565117+00:00",
+"day": "2022-09-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ednc/pr/former-spring-lake-public-official-pleads-guilty-embezzling-over-half-million-dollars",
+"title": "Former Spring Lake Public Official Pleads Guilty to Embezzling Over Half a Million Dollars from Town",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-09-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.565072+00:00",
+"day": "2022-09-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/kissimmee-man-pleads-guilty-covid-relief-fraud-charges",
+"title": "Kissimmee Man Pleads Guilty To COVID Relief Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-09-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.539027+00:00",
+"day": "2022-09-21",
+"bf": 1
+}
+]

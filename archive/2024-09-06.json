@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/nevada-man-convicted-112m-covid-19-fraud",
+"title": "Nevada Man Convicted of $11.2M COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.436936+00:00",
+"day": "2024-09-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-district-columbia-public-school-employee-and-government-contractor-indicted",
+"title": "Former District of Columbia Public School Employee and Government Contractor Indicted in Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-09-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.504428+00:00",
+"day": "2024-09-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/nevada-man-convicted-112-million-covid-19-fraud",
+"title": "Nevada Man Convicted Of $11.2 Million COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.436974+00:00",
+"day": "2024-09-06",
+"bf": 1
+}
+]

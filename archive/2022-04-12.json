@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/stoneham-man-sentenced-identity-theft-and-fraud-related-covid-19-pandemic-unemployment",
+"title": "Stoneham Man Sentenced for Identity Theft and Fraud Related to COVID-19 Pandemic Unemployment Assistance",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.379673+00:00",
+"day": "2022-04-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndca/pr/two-santa-clara-county-executives-charged-specialty-occupation-visa-fraud",
+"title": "Two Santa Clara County Executives Charged With “Specialty Occupation” Visa Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-04-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.481345+00:00",
+"day": "2022-04-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/new-york-lieutenant-governor-brian-benjamin-charged-bribery-and-related-offenses",
+"title": "New York Lieutenant Governor Brian Benjamin Charged With Bribery And Related Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2022-04-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.379609+00:00",
+"day": "2022-04-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/former-corrections-officer-sentenced-smuggling-contraband-jail",
+"title": "Former Corrections Officer Sentenced for Smuggling Contraband into Jail",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.379720+00:00",
+"day": "2022-04-12",
+"bf": 1
+}
+]

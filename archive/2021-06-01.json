@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/parolee-pleads-guilty-jailhouse-covid-19-unemployment-benefits-fraud",
+"title": "Parolee Pleads Guilty to Jailhouse COVID-19 Unemployment Benefits Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.592177+00:00",
+"day": "2021-06-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edwi/pr/federal-and-state-officials-advise-covid-19-vaccine-providers-wisconsin-individuals",
+"title": "FEDERAL AND STATE OFFICIALS ADVISE COVID-19 VACCINE PROVIDERS IN WISCONSIN THAT INDIVIDUALS SEEKING VACCINATIONS CANNOT BE CHARGED",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.592028+00:00",
+"day": "2021-06-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/boston-police-officer-pleads-guilty-overtime-fraud",
+"title": "Boston Police Officer Pleads Guilty to Overtime Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.592131+00:00",
+"day": "2021-06-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-police-sergeant-pleads-guilty-overtime-fraud-scheme",
+"title": "Former Boston Police Sergeant Pleads Guilty to Overtime Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.592220+00:00",
+"day": "2021-06-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwi/pr/federal-state-officials-advise-covid-19-vaccine-providers-wisconsin-individuals-seeking",
+"title": "Federal &amp; State Officials Advise COVID-19 Vaccine Providers in Wisconsin That Individuals Seeking Vaccinations Cannot Be Charged",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.592095+00:00",
+"day": "2021-06-01",
+"bf": 1
+}
+]

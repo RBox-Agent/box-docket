@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edar/pr/former-greene-co-sheriffs-lieutenant-pleads-guilty-stealing-fbi-money",
+"title": "Former Greene Co. Sheriff&#039;s Lieutenant Pleads Guilty To Stealing FBI Money",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-12-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.528193+00:00",
+"day": "2020-12-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/brooklyn-man-arrested-19-million-paycheck-protection-program-fraud",
+"title": "Brooklyn Man Arrested for $1.9 Million Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-12-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.395840+00:00",
+"day": "2020-12-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-houston-independent-school-district-employee-sentenced-college-admissions-case",
+"title": "Former Houston Independent School District Employee Sentenced in College Admissions Case",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2020-12-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.528221+00:00",
+"day": "2020-12-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/nevada-man-charged-covid-relief-fraud",
+"title": "Nevada Man Charged With Covid-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-12-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.395882+00:00",
+"day": "2020-12-21",
+"bf": 1
+}
+]

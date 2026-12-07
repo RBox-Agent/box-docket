@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-taylor-mayor-pleads-guilty-bribery-conspiracy-and-wire-fraud",
+"title": "Former Taylor Mayor pleads guilty to Bribery Conspiracy and Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-08-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.546169+00:00",
+"day": "2023-08-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/man-charged-defrauding-elderly-homeowners-and-covid-19-relief-programs",
+"title": "Man Charged with Defrauding Elderly Homeowners and COVID-19 Relief Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-08-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.546095+00:00",
+"day": "2023-08-22",
+"bf": 1
+}
+]

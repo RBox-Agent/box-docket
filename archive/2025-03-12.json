@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/tennessee-woman-pleads-guilty-covid-19-employment-tax-credit-scheme",
+"title": "Tennessee Woman Pleads Guilty to COVID-19 Employment Tax Credit Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-03-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.346421+00:00",
+"day": "2025-03-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/chester-woman-charged-pandemic-fraud-scheme",
+"title": "Chester Woman Charged With Pandemic Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-03-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.346310+00:00",
+"day": "2025-03-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-me/pr/lewiston-man-sentenced-fraudulently-obtaining-20833-ppp-loan-during-pandemic",
+"title": "Lewiston Man Sentenced for Fraudulently Obtaining $20,833 PPP Loan During Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-03-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.346367+00:00",
+"day": "2025-03-12",
+"bf": 1
+}
+]

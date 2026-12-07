@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/california-man-charged-federal-cares-act-fraud",
+"title": "California Man Charged with Federal Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-03-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.428425+00:00",
+"day": "2024-03-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/long-island-man-sentenced-10-years-prison-sprawling-covid-19-loan-fraud",
+"title": "Long Island Man Sentenced to 10 Years in Prison for Sprawling COVID-19 Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.564431+00:00",
+"day": "2024-03-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/retired-boston-police-captain-found-guilty-overtime-fraud-scheme",
+"title": "Retired Boston Police Captain Found Guilty of Overtime Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-03-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.428389+00:00",
+"day": "2024-03-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/stoughton-man-pleads-guilty-brank-and-wire-fraud-scheme-related-covid-19-pandemic",
+"title": "Stoughton Man Pleads Guilty to Brank and Wire Fraud Scheme Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.564375+00:00",
+"day": "2024-03-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdga/pr/inmate-guilty-pandemic-fraud-during-incarceration-sent-back-prison",
+"title": "Inmate Guilty of Pandemic Fraud During Incarceration Sent Back to Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-03-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.428512+00:00",
+"day": "2024-03-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/former-sc-police-chief-sentenced-cyberstalking-and-threats-multi-victim-sextortion",
+"title": "Former S.C. Police Chief Sentenced for Cyberstalking and Threats in Multi-Victim Sextortion Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-03-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.564484+00:00",
+"day": "2024-03-15",
+"bf": 1
+}
+]

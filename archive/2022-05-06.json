@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-puerto-rico-mayors-arrested-and-charged-accepting-bribes",
+"title": "Two Puerto Rico Mayors Arrested and Charged with Accepting Bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.360700+00:00",
+"day": "2022-05-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtx/pr/bowie-county-man-guilty-5-million-covid-relief-fraud",
+"title": "Bowie County Man Guilty of $5 Million COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2022-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.360859+00:00",
+"day": "2022-05-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nd/pr/us-attorney-s-office-reaches-ada-settlement-milnor-public-school-district",
+"title": "U.S. Attorney’s Office Reaches ADA Settlement with Milnor Public School District",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2022-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.360788+00:00",
+"day": "2022-05-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/two-florida-men-sentenced-ten-and-six-and-half-years-prison-roles-massive-covid-19",
+"title": "Two Florida Men Sentenced to Ten and Six and a Half Years in Prison for Roles in Massive COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.483033+00:00",
+"day": "2022-05-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/greene-county-commissioner-revenue-resigns-and-pleads-guilty",
+"title": "Greene County Commissioner of Revenue Resigns and Pleads Guilty",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.482962+00:00",
+"day": "2022-05-06",
+"bf": 1
+}
+]

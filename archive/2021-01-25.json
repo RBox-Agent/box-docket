@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/former-la-city-councilman-mitch-englander-ordered-serve-14-months-federal-prison",
+"title": "Former L.A. City Councilman Mitch Englander Ordered to Serve 14 Months in Federal Prison for Scheming to Obstruct Corruption Probe",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2021-01-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.584081+00:00",
+"day": "2021-01-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/alaska-man-who-conspired-set-fire-seattle-police-east-precinct-pleads-guilty",
+"title": "Alaska man who conspired to set fire to the Seattle Police East Precinct pleads guilty",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-01-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.584140+00:00",
+"day": "2021-01-25",
+"bf": 1
+}
+]

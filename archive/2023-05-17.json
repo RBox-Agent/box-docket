@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ednc/pr/former-corrections-officer-sentenced-12-months-bribery-and-contraband-scheme",
+"title": "Former Corrections Officer Sentenced to 12 Months for Bribery and Contraband Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-05-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.442524+00:00",
+"day": "2023-05-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdil/pr/pinckneyville-correctional-officers-indicted-excessive-force-and-obstruction-justice",
+"title": "Pinckneyville Correctional Officers Indicted for Excessive Force and Obstruction of Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-05-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.593228+00:00",
+"day": "2023-05-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/state-representative-pleads-guilty-willfully-making-false-statements-federal-income",
+"title": "State Representative Pleads Guilty to Willfully Making False Statements on a Federal Income Tax Return",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-05-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.593298+00:00",
+"day": "2023-05-17",
+"bf": 1
+}
+]

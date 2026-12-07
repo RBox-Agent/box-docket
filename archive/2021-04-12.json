@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/wisconsin-man-pleads-guilty-covid-relief-fraud",
+"title": "Wisconsin Man Pleads Guilty to COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-04-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.576921+00:00",
+"day": "2021-04-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/two-plead-guilty-covid-19-unemployment-benefit-fraud-scheme",
+"title": "Two Plead Guilty in COVID-19 Unemployment Benefit Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-04-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.577017+00:00",
+"day": "2021-04-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/former-bridgeport-police-chief-sentenced-prison-scheme-rig-city-s-police-chief-search",
+"title": "Former Bridgeport Police Chief Sentenced To Prison For Scheme To Rig City’s Police Chief Search",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-04-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.576857+00:00",
+"day": "2021-04-12",
+"bf": 1
+}
+]

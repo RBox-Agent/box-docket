@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/plymouth-woman-arrested-paycheck-protection-program-fraud",
+"title": "Plymouth Woman Arrested for Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-05-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.551965+00:00",
+"day": "2024-05-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/former-albany-county-employee-sentenced-stealing-government-funds",
+"title": "Former Albany County Employee Sentenced for Stealing Government Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-05-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.357528+00:00",
+"day": "2024-05-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ne/pr/omaha-man-sentenced-covid-19-relief-program-fraud-0",
+"title": "Omaha Man Sentenced for COVID-19 Relief Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-05-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.357567+00:00",
+"day": "2024-05-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/former-memphis-police-officer-charged-federal-civil-rights-kidnapping-and-weapons",
+"title": "Former Memphis Police Officer Charged with Federal Civil Rights, Kidnapping and Weapons Offenses Related to Fatal Shooting",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-05-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.357484+00:00",
+"day": "2024-05-08",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/former-st-ann-police-officer-indicted-federal-civil-rights-charges-causing-bodily",
+"title": "Former St. Ann Police Officer Indicted on Federal Civil Rights Charges for Causing Bodily Injury to an Individual",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-08-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.561114+00:00",
+"day": "2020-08-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/ex-correctional-officer-sentenced-federal-prison-accepting-bribes",
+"title": "Ex-correctional officer sentenced to federal prison for accepting bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-08-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.539978+00:00",
+"day": "2020-08-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/former-meridian-police-officer-charged-federally-extortion",
+"title": "Former Meridian Police Officer Charged Federally with Extortion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-08-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.540026+00:00",
+"day": "2020-08-13",
+"bf": 1
+}
+]

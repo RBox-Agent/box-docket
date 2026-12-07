@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-de/pr/former-police-officer-pleads-guilty-ppp-fraud-0",
+"title": "Former Police Officer Pleads Guilty to PPP Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-02-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.531039+00:00",
+"day": "2024-02-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/former-assistant-superintendent-and-former-it-director-patterson-joint-unified-school",
+"title": "Former Assistant Superintendent and Former IT Director of Patterson Joint Unified School District Plead Guilty to $1 Million Embezzlement Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "charged",
+"pub": "2024-02-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.498735+00:00",
+"day": "2024-02-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/fall-river-police-officer-found-guilty-assaulting-man-custody",
+"title": "Fall River Police Officer Found Guilty of Assaulting Man in Custody",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-02-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.498778+00:00",
+"day": "2024-02-01",
+"bf": 1
+}
+]

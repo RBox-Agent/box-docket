@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-reaches-agreement-city-springfield-reform-police-department-s",
+"title": "Justice Department Reaches Agreement with City of Springfield to Reform Police Department’s Unconstitutional Practices",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2022-04-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.345285+00:00",
+"day": "2022-04-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/agreement-reached-city-springfield-reforming-its-police-department-s-unconstitutional",
+"title": "Agreement Reached with City of Springfield Reforming its Police Department’s Unconstitutional Practices",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2022-04-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.345150+00:00",
+"day": "2022-04-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mt/pr/shepherd-restaurant-owner-sentenced-covid-relief-fraud-forfeited-vintage-vehicles-bought",
+"title": "Shepherd restaurant owner sentenced for COVID relief fraud; forfeited vintage vehicles bought with business loan aid",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.345362+00:00",
+"day": "2022-04-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/woman-pleads-guilty-pandemic-related-fraud",
+"title": "Woman Pleads Guilty to Pandemic Related Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.345021+00:00",
+"day": "2022-04-13",
+"bf": 1
+}
+]

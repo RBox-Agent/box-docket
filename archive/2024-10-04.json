@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-las-vegas-city-councilwoman-convicted-charity-fraud-scheme",
+"title": "Former Las Vegas City Councilwoman Convicted In Charity Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-10-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.466952+00:00",
+"day": "2024-10-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/former-los-angeles-deputy-mayor-sentenced-12-years-prison-racketeering-conspiracy",
+"title": "Former Los Angeles Deputy Mayor Sentenced to 12 Years in Prison for Racketeering Conspiracy that Corrupted City Real Estate Projects",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-10-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.467021+00:00",
+"day": "2024-10-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/san-diego-restaurant-owner-convicted-tax-and-covid-relief-fraud-schemes",
+"title": "San Diego Restaurant Owner Convicted of Tax and COVID-Relief Fraud Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-10-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.464341+00:00",
+"day": "2024-10-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtx/pr/texas-couple-sentenced-federal-prison-covid-era-ppp-loan-fraud",
+"title": "Texas Couple Sentenced to Federal Prison for COVID-Era PPP Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-10-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.464236+00:00",
+"day": "2024-10-04",
+"bf": 1
+}
+]

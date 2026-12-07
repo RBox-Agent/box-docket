@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-former-corrections-officers-plead-guilty-federal-civil-rights-charges-connection-death",
+"title": "Two Former Corrections Officers Plead Guilty to Federal Civil Rights Charges in Connection with Death of Inmate at West Virginia Jail",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-11-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.449776+00:00",
+"day": "2023-11-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdal/pr/former-alabama-sheriffs-deputy-charged-federal-civil-rights-offense-excessive-force",
+"title": "Former Alabama Sheriff’s Deputy Charged with Federal Civil Rights Offense for Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-11-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.393146+00:00",
+"day": "2023-11-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/atlanta-penitentiary-guard-pleads-guilty-theft-inmate-and-ppp-fraud",
+"title": "Atlanta penitentiary guard pleads guilty to theft from an inmate and PPP fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.449710+00:00",
+"day": "2023-11-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/former-school-board-member-convicted",
+"title": "Former school board member convicted",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2023-11-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.393165+00:00",
+"day": "2023-11-03",
+"bf": 1
+}
+]

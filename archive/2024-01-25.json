@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ednc/pr/two-plead-guilty-scheme-steal-more-850000-covid-19-housing-assistance-funds",
+"title": "Two Plead Guilty in Scheme to Steal More than $850,000 in COVID-19 Housing Assistance Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-01-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.414097+00:00",
+"day": "2024-01-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndia/pr/armed-felon-who-fled-police-high-speed-sentenced-more-4-years-federal-prison",
+"title": "Armed Felon Who Fled Police at High Speed Sentenced to More Than 4 Years in Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.412423+00:00",
+"day": "2024-01-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/former-toledo-city-council-member-sentenced-extortion",
+"title": "Former Toledo City Council Member Sentenced for Extortion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-01-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.414134+00:00",
+"day": "2024-01-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/former-marlboro-county-sheriff-and-deputy-indicted-use-excessive-force",
+"title": "Former Marlboro County Sheriff and Deputy Indicted for Use of Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-01-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.414028+00:00",
+"day": "2024-01-25",
+"bf": 1
+}
+]

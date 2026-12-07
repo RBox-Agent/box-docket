@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdga/pr/georgia-inmate-sentenced-orchestrating-pandemic-unemployment-fraud-scheme-jail",
+"title": "Georgia Inmate Sentenced for Orchestrating Pandemic Unemployment Fraud Scheme From Jail",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-02-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.410161+00:00",
+"day": "2023-02-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdla/pr/springfield-man-pleads-guilty-federal-court-wire-fraud-connection-fraudulent-scheme",
+"title": "Springfield Man Pleads Guilty in Federal Court to Wire Fraud in Connection with Fraudulent Scheme to Obtain Pandemic Unemployment Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-02-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.410203+00:00",
+"day": "2023-02-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/former-mayor-aguas-buenas-pleaded-guilty-accepting-bribes",
+"title": "Former Mayor of Aguas Buenas Pleaded Guilty for Accepting Bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-02-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.574305+00:00",
+"day": "2023-02-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/former-puerto-rico-senator-and-former-mayor-yauco-sentenced-18-months-imprisonment",
+"title": "Former Puerto Rico Senator and Former Mayor of Yauco Sentenced to 18 Months of Imprisonment for Misappropriation of Municipal Funds to Finance His 2016 Senatorial Campaign",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-02-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.574445+00:00",
+"day": "2023-02-10",
+"bf": 1
+}
+]

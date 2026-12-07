@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/statement-deputy-attorney-general-todd-blanche-investigation-intelligence-leak",
+"title": "Statement of Deputy Attorney General Todd Blanche on Investigation into Intelligence Leak",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "investigated",
+"pub": "2025-03-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.544021+00:00",
+"day": "2025-03-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/former-culpeper-sheriff-sentenced-10-years-federal-bribery-charges",
+"title": "Former Culpeper Sheriff Sentenced to 10 Years on Federal Bribery Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-03-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.543952+00:00",
+"day": "2025-03-21",
+"bf": 1
+}
+]

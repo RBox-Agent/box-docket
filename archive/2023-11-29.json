@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/maryland-man-charged-committing-115-million-covid-19-pandemic-fraud",
+"title": "Maryland Man Charged With Committing $11.5 Million In Covid-19 Pandemic Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-11-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.348417+00:00",
+"day": "2023-11-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndwv/pr/bridgeport-man-sentenced-taking-nearly-650000-covid-relief-funds",
+"title": "Bridgeport man sentenced for taking nearly $650,000 in COVID Relief funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.348494+00:00",
+"day": "2023-11-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdky/pr/louisville-man-sentenced-federal-prison-cares-act-fraud",
+"title": "Louisville Man Sentenced to Federal Prison for CARES Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.348446+00:00",
+"day": "2023-11-29",
+"bf": 1
+}
+]

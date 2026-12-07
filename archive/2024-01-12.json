@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/former-fci-beckley-correctional-officer-pleads-guilty-contraband-crime",
+"title": "Former FCI Beckley Correctional Officer Pleads Guilty to Contraband Crime",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.458480+00:00",
+"day": "2024-01-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/former-shreveport-police-officer-pleads-guilty-charge-wire-fraud",
+"title": "Former Shreveport Police Officer Pleads Guilty to Charge of Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-01-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.458525+00:00",
+"day": "2024-01-12",
+"bf": 1
+}
+]

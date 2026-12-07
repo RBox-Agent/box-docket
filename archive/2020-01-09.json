@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-state-senator-s-accountant-sentenced-tax-fraud",
+"title": "Former State Senator’s Accountant Sentenced for Tax Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2020-01-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.570051+00:00",
+"day": "2020-01-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-newark-police-officer-admits-bribery-and-assisting-preparing-false-federal-tax",
+"title": "Former Newark Police Officer Admits Bribery And Assisting In Preparing False Federal Tax Return",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2020-01-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.570014+00:00",
+"day": "2020-01-09",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/former-illinois-police-officer-sentenced-assaulting-handcuffed-man",
+"title": "Former Illinois Police Officer Sentenced for Assaulting Handcuffed Man",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-05-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.461566+00:00",
+"day": "2025-05-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/las-vegas-man-pleads-guilty-pandemic-fraud-conspiracy",
+"title": "Las Vegas Man Pleads Guilty in Pandemic Fraud Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-05-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.492766+00:00",
+"day": "2025-05-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/kansas-city-woman-sentenced-covid-19-scheme",
+"title": "Kansas City Woman Sentenced for COVID-19 Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-05-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.461702+00:00",
+"day": "2025-05-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/mooresville-man-sentenced-prison-defrauding-investors-and-stealing-millions-covid",
+"title": "Mooresville Man Sentenced To Prison For Defrauding Investors And Stealing Millions in COVID Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-05-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.461663+00:00",
+"day": "2025-05-22",
+"bf": 1
+}
+]

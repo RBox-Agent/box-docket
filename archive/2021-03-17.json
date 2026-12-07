@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/tax-preparer-charged-covid-19-loan-fraud",
+"title": "Tax Preparer Charged with COVID-19 Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-03-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.561903+00:00",
+"day": "2021-03-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/ex-federal-correctional-officer-sentenced-15-months-prison-taking-over-15000-bribes-and",
+"title": "Ex-Federal Correctional Officer Sentenced to 15 Months in Prison for Taking Over $15,000 in Bribes and Smuggling Contraband for Inmates",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-03-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.561994+00:00",
+"day": "2021-03-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/defendant-charged-14-million-covid-19-fraud-scheme",
+"title": "Defendant Charged In $1.4 Million Covid-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-03-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.561953+00:00",
+"day": "2021-03-17",
+"bf": 1
+}
+]

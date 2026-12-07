@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/former-richmond-city-employee-pleads-guilty-fraudulently-diverting-social-services",
+"title": "Former Richmond City Employee Pleads Guilty to Fraudulently Diverting Social Services Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-06-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.576471+00:00",
+"day": "2021-06-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/former-mexican-governor-sent-us-prison-money-laundering",
+"title": "Former Mexican governor sent to US prison for money laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "reported",
+"pub": "2021-06-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.464549+00:00",
+"day": "2021-06-23",
+"bf": 1
+}
+]

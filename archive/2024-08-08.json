@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-west-virginia-corrections-officers-plead-guilty-federal-civil-rights-charges",
+"title": "Former West Virginia Corrections Officers Plead Guilty to Federal Civil Rights Charges in Connection with Death of Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-08-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.522659+00:00",
+"day": "2024-08-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/memphis-man-sentenced-defrauding-covid-19-relief-fund-more-2000000",
+"title": "Memphis Man Sentenced for Defrauding COVID-19 Relief Fund of More Than $2,000,000",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-08-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.522577+00:00",
+"day": "2024-08-08",
+"bf": 1
+}
+]

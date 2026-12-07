@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/former-amtrak-employee-sentenced-over-2-years-prison-crimes-including-near-1-million",
+"title": "Former Amtrak Employee Sentenced to Over 2 Years in Prison for Crimes, Including Near-$1 Million COVID Jobless Benefits Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-07-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.474299+00:00",
+"day": "2025-07-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdil/pr/rossi-sentenced-additional-three-years-prison-healthcare-fraud-related-covid-testing-0",
+"title": "Rossi Sentenced to an Additional Three Years in Prison for Healthcare Fraud Related to COVID Testing",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-07-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.474364+00:00",
+"day": "2025-07-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/former-new-york-city-police-officer-sentenced-40-years-imprisonment-sex-offenses",
+"title": "Former New York City Police Officer Sentenced to 40 Years’ Imprisonment for Sex Offenses Involving Minors",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-07-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.475104+00:00",
+"day": "2025-07-17",
+"bf": 1
+}
+]

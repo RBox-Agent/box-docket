@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/new-indictment-rico-case-against-former-la-city-councilman-jose-huizar-adds-5",
+"title": "New Indictment in RICO Case Against Former L.A. City Councilman Jose Huizar Adds 5 Defendants, Including a Former Deputy Mayor",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-11-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.406320+00:00",
+"day": "2020-11-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/correctional-officer-sentenced-27-months-federal-prison-prison-corruption-racketeering",
+"title": "Correctional Officer Sentenced to 27 Months in Federal Prison for Prison Corruption Racketeering Charge Related to Maryland Correctional Institute Jessup",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-11-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.346602+00:00",
+"day": "2020-11-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/former-prosecutor-and-police-chief-sentenced-framing-their-relative-crime-conceal-their",
+"title": "Former Prosecutor and Police Chief Sentenced for Framing Their Relative with a Crime to Conceal Their Own Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-11-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.346660+00:00",
+"day": "2020-11-30",
+"bf": 1
+}
+]

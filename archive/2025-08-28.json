@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-state-employee-pleads-guilty-bribery-conspiracy-involving-more-28-million",
+"title": "Former State Employee Pleads Guilty to Bribery Conspiracy Involving More Than $2.8 Million in Unemployment Insurance Assistance Funding",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-08-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.475561+00:00",
+"day": "2025-08-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/st-louis-sheriff-indicted-civil-rights-charge",
+"title": "St. Louis Sheriff Indicted on Civil Rights Charge",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2025-08-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.463574+00:00",
+"day": "2025-08-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-massachusetts-woman-arrested-fraudulent-receipt-emergency-rental-assistance-under",
+"title": "Former Massachusetts Woman Arrested for Fraudulent Receipt of Emergency Rental Assistance Under a COVID-19 Relief Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-08-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.420367+00:00",
+"day": "2025-08-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/tampa-man-pleads-guilty-stealing-over-500000-covid-relief-funds",
+"title": "Tampa Man Pleads Guilty To Stealing Over $500,000 In COVID Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-08-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.463666+00:00",
+"day": "2025-08-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndin/pr/south-bend-woman-ordered-repay-funds-ppp-loan-fraud",
+"title": "South Bend Woman Ordered to Repay Funds from PPP Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-08-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.475484+00:00",
+"day": "2025-08-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/kansas-city-woman-pleads-guilty-covid-19-fraud-and-identity-theft",
+"title": "Kansas City Woman Pleads Guilty to COVID-19 Fraud and Identity Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-08-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.463615+00:00",
+"day": "2025-08-28",
+"bf": 1
+}
+]

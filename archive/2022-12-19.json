@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/grand-jury-indicts-2-swatting-scheme-took-over-ring-doorbells-across-us-livestream",
+"title": "Grand Jury Indicts 2 in ‘Swatting’ Scheme that Took Over Ring Doorbells Across U.S. to Livestream Police Response to Fake Calls",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-12-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.462915+00:00",
+"day": "2022-12-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/dc-corrections-officer-charged-embezzlement",
+"title": "D.C. Corrections Officer Charged with Embezzlement",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-12-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.386640+00:00",
+"day": "2022-12-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/baltimore-man-pleads-guilty-wire-fraud-submitting-fraudulent-covid-19-cares-act-relief",
+"title": "Baltimore Man Pleads Guilty to Wire Fraud for Submitting Fraudulent COVID-19 CARES Act Relief Loan Applications",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-12-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.462808+00:00",
+"day": "2022-12-19",
+"bf": 1
+}
+]

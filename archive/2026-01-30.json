@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-massachusetts-state-senator-sentenced-one-year-prison-obstruction-justice-and",
+"title": "Former Massachusetts State Senator Sentenced to One Year in Prison for Obstruction of Justice and False Statements",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2026-01-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.565009+00:00",
+"day": "2026-01-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/third-georgia-state-representative-charged-pandemic-unemployment-fraud",
+"title": "Third Georgia State Representative charged with pandemic unemployment fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2026-01-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.423162+00:00",
+"day": "2026-01-30",
+"bf": 1
+}
+]

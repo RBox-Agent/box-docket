@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-eastern-kentucky-correctional-officer-pleads-guilty-assaulting-restrained-inmate",
+"title": "Former Eastern Kentucky Correctional Officer Pleads Guilty to Assaulting Restrained Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.386242+00:00",
+"day": "2022-08-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-statesboro-city-councilman-sentenced-prison-tax-evasion",
+"title": "Former Statesboro City Councilman Sentenced to Prison for Tax Evasion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-08-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.419595+00:00",
+"day": "2022-08-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/naples-felon-pleads-guilty-26-million-covid-relief-fraud-scheme",
+"title": "Naples Felon Pleads Guilty To $2.6 Million COVID Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.419528+00:00",
+"day": "2022-08-29",
+"bf": 1
+}
+]

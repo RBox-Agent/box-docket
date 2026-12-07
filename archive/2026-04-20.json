@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edny/pr/long-island-man-sentenced-prison-1-million-covid-19-fraud",
+"title": "Long Island Man Sentenced to Prison for $1 Million Covid-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-04-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.563927+00:00",
+"day": "2026-04-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/florida-woman-sentenced-18-months-imprisonment-covid-19-relief-program-fraud",
+"title": "Florida Woman Sentenced to 18 Months’ Imprisonment for COVID-19 Relief Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-04-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.369843+00:00",
+"day": "2026-04-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/former-north-charleston-councilmember-sentenced-two-years-probation-north-charleston",
+"title": "Former North Charleston Councilmember Sentenced to Two Years Probation in North Charleston Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-04-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.369903+00:00",
+"day": "2026-04-20",
+"bf": 1
+}
+]

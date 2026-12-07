@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-michigan-police-officer-pleads-guilty-federal-civil-rights-offense-using-excessive",
+"title": "Former Michigan Police Officer Pleads Guilty to Federal Civil Rights Offense for Using Excessive Force on Arrestee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.370974+00:00",
+"day": "2024-04-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/former-hendry-county-sheriffs-deputy-indicted-using-excessive-force-and-obstruction",
+"title": "Former Hendry County Sheriff’s Deputy Indicted For Using Excessive Force And Obstruction",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.508460+00:00",
+"day": "2024-04-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/local-business-owner-indicted-fraudulently-submitting-ppp-loan",
+"title": "Local business owner indicted for fraudulently submitting PPP loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-04-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.508387+00:00",
+"day": "2024-04-08",
+"bf": 1
+}
+]

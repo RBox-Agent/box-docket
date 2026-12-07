@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/former-state-official-indicted-arrested-school-construction-extortion-and-bribery-scheme",
+"title": "Former State Official Indicted, Arrested for School Construction Extortion and Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2024-05-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.450195+00:00",
+"day": "2024-05-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/massachusetts-business-owner-arrested-over-18-million-ppp-fraud",
+"title": "Massachusetts Business Owner Arrested for Over $18 Million PPP Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-05-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.531760+00:00",
+"day": "2024-05-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndin/pr/former-executive-director-south-bend-housing-authority-sentenced-108-months-prison",
+"title": "Former Executive Director of South Bend Housing Authority Sentenced to 108 Months in Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-05-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.450272+00:00",
+"day": "2024-05-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/former-fci-beckley-correctional-officer-sentenced-prison-contraband-crime",
+"title": "Former FCI Beckley Correctional Officer Sentenced to Prison for Contraband Crime",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-05-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.450374+00:00",
+"day": "2024-05-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdky/pr/louisville-woman-sentenced-over-1-year-federal-prison-cares-act-fraud",
+"title": "Louisville Woman Sentenced to Over 1 Year in Federal Prison for CARES Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-05-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.450414+00:00",
+"day": "2024-05-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/former-shreveport-police-officer-sentenced-wire-fraud-charge",
+"title": "Former Shreveport Police Officer Sentenced on Wire Fraud Charge",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-05-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.450320+00:00",
+"day": "2024-05-16",
+"bf": 1
+}
+]

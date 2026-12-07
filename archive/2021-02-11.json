@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/woman-first-nation-charged-misappropriating-monies-designed-covid-medical-provider-relief",
+"title": "Woman First in the Nation Charged with Misappropriating Monies Designed for COVID Medical Provider Relief",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-02-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.499288+00:00",
+"day": "2021-02-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/state-employee-pleads-guilty-2m-scheme-defraud-office-aids",
+"title": "State Employee Pleads Guilty to $2M Scheme to Defraud the Office of AIDS",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-02-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.337897+00:00",
+"day": "2021-02-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdpa/pr/westmoreland-county-woman-pleads-guilty-pandemic-unemployment-benefits-fraud",
+"title": "Westmoreland County Woman Pleads Guilty to Pandemic Unemployment Benefits Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-02-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.499341+00:00",
+"day": "2021-02-11",
+"bf": 1
+}
+]

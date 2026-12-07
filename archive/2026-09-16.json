@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/five-defendants-including-federal-corrections-officer-and-former-federal-corrections",
+"title": "Five Defendants, including a Federal Corrections Officer and a Former Federal Corrections Officer, Charged for Conspiring to Smuggle Contraband into Fort Dix Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-09-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.341129+00:00",
+"day": "2026-09-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/one-woman-sentenced-and-another-pleads-guilty-covid-19-fraud-schemes",
+"title": "One Woman Sentenced and Another Pleads Guilty in COVID-19 Fraud Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-09-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.557968+00:00",
+"day": "2026-09-16",
+"bf": 1
+}
+]

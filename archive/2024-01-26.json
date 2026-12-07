@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edky/pr/lexington-woman-sentenced-wire-fraud-and-money-laundering-related-covid-19-relief",
+"title": "Lexington Woman Sentenced for Wire Fraud and Money Laundering Related to COVID-19 Relief",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.433879+00:00",
+"day": "2024-01-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/former-scranton-police-officer-and-police-union-president-pleads-guilty-federal",
+"title": "Former Scranton Police Officer And Police Union President Pleads Guilty To Federal Program Fraud In Connection With Overtime Patrol Shifts At Scranton Area Housing Complexes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.590055+00:00",
+"day": "2024-01-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/luzerne-county-man-sentenced-three-years-imprisonment-covid-relief-and-credit-card",
+"title": "Luzerne County Man Sentenced To Three Years’ Imprisonment For Covid-Relief And Credit Card Fraud, And Identity Theft Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-01-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.433821+00:00",
+"day": "2024-01-26",
+"bf": 1
+}
+]

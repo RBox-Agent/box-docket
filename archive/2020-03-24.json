@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/former-veterans-affairs-police-officer-pleads-guilty-criminal-civil-rights-violation",
+"title": "Former Veterans Affairs Police Officer Pleads Guilty To Criminal Civil Rights Violation And Making False Entries In A Report",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-03-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.474639+00:00",
+"day": "2020-03-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/covid-19-fraud",
+"title": "COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2020-03-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.468836+00:00",
+"day": "2020-03-24",
+"bf": 1
+}
+]

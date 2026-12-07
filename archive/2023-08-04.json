@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/doctor-convicted-covid-19-health-care-fraud-scheme",
+"title": "Doctor Convicted for COVID-19 Health Care Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.422599+00:00",
+"day": "2023-08-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/two-charged-defrauding-buyer-personal-protective-equipment-during-height-covid-19",
+"title": "Two Charged with Defrauding Buyer of Personal Protective Equipment During Height of Covid-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.422560+00:00",
+"day": "2023-08-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/maryland-doctor-convicted-after-three-week-trial-covid-19-healthcare-fraud-scheme",
+"title": "Maryland Doctor Convicted After Three-Week Trial for COVID-19 Healthcare Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.422652+00:00",
+"day": "2023-08-04",
+"bf": 1
+}
+]

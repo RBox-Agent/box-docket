@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/sacramento-man-pleads-guilty-wire-fraud-and-aggravated-identity-theft-connection-covid",
+"title": "Sacramento Man Pleads Guilty to Wire Fraud and Aggravated Identity Theft in Connection with Covid-Related Unemployment Insurance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-09-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.444983+00:00",
+"day": "2025-09-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/baltimore-county-man-pleads-guilty-fraudulently-obtaining-more-half-million-dollars",
+"title": "Baltimore County Man Pleads Guilty to Fraudulently Obtaining More Than a Half Million Dollars in COVID-19 Cares Act Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-09-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.508522+00:00",
+"day": "2025-09-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/self-proclaimed-mayor-bissonnet-sentenced-10-years-sex-crimes",
+"title": "Self-proclaimed “Mayor of Bissonnet” sentenced to 10 years for sex crimes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-09-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.508575+00:00",
+"day": "2025-09-15",
+"bf": 1
+}
+]

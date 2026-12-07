@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-mississippi-corrections-officer-sentenced-prison-excessive-force",
+"title": "Former Mississippi Corrections Officer Sentenced to Prison for Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-01-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.486065+00:00",
+"day": "2020-01-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/former-san-angelo-police-chief-indicted-bribery",
+"title": "Former San Angelo Police Chief Indicted for Bribery",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-01-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.486110+00:00",
+"day": "2020-01-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/federal-correctional-officer-pleads-guilty-bribery-indictment",
+"title": "Federal Correctional Officer Pleads Guilty to Bribery Indictment",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-01-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.537087+00:00",
+"day": "2020-01-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/former-congressman-christopher-collins-sentenced-insider-trading-scheme-and-lying",
+"title": "Former Congressman Christopher Collins Sentenced For Insider Trading Scheme And Lying To Federal Law Enforcement Agents",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-01-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.486153+00:00",
+"day": "2020-01-17",
+"bf": 1
+}
+]

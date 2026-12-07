@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/four-california-residents-found-guilty-scheming-fraudulently-obtain-millions-dollars-covid-19",
+"title": "Four California Residents Found Guilty of Scheming to Fraudulently Obtain Millions of Dollars in COVID-19 Relief Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-06-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.357203+00:00",
+"day": "2021-06-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-us-congressional-candidate-indicted-federal-election-campaign-act-violations-and",
+"title": "Former U.S. Congressional Candidate Indicted for Federal Election Campaign Act Violations and False Statements",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-06-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.357130+00:00",
+"day": "2021-06-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/two-felons-sentenced-prison-scheme-steal-thousands-covid-19-unemployment-insurance",
+"title": "Two felons sentenced to prison for scheme to steal thousands in COVID-19 unemployment insurance funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-06-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.357074+00:00",
+"day": "2021-06-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdil/pr/ex-mayor-columbia-sentenced",
+"title": "Ex-Mayor of Columbia Sentenced",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-06-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.509924+00:00",
+"day": "2021-06-29",
+"bf": 1
+}
+]

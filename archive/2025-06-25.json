@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/middlesex-county-woman-admits-covid-19-relief-program-fraud",
+"title": "Middlesex County Woman Admits to COVID-19 Relief Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2025-06-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.444372+00:00",
+"day": "2025-06-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdok/pr/blanchard-woman-sent-federal-prison-22-months-ordered-pay-727300-restitution-filing",
+"title": "Blanchard Woman Sent to Federal Prison for 22 Months, Ordered to Pay $727,300 in Restitution for Filing Fraudulent PPP Loan Application",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-06-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.444501+00:00",
+"day": "2025-06-25",
+"bf": 1
+}
+]

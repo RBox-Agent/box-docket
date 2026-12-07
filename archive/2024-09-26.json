@@ -1,0 +1,86 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-finds-civil-rights-violations-city-lexington-mississippi-and-lexington",
+"title": "Justice Department Finds Civil Rights Violations by the City of Lexington, Mississippi, and the Lexington Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-09-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.377565+00:00",
+"day": "2024-09-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edky/pr/lexington-man-convicted-fraudulently-obtaining-covid-relief-loans-and-covid-relief",
+"title": "Lexington Man Convicted of Fraudulently Obtaining COVID Relief Loans and COVID Relief Rental Assistance",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.427547+00:00",
+"day": "2024-09-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/smithtown-man-pleads-guilty-1-million-covid-19-fraud-0",
+"title": "Smithtown Man Pleads Guilty to $1 Million Covid-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-09-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.427583+00:00",
+"day": "2024-09-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/pennsylvania-man-sentenced-78-months-prison-48-million-cares-act-loan-fraud-scheme",
+"title": "Pennsylvania Man Sentenced to 78 Months in Prison For $4.8 Million Cares Act Loan Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.427802+00:00",
+"day": "2024-09-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/assistant-attorney-general-kristen-clarke-delivers-remarks-announcing-justice",
+"title": "Assistant Attorney General Kristen Clarke Delivers Remarks Announcing the Justice Department Findings of Civil Rights Violations by the Lexington, Mississippi Police Department and City of Lexington",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-09-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.427742+00:00",
+"day": "2024-09-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/remarks-united-states-attorney-todd-gee-announcing-justice-departments-findings-civil",
+"title": "Remarks of United States Attorney Todd Gee Announcing the Justice Department’s Findings of Civil Rights Violations by the Lexington, Mississippi, Police Department and City of Lexington",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-09-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.427478+00:00",
+"day": "2024-09-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/new-york-city-mayor-eric-adams-charged-bribery-and-campaign-finance-offenses",
+"title": "New York City Mayor Eric Adams Charged With Bribery And Campaign Finance Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-09-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.377469+00:00",
+"day": "2024-09-26",
+"bf": 1
+}
+]

@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/passaic-county-lawyer-charged-fraud-connection-covid-19-relief-funds",
+"title": "Passaic County Lawyer Charged with Fraud in Connection with COVID-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-02-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.538431+00:00",
+"day": "2023-02-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/nycha-superintendents-sentenced-prison-accepting-bribes",
+"title": "NYCHA Superintendents Sentenced To Prison For Accepting Bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-02-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.480836+00:00",
+"day": "2023-02-09",
+"bf": 1
+}
+]

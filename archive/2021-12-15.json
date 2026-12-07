@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-co/pr/centennial-man-sentenced-federal-prison-covid-related-frauds",
+"title": "Centennial Man Sentenced to Federal Prison for COVID-related Frauds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-12-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.461872+00:00",
+"day": "2021-12-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-police-auto-repair-technician-sentenced-wire-fraud-charges",
+"title": "Former Boston Police Auto Repair Technician Sentenced on Wire Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-12-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.461748+00:00",
+"day": "2021-12-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/philadelphia-attorney-charged-pandemic-relief-fraud",
+"title": "Philadelphia Attorney Charged With Pandemic Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-12-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.413121+00:00",
+"day": "2021-12-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/oregon-dentist-faces-federal-charges-stealing-nearly-8-million-covid-relief-program-funds",
+"title": "Oregon Dentist Faces Federal Charges for Stealing Nearly $8 Million in COVID-Relief Program Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2021-12-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.461842+00:00",
+"day": "2021-12-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/four-more-charged-35m-covid-19-relief-fraud-scheme",
+"title": "Four more charged in $35M COVID-19 relief fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-12-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.413168+00:00",
+"day": "2021-12-15",
+"bf": 1
+}
+]

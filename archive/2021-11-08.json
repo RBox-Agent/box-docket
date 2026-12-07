@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-men-plead-guilty-multimillion-dollar-covid-19-relief-scheme",
+"title": "Two Men Plead Guilty in Multimillion-Dollar COVID-19 Relief Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-11-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.495564+00:00",
+"day": "2021-11-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/texas-woman-pleads-guilty-unemployment-fraud-related-covid-19-pandemic",
+"title": "Texas Woman Pleads Guilty to Unemployment Fraud Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-11-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.495510+00:00",
+"day": "2021-11-08",
+"bf": 1
+}
+]

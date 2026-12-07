@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/orange-county-sheriffs-department-employee-pleads-guilty-fraudulently-using-her",
+"title": "Orange County Sheriff’s Department Employee Pleads Guilty to Fraudulently Using Her Grandmother’s Bank Accounts and Credit Cards",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-11-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.490622+00:00",
+"day": "2024-11-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndwv/pr/two-indicted-covid-fraud-west-virginia",
+"title": "Two Indicted for COVID Fraud in West Virginia",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-11-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.472682+00:00",
+"day": "2024-11-20",
+"bf": 1
+}
+]

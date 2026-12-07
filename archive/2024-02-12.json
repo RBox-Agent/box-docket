@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-puerto-rico-mayor-sentenced-bribery-scheme",
+"title": "Former Puerto Rico Mayor Sentenced for Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-02-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.517846+00:00",
+"day": "2024-02-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/six-men-sentenced-roles-20m-covid-19-relief-fraud-ring",
+"title": "Six Men Sentenced for Roles in $20M COVID-19 Relief Fraud Ring",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-02-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.517763+00:00",
+"day": "2024-02-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/six-sentenced-roles-20m-covid-19-relief-fraud-ring",
+"title": "Six sentenced for roles in $20M COVID-19 relief fraud ring",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-02-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.517806+00:00",
+"day": "2024-02-12",
+"bf": 1
+}
+]

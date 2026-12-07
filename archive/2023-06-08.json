@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-az/pr/four-arizona-swindlers-sentenced-paycheck-protection-program-fraud",
+"title": "Four Arizona Swindlers Sentenced for Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.348750+00:00",
+"day": "2023-06-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/kern-high-school-district-employee-charged-federal-explosive-offenses",
+"title": "Kern High School District Employee Charged with Federal Explosive Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "charged",
+"pub": "2023-06-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.527393+00:00",
+"day": "2023-06-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/clermont-county-woman-sentenced-more-4-years-prison-covid-19-relief-fraud-0",
+"title": "Clermont County woman sentenced to more than 4 years in prison for COVID-19 relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-06-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.527596+00:00",
+"day": "2023-06-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdar/pr/lavaca-man-sentenced-134-million-covid-19-health-care-fraud-and-money-laundering",
+"title": "Lavaca Man Sentenced in $134 Million COVID-19 Health Care Fraud and Money Laundering Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.527501+00:00",
+"day": "2023-06-08",
+"bf": 1
+}
+]

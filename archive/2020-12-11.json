@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-georgia-correctional-officers-indicted-civil-rights-and-related-offenses-assaulting",
+"title": "Two Georgia Correctional Officers Indicted for Civil Rights and Related Offenses for Assaulting Inmates",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-12-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.488656+00:00",
+"day": "2020-12-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/grand-jury-charges-pasadena-man-who-allegedly-bought-maserati-suv-fraudulently-obtained",
+"title": "Grand Jury Charges Pasadena Man Who Allegedly Bought Maserati SUV with Fraudulently Obtained COVID-19 Jobless Relief Money",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2020-12-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.444816+00:00",
+"day": "2020-12-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-massachusetts-state-police-troopers-charged-conspiracy-embezzle-overtime-funds-and",
+"title": "Former Massachusetts State Police Troopers Charged with Conspiracy to Embezzle Overtime Funds and Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-12-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.488734+00:00",
+"day": "2020-12-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/florida-men-charged-stealing-ventilators-intended-critically-ill-covid-19-patients-el",
+"title": "Florida Men Charged with Stealing Ventilators Intended for Critically Ill Covid-19 Patients in El Salvador",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-12-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.444716+00:00",
+"day": "2020-12-11",
+"bf": 1
+}
+]

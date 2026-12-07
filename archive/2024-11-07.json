@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/us-attorneys-office-concludes-investigation-fatal-police-shooting-dalaneo-martin",
+"title": "U.S. Attorney’s Office Concludes Investigation Into Fatal Police Shooting of Dalaneo Martin",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2024-11-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.398352+00:00",
+"day": "2024-11-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/stoneham-police-officer-and-electrical-contractor-plead-guilty-bribery-charges",
+"title": "Stoneham Police Officer and Electrical Contractor Plead Guilty to Bribery Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-11-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.398135+00:00",
+"day": "2024-11-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/mississippi-district-attorney-mayor-jackson-and-jackson-city-council-member-charged",
+"title": "Mississippi District Attorney, Mayor of Jackson, and Jackson City Council Member Charged with Bribery and Other Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-11-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.398222+00:00",
+"day": "2024-11-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/mooresville-man-pleads-guilty-federal-charges-multimillion-dollar-investment-scheme",
+"title": "Mooresville Man Pleads Guilty To Federal Charges For Multimillion-Dollar Investment Scheme And COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-11-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.398279+00:00",
+"day": "2024-11-07",
+"bf": 1
+}
+]

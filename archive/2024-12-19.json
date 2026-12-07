@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-mississippi-state-capitol-police-officer-indicted-excessive-force-against-handcuffed",
+"title": "Former Mississippi State Capitol Police Officer Indicted for Excessive Force Against a Handcuffed Arrestee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-12-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.568222+00:00",
+"day": "2024-12-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-virginia-sheriff-convicted-bribery-scheme",
+"title": "Former Virginia Sheriff Convicted in Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-12-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.556471+00:00",
+"day": "2024-12-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/boston-man-sentenced-frequently-obtaining-covid-relief-funds",
+"title": "Boston Man Sentenced for Fraudulently Obtaining COVID-Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-12-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.556434+00:00",
+"day": "2024-12-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/maryland-man-pleads-guilty-fraudulently-filing-covid-19-cares-act-loans-and-tax-fraud",
+"title": "Maryland Man Pleads Guilty to Fraudulently Filing COVID-19 Cares Act Loans and Tax Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-12-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.556528+00:00",
+"day": "2024-12-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/former-virginia-sheriff-convicted-federal-bribery-charges",
+"title": "Former Virginia Sheriff Convicted on Federal Bribery Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-12-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.562841+00:00",
+"day": "2024-12-19",
+"bf": 1
+}
+]

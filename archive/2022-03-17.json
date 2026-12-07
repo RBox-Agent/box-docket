@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-west-virginia-police-officer-sentenced-using-excessive-force",
+"title": "Former West Virginia Police Officer Sentenced for Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-03-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.385294+00:00",
+"day": "2022-03-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-az/pr/former-state-legislator-justice-peace-sentenced-prison-filing-false-tax-return",
+"title": "Former State Legislator, Justice of the Peace, Sentenced to Prison for Filing False Tax Return",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2022-03-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.385464+00:00",
+"day": "2022-03-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/stoughton-man-arrested-400000-covid-relief-fraud",
+"title": "Stoughton Man Arrested for $400,000 COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-03-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.385419+00:00",
+"day": "2022-03-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdga/pr/business-owner-sentenced-prison-ordered-pay-restitution-cares-act-ppp-fraud",
+"title": "Business Owner Sentenced to Prison, Ordered to Pay Restitution, for CARES Act PPP Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.403513+00:00",
+"day": "2022-03-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/federal-grand-jury-indicts-former-suburban-chicago-police-officer-allegedly-extorting",
+"title": "Federal Grand Jury Indicts Former Suburban Chicago Police Officer for Allegedly Extorting Cash Payments From Local Towing Businesses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-03-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.385366+00:00",
+"day": "2022-03-17",
+"bf": 1
+}
+]

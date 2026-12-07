@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/federal-inmate-imprisoned-punching-and-injuring-deputy-us-marshal",
+"title": "Federal inmate imprisoned for punching and injuring deputy U.S. marshal",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2025-02-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.377866+00:00",
+"day": "2025-02-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdar/pr/northwest-arkansas-man-sentenced-more-4-years-prison-operating-illegal-money",
+"title": "Northwest Arkansas Man Sentenced to More Than 4 Years in Prison for Operating an Illegal Money Transmitting Business Using Pandemic Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-02-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.542124+00:00",
+"day": "2025-02-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdky/pr/business-owner-agrees-pay-1731200-resolve-allegations-he-misappropriated-covid-19-loan",
+"title": "Business Owner Agrees to Pay $1,731,200 to Resolve Allegations He Misappropriated COVID-19 Loan Proceeds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-02-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.542046+00:00",
+"day": "2025-02-24",
+"bf": 1
+}
+]

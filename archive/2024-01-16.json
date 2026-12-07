@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/six-individuals-charged-connection-75-million-multi-state-ppp-fraud-scheme",
+"title": "Six Individuals Charged in Connection with $7.5 Million Multi-State PPP Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-01-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.380735+00:00",
+"day": "2024-01-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-me/pr/former-arizona-man-sentenced-5-years-stealing-mainers-identities-part-pandemic",
+"title": "Former Arizona Man Sentenced to 5 Years for Stealing Mainers’ Identities as Part of Pandemic Unemployment Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.430021+00:00",
+"day": "2024-01-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/developer-convicted-covid-19-relief-fraud",
+"title": "Developer Convicted of COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.380769+00:00",
+"day": "2024-01-16",
+"bf": 1
+}
+]

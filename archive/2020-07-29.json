@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/florida-man-charged-covid-relief-fraud-health-care-fraud-and-money-laundering",
+"title": "Florida Man Charged with COVID Relief Fraud, Health Care Fraud and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-07-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.435110+00:00",
+"day": "2020-07-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/atlanta-city-councilman-antonio-brown-has-been-indicted-attempting-defraud-several",
+"title": "Atlanta City Councilman Antonio Brown has been Indicted for Attempting to Defraud Several Financial Institutions",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-07-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.435284+00:00",
+"day": "2020-07-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/tennessee-state-senator-katrina-robinson-charged-criminal-complaint-theft-and",
+"title": "Tennessee State Senator Katrina Robinson Charged in Criminal Complaint for Theft and Embezzlement Involving Government Programs and Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2020-07-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.435187+00:00",
+"day": "2020-07-29",
+"bf": 1
+}
+]

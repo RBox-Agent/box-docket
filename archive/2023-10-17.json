@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-and-us-attorneys-office-district-new-jersey-announce-investigation-city-0",
+"title": "Justice Department and U.S. Attorney’s Office for the District of New Jersey Announce Investigation of the City of Trenton and the Trenton Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2023-10-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.537630+00:00",
+"day": "2023-10-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edwi/pr/crivitz-man-sentenced-federal-prison-ppp-fraud",
+"title": "Crivitz Man Sentenced to Federal Prison for PPP Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-10-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.585146+00:00",
+"day": "2023-10-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/us-attorneys-office-and-justice-departments-civil-rights-division-announce-investigation",
+"title": "U.S. Attorney’s Office and Justice Department’s Civil Rights Division Announce Investigation of City of Trenton and Trenton Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2023-10-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.537733+00:00",
+"day": "2023-10-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/las-vegas-police-officer-sentenced-12-years-prison-committing-three-casino-robberies",
+"title": "Las Vegas Police Officer Sentenced To 12 Years In Prison For Committing Three Casino Robberies",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-10-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.585198+00:00",
+"day": "2023-10-17",
+"bf": 1
+}
+]

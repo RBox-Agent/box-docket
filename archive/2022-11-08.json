@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/alexandria-media",
+"title": "Fredericksburg Man Pleads Guilty to Pandemic Unemployment Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-11-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.427296+00:00",
+"day": "2022-11-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/albany-woman-sentenced-prison-covid-19-relief-fraud",
+"title": "Albany Woman Sentenced to Prison for COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-11-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.427230+00:00",
+"day": "2022-11-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/south-florida-man-charged-covid-19-relief-fraud-allegedly-spends-loan-money-exotic",
+"title": "South Florida Man Charged with COVID-19 Relief Fraud Allegedly Spends Loan Money on Exotic Sport Cars",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-11-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.473893+00:00",
+"day": "2022-11-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/virginia-man-sentenced-part-massive-scheme-steal-pandemic-unemployment-benefits",
+"title": "Virginia Man Sentenced as Part of Massive Scheme to Steal Pandemic Unemployment Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-11-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.427190+00:00",
+"day": "2022-11-08",
+"bf": 1
+}
+]

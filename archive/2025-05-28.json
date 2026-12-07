@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/14-arrested-complaints-alleging-more-25-million-covid-19-relief-and-small-business",
+"title": "14 Arrested on Complaints Alleging More Than $25 Million in COVID-19 Relief and Small Business Loans Were Fraudulently Obtained",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-05-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.402567+00:00",
+"day": "2025-05-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/fresno-man-pleads-guilty-paycheck-protection-program-loan-fraud",
+"title": "Fresno Man Pleads Guilty to Paycheck Protection Program Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-05-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.528726+00:00",
+"day": "2025-05-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/restaurant-management-company-settles-false-claims-act-allegations-involving-paycheck",
+"title": "Restaurant management company settles False Claims Act allegations involving Paycheck Protection loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-05-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.402715+00:00",
+"day": "2025-05-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-deputy-superintendent-norfolk-county-sheriffs-office-arrested-and-charged",
+"title": "Former Deputy Superintendent of the Norfolk County Sheriff’s Office Arrested and Charged With Extortion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2025-05-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.528677+00:00",
+"day": "2025-05-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/former-nycha-superintendent-sentenced-one-year-prison-after-trial-conviction-bribery",
+"title": "Former NYCHA Superintendent Sentenced To One Year In Prison After Trial Conviction For Bribery And Extortion Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-05-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.402792+00:00",
+"day": "2025-05-28",
+"bf": 1
+}
+]

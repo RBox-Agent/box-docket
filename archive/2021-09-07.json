@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/ex-montebello-police-officer-pleads-guilty-bribery-charge",
+"title": "Ex-Montebello Police Officer Pleads Guilty to Bribery Charge",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-09-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.419137+00:00",
+"day": "2021-09-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/former-inmate-sentenced-five-years-prison-jailhouse-covid-19-unemployment-benefits",
+"title": "Former Inmate Sentenced to Five Years in Prison for Jailhouse COVID-19 Unemployment Benefits Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-09-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.419076+00:00",
+"day": "2021-09-07",
+"bf": 1
+}
+]

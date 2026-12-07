@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-edny/pr/former-new-york-city-police-department-detective-pleads-guilty-orchestrating-paycheck",
+"title": "Former New York City Police Department Detective Pleads Guilty to Orchestrating Paycheck Protection Program Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-02-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.386866+00:00",
+"day": "2026-02-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/plymouth-woman-pleads-guilty-ppp-fraud-and-money-laundering",
+"title": "Plymouth Woman Pleads Guilty to PPP Fraud and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-02-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.386943+00:00",
+"day": "2026-02-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/new-york-state-police-officer-pleads-guilty-lying-federal-investigators",
+"title": "New York State Police Officer Pleads Guilty To Lying To Federal Investigators",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-02-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.386900+00:00",
+"day": "2026-02-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/amherst-police-officer-pleads-guilty-impeding-fbi-investigation",
+"title": "Amherst Police officer pleads guilty to impeding an FBI investigation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-02-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.387024+00:00",
+"day": "2026-02-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/texas-and-maryland-women-plead-guilty-covid-fraud",
+"title": "Texas and Maryland women plead guilty to COVID fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-02-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.386992+00:00",
+"day": "2026-02-18",
+"bf": 1
+}
+]

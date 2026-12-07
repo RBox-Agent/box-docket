@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndca/pr/new-charges-filed-against-medical-technology-company-president-and-two-others-alleged",
+"title": "New Charges Filed Against Medical Technology Company President And Two Others In Alleged Fraudulent Covid-19 Testing Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-05-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.409877+00:00",
+"day": "2021-05-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/brooklyn-man-pleads-guilty-conspiring-commit-covid-19-relief-fraud",
+"title": "Brooklyn Man Pleads Guilty to Conspiring to Commit COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.520467+00:00",
+"day": "2021-05-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-bordentown-township-police-chief-sentenced-28-months-prison-lying-fbi",
+"title": "Former Bordentown Township Police Chief Sentenced to 28 Months in Prison for Lying to FBI",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.409786+00:00",
+"day": "2021-05-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/school-board-leader-sentenced-corruption-scheme",
+"title": "School board leader sentenced in corruption scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2021-05-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.520500+00:00",
+"day": "2021-05-26",
+"bf": 1
+}
+]

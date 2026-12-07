@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/former-st-tammany-parish-sheriff-jack-strain-pleads-guilty-soliciting-and-receiving",
+"title": "Former St. Tammany Parish Sheriff Jack Strain Pleads Guilty to Soliciting and Receiving Bribes Involving Contract for Privatization of Work Release Program in St. Tammany Parish",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-12-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.540996+00:00",
+"day": "2021-12-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/united-states-reaches-settlement-frederick-county-public-school-district-protect-students",
+"title": "United States Reaches Settlement with Frederick County Public School District to Protect Students with Disabilities",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2021-12-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.462340+00:00",
+"day": "2021-12-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/lebanon-county-man-pleads-guilty-fraudulently-obtaining-pandemic-unemployment",
+"title": "Lebanon County Man Pleads Guilty To Fraudulently Obtaining Pandemic Unemployment Assistance",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-12-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.506216+00:00",
+"day": "2021-12-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/owner-local-marketing-business-pay-quarter-million-dollars-committing-covid-relief",
+"title": "Owner of local marketing business to pay quarter of a million dollars for committing COVID relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2021-12-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.462222+00:00",
+"day": "2021-12-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/former-charter-school-official-sent-prison",
+"title": "Former charter school official sent to prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2021-12-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.506297+00:00",
+"day": "2021-12-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/former-rochester-housing-authority-chair-convicted-federal-jury-28-counts-including",
+"title": "Former Rochester Housing Authority Chair Convicted By A Federal Jury On 28 Counts Including Multiple Fraud Charges, Money Laundering And Lying To The FBI",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-12-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.540911+00:00",
+"day": "2021-12-01",
+"bf": 1
+}
+]

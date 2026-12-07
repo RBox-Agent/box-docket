@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-co/pr/colorado-man-pleads-guilty-laundering-covid-19-relief-funds",
+"title": "Colorado Man Pleads Guilty to Laundering COVID-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-06-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.518980+00:00",
+"day": "2025-06-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edky/pr/lexington-man-pleads-guilty-covid-19-fraud",
+"title": "Lexington Man Pleads Guilty to COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-06-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.462387+00:00",
+"day": "2025-06-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/six-people-indicted-covid-19-relief-fraud-scheme-totaling-over-34-million",
+"title": "Six People Indicted for COVID-19 Relief Fraud Scheme Totaling Over $34 Million",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-06-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.489614+00:00",
+"day": "2025-06-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/charleston-woman-pleads-guilty-role-covid-19-fraud-conspiracy",
+"title": "Charleston Woman Pleads Guilty to Role in COVID-19 Fraud Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-06-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.518938+00:00",
+"day": "2025-06-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/former-avon-police-chief-sentenced-probation-stealing-federal-funds",
+"title": "Former Avon police chief sentenced to probation for stealing federal funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-06-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.489659+00:00",
+"day": "2025-06-05",
+"bf": 1
+}
+]

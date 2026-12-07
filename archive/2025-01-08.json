@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-secures-agreement-vermont-school-district-remedy-race-based-harassment",
+"title": "Justice Department Secures Agreement with Vermont School District to Remedy Race-Based Harassment of Students",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2025-01-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.336211+00:00",
+"day": "2025-01-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-co/pr/aurora-man-indicted-defrauding-surveying-company-and-23-million-covid-19-relief-programs",
+"title": "Aurora Man Indicted for Defrauding Surveying Company and $2.3 Million from COVID-19 Relief Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-01-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.336116+00:00",
+"day": "2025-01-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/businessman-sentenced-theft-pandemic-relief-funds",
+"title": "Businessman Sentenced for Theft of Pandemic Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-01-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.336313+00:00",
+"day": "2025-01-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-me/pr/new-hampshire-man-pleads-guilty-ppp-eidl-loan-fraud-conspiracy",
+"title": "New Hampshire Man Pleads Guilty to PPP, EIDL Loan Fraud Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-01-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.455411+00:00",
+"day": "2025-01-08",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/deputy-attorney-general-lisa-o-monaco-statement-22nd-anniversary-terrorist-attacks-sept-11",
+"title": "Deputy Attorney General Lisa O. Monaco Statement on the 22nd Anniversary of the Terrorist Attacks of Sept. 11, 2001",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "reported",
+"pub": "2023-09-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.427918+00:00",
+"day": "2023-09-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/inmate-and-three-co-defendants-convicted-25-million-covid-19-relief-fraud",
+"title": "Inmate and Three Co-defendants Convicted in $25 Million COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-09-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.429585+00:00",
+"day": "2023-09-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdal/pr/monroeville-man-who-shot-police-receives-statutory-maximum-sentence-10-years-federal",
+"title": "Monroeville Man who Shot at Police Receives Statutory Maximum Sentence of 10 Years in Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2023-09-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.428033+00:00",
+"day": "2023-09-11",
+"bf": 1
+}
+]

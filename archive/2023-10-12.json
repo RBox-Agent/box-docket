@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-indiana-police-officers-sentenced-civil-rights-violations-assault-handcuffed-detainee",
+"title": "Former Indiana Police Officers Sentenced for Civil Rights Violations in Assault of Handcuffed Detainee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-10-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.391292+00:00",
+"day": "2023-10-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/man-sentenced-over-500000-covid-19-relief-fraud-and-money-laundering-scheme",
+"title": "Man Sentenced for Over $500,000 COVID-19 Relief Fraud and Money Laundering Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-10-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.391042+00:00",
+"day": "2023-10-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-former-tennessee-department-corrections-officers-plead-guilty-their-roles-assault-inmate",
+"title": "Two Former Tennessee Department of Corrections Officers Plead Guilty for Their Roles in the Assault of an Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-10-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.391212+00:00",
+"day": "2023-10-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/seventeen-broward-sheriffs-office-employees-charged-covid-19-pandemic-relief-fraud",
+"title": "Seventeen Broward Sheriff’s Office Employees Charged with COVID-19 Pandemic Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-10-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.391123+00:00",
+"day": "2023-10-12",
+"bf": 1
+}
+]

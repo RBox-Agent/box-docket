@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/naturopathic-doctor-pleads-guilty-fake-covid-19-immunization-and-vaccination-card-scheme",
+"title": "Naturopathic Doctor Pleads Guilty to Fake COVID-19 Immunization and Vaccination Card Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.394699+00:00",
+"day": "2022-04-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/former-st-tammany-parish-sheriff-jack-strain-sentenced-120-months-imprisonment-after",
+"title": "Former St. Tammany Parish Sheriff Jack Strain Sentenced to 120 Months Imprisonment After Previously Pleading Guilty to Soliciting and Receiving Bribes Involving Contract for Privatization of Work Release Program in St. Tammany Parish",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-04-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.518842+00:00",
+"day": "2022-04-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/chicopee-superintendent-schools-arrested-false-statements",
+"title": "Chicopee Superintendent of Schools Arrested for False Statements",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-04-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.440159+00:00",
+"day": "2022-04-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/york-woman-pleads-guilty-wire-fraud-conspiracy-related-pandemic-unemployment-assistance",
+"title": "York Woman Pleads Guilty To Wire Fraud Conspiracy Related To Pandemic Unemployment Assistance Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.518731+00:00",
+"day": "2022-04-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/woman-pleads-guilty-438-million-covid-19-relief-fraud-scheme",
+"title": "Woman Pleads Guilty For $43.8 Million COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.394751+00:00",
+"day": "2022-04-06",
+"bf": 1
+}
+]

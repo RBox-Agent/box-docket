@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndia/pr/hampton-iowa-woman-pleads-guilty-covid-19-related-unemployment-fraud",
+"title": "Hampton, Iowa Woman Pleads Guilty to COVID-19 Related Unemployment Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.496725+00:00",
+"day": "2022-04-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/las-vegas-police-officer-indicted-three-casino-robberies",
+"title": "Las Vegas Police Officer Indicted For Three Casino Robberies",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-04-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.389741+00:00",
+"day": "2022-04-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/pair-arrested-4m-cares-act-fraud-scheme",
+"title": "Pair arrested for $4M in CARES Act fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-04-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.496769+00:00",
+"day": "2022-04-04",
+"bf": 1
+}
+]

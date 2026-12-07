@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edpa/pr/philadelphia-correctional-officer-and-his-former-supervisor-convicted-trial-connection",
+"title": "Philadelphia Correctional Officer and His Former Supervisor Convicted at Trial in Connection with Violation of Inmate’s Constitutional Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-03-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.339145+00:00",
+"day": "2026-03-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/sandston-business-owner-pleads-guilty-filing-false-tax-returns-and-fraudulent-pandemic",
+"title": "Sandston business owner pleads guilty to filing false tax returns and fraudulent pandemic relief applications",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-03-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.339018+00:00",
+"day": "2026-03-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdil/pr/former-carlyle-police-chief-accused-embezzling-more-100000",
+"title": "Former Carlyle Police Chief accused of embezzling more than $100,000",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2026-03-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.533584+00:00",
+"day": "2026-03-04",
+"bf": 1
+}
+]

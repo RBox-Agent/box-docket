@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-kay-county-oklahoma-supervisory-corrections-officer-indicted-civil-rights-violations",
+"title": "Former Kay County Oklahoma Supervisory Corrections Officer Indicted for Civil Rights Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.433026+00:00",
+"day": "2021-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/seattle-doctor-found-guilty-fraudulently-obtaining-millions-dollars-covid-19-relief-programs",
+"title": "Seattle Doctor Found Guilty of Fraudulently Obtaining Millions of Dollars from COVID-19 Relief Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.432958+00:00",
+"day": "2021-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndok/pr/owasso-man-convicted-applying-paycheck-protection-program-loans-under-false-pretenses",
+"title": "Owasso Man Convicted for Applying for Paycheck Protection Program Loans under False Pretenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.432887+00:00",
+"day": "2021-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/current-and-former-ewing-township-police-officers-charged-violating-civil-rights-minor",
+"title": "Current and Former Ewing Township Police Officers Charged with Violating Civil Rights of a Minor",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.373457+00:00",
+"day": "2021-11-19",
+"bf": 1
+}
+]

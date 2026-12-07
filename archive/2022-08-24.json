@@ -1,0 +1,86 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/maryland-police-officer-indicted-excessive-force-and-witness-tampering",
+"title": "Maryland Police Officer Indicted for Excessive Force and Witness Tampering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-08-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.353109+00:00",
+"day": "2022-08-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/maryland-police-officer-indicted-district-columbia-federal-charges-excessive-force-and",
+"title": "Maryland Police Officer Indicted in District of Columbia on Federal Charges of Excessive Force and Witness Tampering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-08-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.353208+00:00",
+"day": "2022-08-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-detroit-police-lieutenant-charge-integrity-unit-pleads-guilty-conspiracy-commit",
+"title": "FORMER DETROIT POLICE LIEUTENANT IN CHARGE OF INTEGRITY UNIT PLEADS GUILTY TO CONSPIRACY TO COMMIT BRIBERY",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-08-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.466671+00:00",
+"day": "2022-08-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/man-pleads-guilty-role-stealing-more-22-million-pandemic-assistance-benefits",
+"title": "Man Pleads Guilty to Role in Stealing more than $2.2 Million in Pandemic Assistance Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.466782+00:00",
+"day": "2022-08-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/southfield-man-sentenced-prison-stealing-identities-and-400000-pandemic-aid-money",
+"title": "Southfield Man Sentenced to Prison for Stealing Identities and $400,000 in Pandemic Aid Money",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.466727+00:00",
+"day": "2022-08-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/texas-man-sentenced-federal-prison-threatening-medical-doctor-who-advocated-covid-19",
+"title": "Texas Man Sentenced to Federal Prison for Threatening a Medical Doctor Who Advocated for the Covid-19 Vaccine",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.353043+00:00",
+"day": "2022-08-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/shreveport-police-department-officer-indicted-federal-grand-jury-wire-fraud-0",
+"title": "Shreveport Police Department Officer Indicted by Federal Grand Jury for Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-08-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.466613+00:00",
+"day": "2022-08-24",
+"bf": 1
+}
+]

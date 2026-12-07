@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-pennsylvania-correctional-officer-pleads-guilty-excessive-force",
+"title": "Former Pennsylvania Correctional Officer Pleads Guilty to Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-01-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.548805+00:00",
+"day": "2023-01-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ct/pr/coventry-man-charged-fraudulently-obtaining-covid-19-relief-funds",
+"title": "Coventry Man Charged with Fraudulently Obtaining COVID-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-01-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.548881+00:00",
+"day": "2023-01-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/brighton-man-pleads-guilty-15-million-covid-relief-fraud",
+"title": "Brighton Man Pleads Guilty to $1.5 Million COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-01-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.548756+00:00",
+"day": "2023-01-10",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/former-amtrak-employee-pleads-guilty-cares-act-fraud-and-theft",
+"title": "Former Amtrak Employee Pleads Guilty to Cares Act Fraud and Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-04-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.557142+00:00",
+"day": "2022-04-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/stoneham-police-officer-and-electrical-contractor-indicted-36-million-fraud-scheme",
+"title": "Stoneham Police Officer and Electrical Contractor Indicted in $36 Million Fraud Scheme Involving Mass Save Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-04-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.409743+00:00",
+"day": "2022-04-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndal/pr/tuscaloosa-man-indicted-covid-19-program-fraud-charges",
+"title": "Tuscaloosa Man Indicted on COVID-19 Program Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-04-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.557230+00:00",
+"day": "2022-04-29",
+"bf": 1
+}
+]

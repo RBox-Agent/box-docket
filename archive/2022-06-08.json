@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/former-southeast-missouri-police-chief-sentenced-civil-rights-charge",
+"title": "Former Southeast Missouri police chief sentenced on civil rights charge",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-06-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.362935+00:00",
+"day": "2022-06-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/former-st-louis-correctional-officer-sentenced-four-years-inmate-s-attack",
+"title": "Former St. Louis correctional officer sentenced to four years for inmate’s attack",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-06-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.362851+00:00",
+"day": "2022-06-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/florida-man-arrested-25-million-covid-relief-fraud",
+"title": "Florida Man Arrested for $2.5 Million COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-06-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.362754+00:00",
+"day": "2022-06-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/troy-city-council-member-pleads-guilty-identity-theft",
+"title": "Troy City Council Member Pleads Guilty to Identity Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-06-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.362890+00:00",
+"day": "2022-06-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/batavia-woman-pleads-guilty-covid-fraud",
+"title": "Batavia Woman Pleads Guilty To COVID Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-06-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.362788+00:00",
+"day": "2022-06-08",
+"bf": 1
+}
+]

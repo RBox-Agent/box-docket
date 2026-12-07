@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/statement-deputy-attorney-general-lisa-o-monaco-introduction-violence-against-women-act",
+"title": "Statement from Deputy Attorney General Lisa O. Monaco on the Introduction of the Violence Against Women Act",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "reported",
+"pub": "2022-02-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.373345+00:00",
+"day": "2022-02-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-co/pr/arizona-man-sentenced-32-months-federal-prison-fraudulent-applications-economic-injury",
+"title": "Arizona Man Sentenced to 32 Months in Federal Prison for Fraudulent Applications for Economic Injury Disaster Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-02-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.373206+00:00",
+"day": "2022-02-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edar/pr/former-little-rock-school-district-administrator-pleads-guilty-mail-fraud",
+"title": "Former Little Rock School District Administrator Pleads Guilty to Mail Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2022-02-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.373384+00:00",
+"day": "2022-02-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/st-louis-city-corrections-officer-pleads-guilty-violating-civil-rights-prisoner",
+"title": "St. Louis City corrections officer pleads guilty to violating the civil rights of a prisoner",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-02-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.568030+00:00",
+"day": "2022-02-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndia/pr/virginia-man-pleads-guilty-paycheck-protection-program-money-laundering-scheme",
+"title": "Virginia Man Pleads Guilty in Paycheck Protection Program Money Laundering Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-02-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.379359+00:00",
+"day": "2022-02-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ri/pr/rhode-island-man-sentenced-covid-19-related-fraud-scheme",
+"title": "Rhode Island Man Sentenced in COVID-19 Related Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-02-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.567968+00:00",
+"day": "2022-02-09",
+"bf": 1
+}
+]

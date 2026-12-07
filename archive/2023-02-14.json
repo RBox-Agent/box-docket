@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-memphis-tennessee-police-officer-pleads-guilty-civil-rights-violation-assaulting-man",
+"title": "Former Memphis, Tennessee, Police Officer Pleads Guilty to a Civil Rights Violation for Assaulting a Man in his Custody",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-02-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.594580+00:00",
+"day": "2023-02-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/louisiana-woman-charged-cares-act-fraud-0",
+"title": "Louisiana Woman Charged with Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-02-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.491465+00:00",
+"day": "2023-02-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/jacksonville-man-pleads-guilty-covid-relief-fraud-and-money-laundering",
+"title": "Jacksonville Man Pleads Guilty To COVID Relief Fraud And Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-02-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.378831+00:00",
+"day": "2023-02-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/texas-man-sentenced-42-months-prison-role-scheme-fraudulently-obtain-over-30-million",
+"title": "Texas Man Sentenced To 42 Months In Prison For Role In Scheme To Fraudulently Obtain Over $30 Million In COVID-19 Relief Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-02-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.594659+00:00",
+"day": "2023-02-14",
+"bf": 1
+}
+]

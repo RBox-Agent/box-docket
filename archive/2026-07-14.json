@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/bernalillo-county-sheriffs-deputy-convicted-tipping-dea-targets",
+"title": "Bernalillo County Sheriff’s Deputy Convicted of Tipping Off DEA Targets",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-07-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.526949+00:00",
+"day": "2026-07-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/nevada-tax-preparer-and-11-others-indicted-large-scale-conspiracy-fraudulently-obtain",
+"title": "Nevada Tax Preparer and 11 Others Indicted for Large-Scale Conspiracy to Fraudulently Obtain COVID-Related Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-07-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.443493+00:00",
+"day": "2026-07-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/burke-county-sheriff-indicted-federal-grand-jury",
+"title": "Burke County Sheriff indicted by federal grand jury",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-07-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.527037+00:00",
+"day": "2026-07-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/former-executive-director-hinesville-housing-authority-indicted-defrauding-housing",
+"title": "Former executive director of Hinesville Housing Authority indicted for defrauding housing agency",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-07-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.443404+00:00",
+"day": "2026-07-14",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-former-arkansas-sheriffs-deputies-plead-guilty-federal-civil-rights-violations-violently",
+"title": "Two Former Arkansas Sheriff’s Deputies Plead Guilty to Federal Civil Rights Violations for Violently Assaulting a Man They Arrested",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-04-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.418639+00:00",
+"day": "2024-04-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/former-police-officer-arrested-online-enticement-minor",
+"title": "Former Police Officer Arrested For Online Enticement Of A Minor",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-04-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.476468+00:00",
+"day": "2024-04-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/grand-jury-indicts-columbus-police-officer-crimes-related-turning-body-worn-camera",
+"title": "Grand jury indicts Columbus police officer with crimes related to turning off body worn camera during encounters with women while on duty",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-04-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.418561+00:00",
+"day": "2024-04-19",
+"bf": 1
+}
+]

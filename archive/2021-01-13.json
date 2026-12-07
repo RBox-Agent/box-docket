@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/two-duty-virginia-police-officers-charged-federal-court-following-events-us-capitol",
+"title": "Two Off-Duty Virginia Police Officers Charged in Federal Court Following Events at the U.S. Capitol",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-01-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.342192+00:00",
+"day": "2021-01-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-police-clerk-arrested-overtime-fraud-and-aggravated-identity-theft",
+"title": "Former Boston Police Clerk Arrested for Overtime Fraud and Aggravated Identity Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-01-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.361714+00:00",
+"day": "2021-01-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nm/pr/statement-passing-chief-deputy-district-attorney-chuck-barth",
+"title": "Statement on the passing of Chief Deputy District Attorney Chuck Barth",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2021-01-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.361808+00:00",
+"day": "2021-01-13",
+"bf": 1
+}
+]

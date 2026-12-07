@@ -1,0 +1,98 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/deputy-us-marshal-pleads-guilty-obtaining-cell-phone-location-information-unlawfully",
+"title": "Deputy U.S. Marshal Pleads Guilty to Obtaining Cell Phone Location Information Unlawfully",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.339331+00:00",
+"day": "2023-06-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/federal-jury-convicts-former-louisiana-police-officer-civil-rights-violation-using-dangerous",
+"title": "Federal Jury Convicts Former Louisiana Police Officer of Civil Rights Violation for Using Dangerous Weapons to Assault a Non-Violent Loitering Suspect",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-06-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.588053+00:00",
+"day": "2023-06-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-deputy-us-marshal-sentenced-cyberstalking-perjury-and-obstruction",
+"title": "Former Deputy U.S. Marshal Sentenced for Cyberstalking, Perjury, and Obstruction",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.339400+00:00",
+"day": "2023-06-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-atlanta-business-owner-sentenced-prison-obtaining-millions-dollars-covid-19",
+"title": "Former Atlanta business-owner sentenced to prison for obtaining millions of dollars in COVID-19 relief fraud, tax identity theft and credit card fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.588339+00:00",
+"day": "2023-06-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/couple-charged-covid-19-loan-fraud-scheme",
+"title": "Couple Charged with COVID-19 Loan Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-06-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.588201+00:00",
+"day": "2023-06-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/ocean-county-man-admits-217-million-health-care-fraud-scheme-and-covid-19-wire-fraud",
+"title": "Ocean County Man Admits $21.7 Million Health Care Fraud Scheme and COVID-19 Wire Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2023-06-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.588156+00:00",
+"day": "2023-06-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdil/pr/former-housing-authority-executive-director-sentenced-federal-prison-using-funds-0",
+"title": "Former Housing Authority Executive Director Sentenced to Federal Prison for Using Funds for Personal Expenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.339224+00:00",
+"day": "2023-06-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ut/pr/utah-woman-found-guilty-10m-worth-ppp-loan-fraud",
+"title": "Utah Woman Found Guilty of $10M Worth of PPP Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-06-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.587923+00:00",
+"day": "2023-06-30",
+"bf": 1
+}
+]

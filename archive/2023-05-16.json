@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-tribal-official-sentenced-bribery-scheme",
+"title": "Former Tribal Official Sentenced for Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-05-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.509844+00:00",
+"day": "2023-05-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-dc-police-union-vice-chairman-pleads-guilty-time-and-attendance-fraud-scheme",
+"title": "Former D.C. Police Union Vice Chairman Pleads Guilty to Time and Attendance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-05-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.509897+00:00",
+"day": "2023-05-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/north-las-vegas-resident-pleads-guilty-covid-19-relief-fraud",
+"title": "North Las Vegas Resident Pleads Guilty To COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-05-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.420707+00:00",
+"day": "2023-05-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/redmond-washington-man-sentenced-one-year-prison-paycheck-protection-program-fraud",
+"title": "Redmond, Washington man sentenced to one year in prison for Paycheck Protection Program fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-05-16T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.420765+00:00",
+"day": "2023-05-16",
+"bf": 1
+}
+]

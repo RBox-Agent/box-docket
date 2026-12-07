@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/district-man-admits-defrauding-covid-19-tenant-assistance-program",
+"title": "District Man Admits Defrauding Covid-19 Tenant Assistance Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-03-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.536742+00:00",
+"day": "2024-03-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/chalmette-man-sentenced-cares-act-fraud",
+"title": "Chalmette Man Sentenced for Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.419194+00:00",
+"day": "2024-03-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/two-former-city-miami-police-department-employees-plead-guilty-covid-19-relief-fraud",
+"title": "Two Former City of Miami Police Department Employees Plead Guilty to COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-03-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.536665+00:00",
+"day": "2024-03-12",
+"bf": 1
+}
+]

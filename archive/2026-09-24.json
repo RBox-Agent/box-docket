@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edpa/pr/dauphin-county-man-sentenced-10-years-prison-pandemic-unemployment-assistance-scheme",
+"title": "Dauphin County Man Sentenced to 10 Years in Prison for Pandemic Unemployment Assistance Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-09-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.489338+00:00",
+"day": "2026-09-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/york-tax-preparer-sentenced-18-months-prison-bank-fraud-scheme-submission-fraudulent",
+"title": "York Tax Preparer Sentenced to 18 Months In Prison In Bank Fraud Scheme For Submission Of Fraudulent PPP Loan Applications",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-09-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.504347+00:00",
+"day": "2026-09-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/dunkirk-woman-sentenced-theft-government-funds-involving-covid-19-fraud",
+"title": "Dunkirk woman sentenced for theft of government funds involving COVID-19 fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-09-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.446215+00:00",
+"day": "2026-09-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/roanoke-woman-indicted-covid-fraud-scheme-case-advances-fraud-division-crackdown",
+"title": "Roanoke Woman Indicted for COVID Fraud Scheme – Case Advances Fraud Division Crackdown",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-09-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.504265+00:00",
+"day": "2026-09-24",
+"bf": 1
+}
+]

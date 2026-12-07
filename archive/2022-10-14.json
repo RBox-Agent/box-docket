@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/boston-man-pleads-guilty-identity-theft-and-unemployment-fraud-related-covid-19-pandemic",
+"title": "Boston Man Pleads Guilty to Identity Theft and Unemployment Fraud Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-10-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.428239+00:00",
+"day": "2022-10-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/york-county-woman-sentenced-fraud-related-pandemic-unemployment-assistance-benefits",
+"title": "York County Woman Sentenced For Fraud Related To Pandemic Unemployment Assistance Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-10-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.428338+00:00",
+"day": "2022-10-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/nevada-man-pleads-guilty-covid-19-relief-fraud-scheme-and-money-laundering",
+"title": "Nevada Man Pleads Guilty For COVID-19 Relief Fraud Scheme And Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-10-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.467483+00:00",
+"day": "2022-10-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/gresham-man-pleads-guilty-stealing-covid-relief-funds",
+"title": "Gresham Man Pleads Guilty to Stealing Covid Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-10-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.467433+00:00",
+"day": "2022-10-14",
+"bf": 1
+}
+]

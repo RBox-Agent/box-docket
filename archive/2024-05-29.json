@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/former-connecticut-resident-pays-154k-resolve-allegations-covid-relief-loan-fraud",
+"title": "Former Connecticut Resident Pays $154k to Resolve Allegations of Covid-Relief Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.408121+00:00",
+"day": "2024-05-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-corrections-officer-charged-sex-offense-and-smuggling-contraband-fci-milan",
+"title": "Former Corrections Officer Charged With Sex Offense And Smuggling Contraband At FCI Milan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.408019+00:00",
+"day": "2024-05-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/troy-man-indicted-covid-unemployment-fraud",
+"title": "Troy Man Indicted for COVID Unemployment Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.408163+00:00",
+"day": "2024-05-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nh/pr/former-derry-man-sentenced-submitting-dozens-fraudulent-applications-pandemic-relief",
+"title": "Former Derry Man Sentenced for Submitting Dozens of Fraudulent Applications for Pandemic Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.408223+00:00",
+"day": "2024-05-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/former-seattle-man-who-used-fraud-obtain-more-500000-covid-benefits-sentenced-3-years",
+"title": "Former Seattle man who used fraud to obtain more than $500,000 in COVID benefits sentenced to 3+ years in prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-05-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.522988+00:00",
+"day": "2024-05-29",
+"bf": 1
+}
+]

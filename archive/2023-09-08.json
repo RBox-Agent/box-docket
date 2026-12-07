@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/suspended-indianapolis-police-sergeant-sentenced-using-excessive-force-during-arrest",
+"title": "Suspended Indianapolis Police Sergeant Sentenced for Using Excessive Force During Arrest",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-09-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.429711+00:00",
+"day": "2023-09-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/two-men-sentenced-76-million-covid-fraud-scheme",
+"title": "Two Men Sentenced for $7.6 Million COVID Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-09-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.429659+00:00",
+"day": "2023-09-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/baltimore-school-police-officer-facing-federal-charges-overtime-fraud-and-tax-violations",
+"title": "Baltimore School Police Officer Facing Federal Charges for Overtime Fraud and Tax Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-09-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.429840+00:00",
+"day": "2023-09-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/suspended-indianapolis-police-sergeant-sentenced-1-year-federal-prison-using-excessive",
+"title": "Suspended Indianapolis Police Sergeant Sentenced to 1 Year in Federal Prison for Using Excessive Force During Arrest",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-09-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.429753+00:00",
+"day": "2023-09-08",
+"bf": 1
+}
+]

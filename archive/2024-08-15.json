@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-issues-letter-state-and-local-police-departments-and-governments",
+"title": "Justice Department Issues Letter to State and Local Police Departments and Governments Explaining that Certain Housing Programs May Violate Federal Law",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-08-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.530417+00:00",
+"day": "2024-08-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-secures-agreement-nebraska-school-district-end-discriminatory-treatment",
+"title": "Justice Department Secures Agreement with Nebraska School District to End Discriminatory Treatment of Deaf and Hard of Hearing Students",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2024-08-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.342546+00:00",
+"day": "2024-08-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/conspiracy-and-fraud-charges-added-against-operator-central-california-bio-lab-and-his",
+"title": "Conspiracy and Fraud Charges Added Against Operator of Central California Bio-Lab and His Partner in Connection with Sale of Millions of Dollars in COVID-19 Test Kits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-08-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.530589+00:00",
+"day": "2024-08-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/georgia-trucker-sentenced-ppp-fraud",
+"title": "Georgia Trucker Sentenced for PPP Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-08-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.342606+00:00",
+"day": "2024-08-15",
+"bf": 1
+}
+]

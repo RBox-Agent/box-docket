@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/laser-strikes-kern-county-sheriff-helicopter-lead-prison-sentence",
+"title": "Laser Strikes on Kern County Sheriff Helicopter Lead to Prison Sentence",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2023-04-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.380854+00:00",
+"day": "2023-04-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/cincinnati-man-pleads-guilty-covid-relief-fraud",
+"title": "Cincinnati man pleads guilty to Covid relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-04-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.429036+00:00",
+"day": "2023-04-10",
+"bf": 1
+}
+]

@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/st-louis-county-man-who-shot-police-sentenced-22-years-prison",
+"title": "St. Louis County Man Who Shot at Police Sentenced to 22 Years in Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.411672+00:00",
+"day": "2025-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtn/pr/koide-tennessee-inc-pays-2m-resolve-false-claims-act-allegations-relating-second-draw",
+"title": "Koide Tennessee, Inc. Pays $2M To Resolve False Claims Act Allegations Relating To Second-Draw PPP Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.411627+00:00",
+"day": "2025-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/california-company-and-three-employees-sentenced-conspiring-sell-misbranded-n95-masks",
+"title": "California Company and Three Employees Sentenced for Conspiring to Sell Misbranded N95 Masks to Hospital in Early Months of COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.533092+00:00",
+"day": "2025-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/new-jersey-tax-preparer-convicted-170-million-covid-19-tax-credit-scheme",
+"title": "New Jersey Tax Preparer Convicted for $170 Million COVID-19 Tax Credit Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.383316+00:00",
+"day": "2025-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/south-florida-congresswoman-charged-stealing-5-million-fema-funds-and-making-illegal",
+"title": "South Florida Congresswoman Charged with Stealing $5 Million in FEMA Funds and Making Illegal Campaign Contributions",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.383383+00:00",
+"day": "2025-11-19",
+"bf": 1
+}
+]

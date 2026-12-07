@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/former-state-official-and-state-representative-charged-offenses-related-cancelled-state",
+"title": "Former State Official and State Representative Charged with Offenses Related to Cancelled State Audit of Medicaid Provider",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2025-02-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.373021+00:00",
+"day": "2025-02-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/st-louis-county-felon-who-shot-police-sentenced-25-years-prison",
+"title": "St. Louis County Felon Who Shot at Police Sentenced to 25 Years in Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-02-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.372948+00:00",
+"day": "2025-02-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-stoneham-police-officer-sentenced-more-two-years-prison-bribery-charges",
+"title": "Former Stoneham Police Officer Sentenced to More Than Two Years in Prison for Bribery Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-02-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.373072+00:00",
+"day": "2025-02-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nm/pr/us-attorneys-office-secures-conviction-two-former-jal-police-officers-civil-rights",
+"title": "U.S. Attorney&#039;s Office Secures Conviction of Two Former Jal Police Officers for Civil Rights Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-02-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.437228+00:00",
+"day": "2025-02-28",
+"bf": 1
+}
+]

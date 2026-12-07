@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-police-auto-repair-technician-pleads-guilty-wire-fraud-charges",
+"title": "Former Boston Police Auto Repair Technician Pleads Guilty to Wire Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-08-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.492725+00:00",
+"day": "2021-08-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nh/pr/two-charged-participating-fraudulent-schemes-related-covid-19-pandemic",
+"title": "Two Charged with Participating in Fraudulent Schemes Related to the Covid-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-08-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.524702+00:00",
+"day": "2021-08-11",
+"bf": 1
+}
+]

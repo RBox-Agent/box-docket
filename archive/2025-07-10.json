@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/former-banker-arrested-allegedly-obtaining-27-million-covid-business-relief-funds",
+"title": "Former Banker Arrested for Allegedly Obtaining $2.7 Million in COVID Business-Relief Funds Using Stolen IDs of Disabled Persons",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.471761+00:00",
+"day": "2025-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/nigerian-man-sentenced-more-11-years-prison-fraudulently-obtaining-13-million-covid-19",
+"title": "Nigerian Man Sentenced to More Than 11 Years in Prison for Fraudulently Obtaining $1.3 Million in COVID-19 Jobless and Disability Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.471838+00:00",
+"day": "2025-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/new-orleans-man-sentenced-cares-act-fraud",
+"title": "New Orleans Man Sentenced for Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.420929+00:00",
+"day": "2025-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/mount-vernon-police-sergeant-sentenced-use-excessive-force",
+"title": "Mount Vernon Police Sergeant Sentenced For Use Of Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-07-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.471877+00:00",
+"day": "2025-07-10",
+"bf": 1
+}
+]

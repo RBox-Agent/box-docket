@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/three-charged-prison-based-covid-19-unemployment-benefits-scheme",
+"title": "Three Charged in Prison-Based COVID-19 Unemployment Benefits Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-07-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.461384+00:00",
+"day": "2021-07-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/huntingdon-county-woman-pleads-guilty-aiding-others-stealing-pandemic-relief-funds",
+"title": "Huntingdon County Woman Pleads Guilty To Aiding Others In Stealing Pandemic Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-07-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.443907+00:00",
+"day": "2021-07-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-hudson-county-sheriff-s-officer-charged-making-false-statements-connection",
+"title": "Former Hudson County Sheriff’s Officer Charged with Making False Statements in Connection with Fraudulent Short Sale",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-07-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.443857+00:00",
+"day": "2021-07-21",
+"bf": 1
+}
+]

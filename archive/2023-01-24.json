@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-former-arkansas-sheriffs-deputies-charged-federal-civil-rights-offenses-using-excessive",
+"title": "Two Former Arkansas Sheriff&#039;s Deputies Charged with Federal Civil Rights Offenses for Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-01-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.343718+00:00",
+"day": "2023-01-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/united-states-attorney-s-office-reaches-639916-settlement-governor-maryland-s-office",
+"title": "United States Attorney’s Office Reaches $639,916 Settlement with Governor of Maryland’s Office on Service and Volunteerism to Resolve Alleged False Claims for AmeriCorps Program Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "alleged",
+"pub": "2023-01-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.476876+00:00",
+"day": "2023-01-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdar/pr/two-former-arkansas-sheriff-s-deputies-charged-federal-civil-rights-offenses-using",
+"title": "Two Former Arkansas Sheriff’s Deputies Charged with Federal Civil Rights Offenses for Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-01-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.343658+00:00",
+"day": "2023-01-24",
+"bf": 1
+}
+]

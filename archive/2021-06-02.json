@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/man-sentenced-his-role-directing-covid-19-relief-fraud-scheme",
+"title": "Man Sentenced for his Role in Directing COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-06-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.438969+00:00",
+"day": "2021-06-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/virginia-company-agrees-settle-civil-fraud-allegations-paycheck-protection-program",
+"title": "Virginia Company Agrees to Settle Civil Fraud Allegations for Paycheck Protection Program Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2021-06-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.407528+00:00",
+"day": "2021-06-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edwi/pr/pewaukee-man-sentenced-his-role-directing-covid-19-relief-fraud-scheme",
+"title": "Pewaukee Man Sentenced for his Role in Directing COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-06-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.439026+00:00",
+"day": "2021-06-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/charlotte-woman-pleads-guilty-wire-fraud-falsely-obtaining-coronavirus-relief-loan",
+"title": "Charlotte Woman Pleads Guilty To Wire Fraud For Falsely Obtaining Coronavirus Relief Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-06-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.407584+00:00",
+"day": "2021-06-02",
+"bf": 1
+}
+]

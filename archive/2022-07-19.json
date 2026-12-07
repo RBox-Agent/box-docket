@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/california-man-sentenced-over-11-years-27-million-ppp-fraud-scheme",
+"title": "California Man Sentenced to Over 11 Years for $27 Million PPP Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-07-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.561630+00:00",
+"day": "2022-07-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/us-attorney-s-office-resolves-investigation-allegations-race-discrimination-hartland",
+"title": "U.S. Attorney’s Office Resolves Investigation into Allegations of Race Discrimination by Hartland Community School District",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "investigated",
+"pub": "2022-07-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.363528+00:00",
+"day": "2022-07-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/camden-county-man-admits-defrauding-covid-19-relief-programs-and-illegally-possessing",
+"title": "Camden County Man Admits Defrauding COVID-19 Relief Programs and Illegally Possessing Firearm",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2022-07-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.363624+00:00",
+"day": "2022-07-19",
+"bf": 1
+}
+]

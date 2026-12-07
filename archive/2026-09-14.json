@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/former-la-county-sheriffs-deputy-sentenced-nearly-2-years-prison-violating-civil",
+"title": "Former L.A. County Sheriff&#039;s Deputy Sentenced to Nearly 2 Years in Prison for Violating Civil Rights While Providing Off-Duty Security for Crypto Criminal",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-09-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.412145+00:00",
+"day": "2026-09-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/dc-woman-sentenced-ppp-loan-fraud-scheme-uncovered-fentanyl-trafficking-bust",
+"title": "D.C. Woman Sentenced in PPP Loan Fraud Scheme Uncovered by Fentanyl Trafficking Bust",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-09-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.361467+00:00",
+"day": "2026-09-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-de/pr/new-jersey-woman-sentenced-24-months-prison-role-91-million-covid-19-relief-fraud-scheme",
+"title": "New Jersey Woman Sentenced to 24 Months in Prison for Role in $9.1 Million COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-09-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.361368+00:00",
+"day": "2026-09-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/washington-county-man-pleads-guilty-cares-act-fraud",
+"title": "Washington County Man Pleads Guilty in CARES Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-09-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.361411+00:00",
+"day": "2026-09-14",
+"bf": 1
+}
+]

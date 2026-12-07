@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/retired-massachusetts-state-police-sergeant-agrees-plead-guilty-ppp-fraud",
+"title": "Retired Massachusetts State Police Sergeant Agrees to Plead Guilty to PPP Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-04-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.341041+00:00",
+"day": "2026-04-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nm/pr/former-ohkay-owingeh-police-officer-pleads-guilty-obstruction-justice",
+"title": "Former Ohkay Owingeh Police Officer Pleads Guilty to Obstruction of Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-04-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.594515+00:00",
+"day": "2026-04-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/nevada-businesswoman-pleads-guilty-multimillion-dollar-scheme-fraudulently-claim-covid",
+"title": "Nevada Businesswoman Pleads Guilty to Multimillion Dollar Scheme to Fraudulently Claim COVID-19 Tax Credits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-04-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.340975+00:00",
+"day": "2026-04-10",
+"bf": 1
+}
+]

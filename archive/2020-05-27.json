@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/statement-assistant-attorney-general-eric-dreiband-and-nevada-us-attorney-nick-trutanich",
+"title": "Statement from Assistant Attorney General Eric Dreiband and Nevada U.S. Attorney Nick Trutanich on Nevada Governor’s Decision to Adjust Reopening Plans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-05-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.536272+00:00",
+"day": "2020-05-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/statement-principal-deputy-assistant-attorney-general-katharine-t-sullivan-presidential-task",
+"title": "Statement by Principal Deputy Assistant Attorney General Katharine T. Sullivan on Presidential Task Force Listening Sessions for Operation Lady Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "reported",
+"pub": "2020-05-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.536096+00:00",
+"day": "2020-05-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/former-aide-la-city-councilmember-agrees-plead-guilty-rico-charge-stemming-pay-play",
+"title": "Former Aide to L.A. City Councilmember Agrees to Plead Guilty to RICO Charge Stemming from ‘Pay-to-Play’ Corruption Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-05-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.535949+00:00",
+"day": "2020-05-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-macomb-county-commissioner-public-works-anthony-marrocco-indicted-extortion",
+"title": "Former Macomb County Commissioner Of Public Works Anthony Marrocco Indicted For Extortion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-05-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.535852+00:00",
+"day": "2020-05-27",
+"bf": 1
+}
+]

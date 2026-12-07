@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ak/pr/anchorage-businesswoman-sentenced-prison-fraudulently-obtaining-misusing-nearly-1m-covid",
+"title": "Anchorage businesswoman sentenced to prison for fraudulently obtaining, misusing nearly $1M in COVID-19 relief funds for personal gain",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-08-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.395579+00:00",
+"day": "2026-08-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/former-city-councilmen-baldwin-park-and-compton-sentenced-federal-prison-their-roles",
+"title": "Former City Councilmen for Baldwin Park and Compton Sentenced to Federal Prison for Their Roles in Bribery Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-08-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.395623+00:00",
+"day": "2026-08-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ednc/pr/two-lenoir-county-women-guilty-180k-covid-fraud-case",
+"title": "Two Lenoir County Women Guilty in $180K COVID Fraud Case",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2026-08-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.395500+00:00",
+"day": "2026-08-24",
+"bf": 1
+}
+]

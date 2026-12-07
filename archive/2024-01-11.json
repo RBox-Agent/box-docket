@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/former-mpd-officer-found-guilty-bribery-scheme-sell-personal-identifying-information",
+"title": "Former MPD Officer Found Guilty of Bribery in Scheme to Sell Personal Identifying Information of Traffic Crash Victims",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.595461+00:00",
+"day": "2024-01-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/former-albany-county-employee-pleads-guilty-stealing-government-funds",
+"title": "Former Albany County Employee Pleads Guilty to Stealing Government Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-01-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.595389+00:00",
+"day": "2024-01-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/new-york-man-indicted-stealing-covid-19-unemployment-benefits",
+"title": "New York Man Indicted for Stealing COVID-19 Unemployment Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-01-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.393219+00:00",
+"day": "2024-01-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/former-seattle-resident-convicted-bank-fraud-false-covid-19-paycheck-protection",
+"title": "Former Seattle resident convicted of bank fraud for false COVID-19 Paycheck Protection Program filings",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.393304+00:00",
+"day": "2024-01-11",
+"bf": 1
+}
+]

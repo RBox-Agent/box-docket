@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/inmate-pleads-guilty-covid-19-unemployment-benefits-fraud",
+"title": "Inmate Pleads Guilty to COVID-19 Unemployment Benefits Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-06-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.436827+00:00",
+"day": "2022-06-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/five-people-face-federal-charges-fraudulently-obtaining-covid-19-relief-funding",
+"title": "Five people face federal charges for fraudulently obtaining COVID-19 relief funding",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2022-06-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.436899+00:00",
+"day": "2022-06-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/south-texas-mayor-arrested",
+"title": "South Texas mayor arrested",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-06-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.486011+00:00",
+"day": "2022-06-13",
+"bf": 1
+}
+]

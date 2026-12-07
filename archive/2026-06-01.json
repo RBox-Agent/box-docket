@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/former-correctional-officer-sentenced-33-months-prison-conspiracy-obstruction-justice",
+"title": "Former Correctional Officer Sentenced to 33 Months in Prison for Conspiracy, Obstruction of Justice Charges Related to Unlawful Beating of Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.492435+00:00",
+"day": "2026-06-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/former-correctional-officer-sentenced-role-covering-inmate-assault",
+"title": "Former Correctional Officer Sentenced for Role in Covering Up Inmate Assault",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.492487+00:00",
+"day": "2026-06-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/federal-correctional-officer-sentenced-prison-receiving-bribe",
+"title": "Federal Correctional Officer Sentenced to Prison for Receiving a Bribe",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.501155+00:00",
+"day": "2026-06-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndca/pr/florida-resident-sentenced-5-years-obtaining-fraudulent-covid-loans-scams-targeting",
+"title": "Florida Resident Sentenced To 5 Years For Obtaining Fraudulent COVID Loans, Scams Targeting Investors, And Stealing Government Property",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.492622+00:00",
+"day": "2026-06-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-willingboro-township-mayor-sentenced-prison-mortgage-fraud-connection-fraudulent",
+"title": "Former Willingboro Township Mayor Sentenced to Prison For Mortgage Fraud in Connection with Fraudulent Short Sale",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-06-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.492546+00:00",
+"day": "2026-06-01",
+"bf": 1
+}
+]

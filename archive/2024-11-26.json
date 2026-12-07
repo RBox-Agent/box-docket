@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/union-county-man-admits-covid-19-relief-program-fraud",
+"title": "Union County Man Admits COVID-19 Relief Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2024-11-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.469033+00:00",
+"day": "2024-11-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/sunset-chief-police-charged-federal-civil-rights-offense",
+"title": "Sunset Chief of Police Charged with Federal Civil Rights Offense",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-11-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.469080+00:00",
+"day": "2024-11-26",
+"bf": 1
+}
+]

@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-sdca/pr/man-charged-covid-relief-fraud-and-money-laundering",
+"title": "Man Charged with COVID-Relief Fraud and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-05-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.448435+00:00",
+"day": "2023-05-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/charleston-woman-sentenced-covid-19-relief-fraud-scheme",
+"title": "Charleston Woman Sentenced for COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-05-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.448388+00:00",
+"day": "2023-05-04",
+"bf": 1
+}
+]

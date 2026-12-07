@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/rhode-island-man-sentenced-three-years-prison-theft-and-misuse-covid-19-pandemic",
+"title": "Rhode Island Man Sentenced to Three Years in Prison for Theft and Misuse of COVID-19 Pandemic Assistance",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-08-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.485082+00:00",
+"day": "2023-08-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/wood-county-man-sentenced-unlawfully-obtaining-unemployment-and-covid-19-benefits",
+"title": "Wood County Man Sentenced for Unlawfully Obtaining Unemployment and COVID-19 Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-08-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.485127+00:00",
+"day": "2023-08-10",
+"bf": 1
+}
+]

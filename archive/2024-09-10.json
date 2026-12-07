@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-michigan-police-officer-sentenced-civil-rights-violation-violently-assaulting",
+"title": "Former Michigan Police Officer Sentenced for Civil Rights Violation for Violently Assaulting Arrestee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-09-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.345978+00:00",
+"day": "2024-09-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/jacksonville-woman-pleads-guilty-credit-scheme-and-covid-relief-fraud-involving",
+"title": "Jacksonville Woman Pleads Guilty To Credit Scheme And COVID Relief Fraud Involving The Paycheck Protection Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.377936+00:00",
+"day": "2024-09-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/former-utica-mayor-and-school-board-president-sentenced-mail-fraud-scheme",
+"title": "Former Utica Mayor and School Board President Sentenced for Mail Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "convicted",
+"pub": "2024-09-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.346006+00:00",
+"day": "2024-09-10",
+"bf": 1
+}
+]

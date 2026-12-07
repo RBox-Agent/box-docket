@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/statement-assistant-attorney-general-eric-dreiband-and-oregon-us-attorney-billy-williams",
+"title": "Statement from Assistant Attorney General Eric Dreiband and Oregon U.S. Attorney Billy Williams on Oregon Governor’s Reopening Plan for Places of Worship",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-06-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.352867+00:00",
+"day": "2020-06-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndca/pr/san-francisco-public-official-and-contractors-charged-crimes-related-public-corruption",
+"title": "San Francisco Public Official And Contractors Charged With Crimes Related To Public Corruption And Money Laundering Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-06-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.352977+00:00",
+"day": "2020-06-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ne/pr/former-police-chief-sentenced-making-false-statement",
+"title": "Former Police Chief Sentenced for Making a False Statement",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-06-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.397950+00:00",
+"day": "2020-06-08",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edpa/pr/bucks-county-man-sentenced-over-11-years-prison-running-ponzi-schemes-money-laundering",
+"title": "Bucks County Man Sentenced to Over 11 Years in Prison for Running Ponzi Schemes, Money Laundering, and Stealing Over $6 Million in Federal Pandemic Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.574079+00:00",
+"day": "2024-09-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-massachusetts-state-senator-convicted-covid-and-tax-fraud",
+"title": "Former Massachusetts State Senator Convicted of COVID and Tax Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2024-09-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.409129+00:00",
+"day": "2024-09-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/city-officials-indicted",
+"title": "City officials indicted",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-09-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.409091+00:00",
+"day": "2024-09-12",
+"bf": 1
+}
+]

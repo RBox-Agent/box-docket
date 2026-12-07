@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edky/pr/lexington-man-sentenced-money-laundering-and-wire-fraud-involving-covid-relief-loans",
+"title": "Lexington Man Sentenced for Money Laundering and Wire Fraud Involving COVID Relief Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-02-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.485017+00:00",
+"day": "2026-02-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndca/pr/former-san-leandro-city-council-member-pleads-guilty-accepting-bribes-exchange-actions",
+"title": "Former San Leandro City Council Member Pleads Guilty To Accepting Bribes In Exchange For Actions To Benefit Housing Company",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-02-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.400831+00:00",
+"day": "2026-02-11",
+"bf": 1
+}
+]

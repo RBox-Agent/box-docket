@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/indianapolis-police-sergeant-indicted-using-excessive-force",
+"title": "Indianapolis Police Sergeant Indicted for Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-10-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.503010+00:00",
+"day": "2022-10-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/superseding-indictment-adds-obstruction-justice-charge-against-former-indiana-reserve-sheriff",
+"title": "Superseding Indictment Adds Obstruction of Justice Charge Against Former Indiana Reserve Sheriff’s Deputy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-10-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.503101+00:00",
+"day": "2022-10-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ri/pr/united-states-resolves-construction-and-procurement-investigation-route-610-project",
+"title": "United States Resolves Construction and Procurement Investigation into Route 6/10 Project; Former Superintendent to Plead Guilty; Massachusetts Construction Company to Pay $1.5 Million in Connection with False Statements",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-10-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.502959+00:00",
+"day": "2022-10-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/former-henry-county-reserve-sheriff-s-deputy-indicted-obstruction-justice-excessive",
+"title": "Former Henry County Reserve Sheriff’s Deputy Indicted for Obstruction of Justice in Excessive Force Investigation of Former New Castle Police Lieutenant",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-10-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.503207+00:00",
+"day": "2022-10-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/three-indicted-1-million-covid-19-relief-fraud",
+"title": "Three Indicted for $1 Million COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-10-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.365296+00:00",
+"day": "2022-10-19",
+"bf": 1
+}
+]

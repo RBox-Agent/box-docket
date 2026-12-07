@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/two-accused-80000-pandemic-loan-fraud",
+"title": "Two Accused of $80,000 in Pandemic Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-09-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.336736+00:00",
+"day": "2024-09-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndms/pr/mississippi-residents-convicted-fraud-related-covid-19-loans",
+"title": "Mississippi residents convicted of fraud related to Covid-19 loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.336823+00:00",
+"day": "2024-09-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ut/pr/lehi-man-sentenced-stealing-more-300000-covid-relief-funds",
+"title": "Lehi Man Sentenced for Stealing More than $300,000 in COVID Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.336899+00:00",
+"day": "2024-09-11",
+"bf": 1
+}
+]

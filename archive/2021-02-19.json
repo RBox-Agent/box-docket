@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/man-charged-covid-relief-fraud",
+"title": "Man Charged with COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-02-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.544976+00:00",
+"day": "2021-02-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/buffalo-man-charged-covid-relief-fraud",
+"title": "Buffalo Man Charged With COVID Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-02-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.545016+00:00",
+"day": "2021-02-19",
+"bf": 1
+}
+]

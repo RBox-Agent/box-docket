@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/new-orleans-woman-guilty-cares-act-fraud",
+"title": "New Orleans Woman Guilty Of Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-05-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.341265+00:00",
+"day": "2025-05-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ednc/pr/two-women-sentenced-running-more-15-million-covid-19-fraud-scheme",
+"title": "Two Women Sentenced for Running a More Than $1.5 Million COVID-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-05-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.341184+00:00",
+"day": "2025-05-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/new-york-tax-preparer-sentenced-two-years-prison-submitting-fraudulent-pandemic-relief",
+"title": "New York tax preparer sentenced to two years in prison for submitting fraudulent pandemic relief applications",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-05-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.341342+00:00",
+"day": "2025-05-09",
+"bf": 1
+}
+]

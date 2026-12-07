@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edpa/pr/former-us-congressman-and-philadelphia-political-operative-pleads-guilty-election-fraud",
+"title": "Former U.S. Congressman and Philadelphia Political Operative Pleads Guilty to Election Fraud Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-06-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.425438+00:00",
+"day": "2022-06-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/former-mayor-puerto-rico-municipality-sentenced-accepting-bribes",
+"title": "Former Mayor of Puerto Rico Municipality Sentenced for Accepting Bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-06-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.394001+00:00",
+"day": "2022-06-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/grand-jury-charges-memphis-woman-who-allegedly-bought-maserati-luxury-automobile-and",
+"title": "Grand Jury Charges Memphis Woman Who Allegedly Bought Maserati Luxury Automobile and Other Personal Items with Fraudulently Obtained Paycheck Protection Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2022-06-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.519530+00:00",
+"day": "2022-06-06",
+"bf": 1
+}
+]

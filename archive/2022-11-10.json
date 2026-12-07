@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/waxahachie-woman-charged-12-million-paycheck-protection-program-economic-injury",
+"title": "Waxahachie Woman Charged in $1.2 Million Paycheck Protection Program, Economic Injury Disaster Loan Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-11-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.578666+00:00",
+"day": "2022-11-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/georgia-woman-sentenced-nine-years-federal-prison-bank-fraud-identity-theft-and-cares",
+"title": "Georgia Woman Sentenced to Nine Years in Federal Prison for Bank Fraud, Identity Theft, and CARES Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-11-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.578526+00:00",
+"day": "2022-11-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdok/pr/former-correctional-officer-pleads-guilty-accepting-bribes-smuggle-contraband-federal",
+"title": "Former Correctional Officer Pleads Guilty to Accepting Bribes to Smuggle Contraband into Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-11-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.579971+00:00",
+"day": "2022-11-10",
+"bf": 1
+}
+]

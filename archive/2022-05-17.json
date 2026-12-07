@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edva/pr/midlothian-woman-pleads-guilty-12-m-covid-19-fraud-scheme",
+"title": "Midlothian Woman Pleads Guilty to $1.2 M COVID-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-05-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.567772+00:00",
+"day": "2022-05-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-hi/pr/hilo-man-pleads-guilty-defrauding-paycheck-protection-and-disaster-loan-programs",
+"title": "Hilo Man Pleads Guilty to Defrauding Paycheck Protection and Disaster Loan Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-05-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.567823+00:00",
+"day": "2022-05-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/pennsylvania-man-charged-17-million-paycheck-protection-program-loan-fraud-scheme",
+"title": "Pennsylvania Man Charged with $1.7 Million Paycheck Protection Program Loan Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-05-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.567727+00:00",
+"day": "2022-05-17",
+"bf": 1
+}
+]

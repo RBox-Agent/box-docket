@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-congressman-charged-ballot-stuffing-bribery-and-obstruction",
+"title": "Former Congressman Charged with Ballot Stuffing, Bribery, and Obstruction",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-07-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.466228+00:00",
+"day": "2020-07-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/washington-tech-executive-charged-covid-relief-fraud-and-money-laundering",
+"title": "Washington Tech Executive Charged with COVID-Relief Fraud and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-07-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.578136+00:00",
+"day": "2020-07-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/remarks-united-states-attorney-william-m-mcswain-regarding-election-fraud-charges",
+"title": "Remarks by United States Attorney William M. McSwain Regarding Election Fraud Charges Against Former U.S. Congressman and Philadelphia Political Consultant",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-07-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.466403+00:00",
+"day": "2020-07-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/us-attorney-william-m-mcswain-announces-election-fraud-charges-against-former-us",
+"title": "U.S. Attorney William M. McSwain Announces Election Fraud Charges Against Former U.S. Congressman and Philadelphia Political Operative",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-07-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.466313+00:00",
+"day": "2020-07-23",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/buffalo-police-department-receives-doj-grant-implement-shooting-review-process",
+"title": "Buffalo Police Department Receives DOJ Grant To Implement A Shooting Review Process Targeting Unsolved Shootings And Improving Clearance Rates",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-07-23T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.578382+00:00",
+"day": "2020-07-23",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-detroit-police-detective-charged-bribery",
+"title": "FORMER DETROIT POLICE DETECTIVE CHARGED WITH BRIBERY",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.368137+00:00",
+"day": "2021-12-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdal/pr/former-school-superintendent-pleads-guilty-virtual-education-fraud-case",
+"title": "Former School Superintendent Pleads Guilty in Virtual Education Fraud Case",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.368090+00:00",
+"day": "2021-12-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndfl/pr/former-tallahassee-federal-correctional-officer-indicted-bribery-and-introduction",
+"title": "Former Tallahassee Federal Correctional Officer Indicted For Bribery And Introduction of Contraband Into A Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-12-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.368197+00:00",
+"day": "2021-12-17",
+"bf": 1
+}
+]

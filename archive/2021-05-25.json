@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ct/pr/state-senator-and-his-campaign-treasurer-charged-scheme-obtain-public-election-funds",
+"title": "State Senator and His Campaign Treasurer Charged in Scheme to Obtain Public Election Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2021-05-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.525360+00:00",
+"day": "2021-05-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-police-sergeant-charged-overtime-fraud-scheme-0",
+"title": "Former Boston Police Sergeant Charged With Overtime Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-05-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.525437+00:00",
+"day": "2021-05-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/charlotte-man-charged-using-stolen-identities-defraud-government-funded-coronavirus-aid",
+"title": "Charlotte Man Is Charged With Using Stolen Identities To Defraud Government-Funded Coronavirus Aid Relief Programs Of More Than $200,000",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-05-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.525243+00:00",
+"day": "2021-05-25",
+"bf": 1
+}
+]

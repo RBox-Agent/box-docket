@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdga/pr/defendants-sentenced-prison-pandemic-loan-fraud-scheme",
+"title": "Defendants Sentenced to Prison for Pandemic Loan Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-12-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.469696+00:00",
+"day": "2025-12-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndca/pr/former-antioch-police-officer-sentenced-75-years-prison-conspiring-violate-civil",
+"title": "Former Antioch Police Officer Sentenced To 7.5 Years In Prison For Conspiring To Violate Civil Rights And Distribute Anabolic Steroids, And Obstructing Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-12-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.469647+00:00",
+"day": "2025-12-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/three-puerto-rico-police-officers-indicted-civil-rights-violation-and-falsification",
+"title": "Three Puerto Rico Police Officers Indicted for Civil-Rights Violation and Falsification of Records",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2025-12-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.476634+00:00",
+"day": "2025-12-02",
+"bf": 1
+}
+]

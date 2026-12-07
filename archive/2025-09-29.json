@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/former-los-angeles-county-sheriffs-deputy-pleads-guilty-conspiring-corrupt",
+"title": "Former Los Angeles County Sheriff&#039;s Deputy Pleads Guilty to Conspiring with Corrupt Cryptocurrency Figure to Extort and Falsely Arrest Rivals",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.457507+00:00",
+"day": "2025-09-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/texas-woman-pleads-guilty-fraudulently-obtaining-tens-thousands-eaton-fire-disaster",
+"title": "Texas Woman Pleads Guilty to Fraudulently Obtaining Tens of Thousands of Eaton Fire Disaster Money and COVID Jobless Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.457436+00:00",
+"day": "2025-09-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/jacksonville-man-pleads-guilty-defrauding-investors-and-obtaining-fraudulent-paycheck",
+"title": "Jacksonville Man Pleads Guilty To Defrauding Investors And Obtaining Fraudulent Paycheck Protection Program Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-09-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.457361+00:00",
+"day": "2025-09-29",
+"bf": 1
+}
+]

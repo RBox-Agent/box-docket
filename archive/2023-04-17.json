@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/40-officers-china-s-national-police-charged-transnational-repression-schemes-targeting-us",
+"title": "40 Officers of China’s National Police Charged in Transnational Repression Schemes Targeting U.S. Residents",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-04-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.567136+00:00",
+"day": "2023-04-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/34-officers-peoples-republic-china-national-police-charged-perpetrating-transnational",
+"title": "34 Officers of People&#039;s Republic of China National Police Charged with Perpetrating Transnational Repression Scheme Targeting U.S. Residents",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-04-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.369637+00:00",
+"day": "2023-04-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edwa/pr/justice-department-secures-agreement-washington-school-district-remedy-discriminatory",
+"title": "Justice Department Secures Agreement with Washington School District to Remedy Discriminatory Seclusion and Restraint Practices",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2023-04-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.369779+00:00",
+"day": "2023-04-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ne/pr/former-oakland-police-chief-pleads-guilty-misuse-public-funds",
+"title": "Former Oakland Police Chief Pleads Guilty to Misuse of Public Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-04-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.567050+00:00",
+"day": "2023-04-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/sumter-woman-sentenced-federal-prison-tax-and-covid-19-loan-fraud-scheme",
+"title": "Sumter Woman Sentenced to Federal Prison in Tax and Covid-19 Loan Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-04-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.369675+00:00",
+"day": "2023-04-17",
+"bf": 1
+}
+]

@@ -1,0 +1,86 @@
+[
+{
+"link": "https://www.justice.gov/usao-co/pr/denver-woman-pleads-guilty-33-million-covid-fraud",
+"title": "Denver Woman Pleads Guilty to $3.3 Million Covid Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-04-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.523169+00:00",
+"day": "2023-04-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-stoneham-police-officer-indicted-wire-fraud",
+"title": "Former Stoneham Police Officer Indicted for Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-04-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.523213+00:00",
+"day": "2023-04-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/former-bureau-prisons-correctional-officer-pleads-guilty-providing-contraband-federal",
+"title": "Former Bureau Of Prisons Correctional Officer Pleads Guilty To Providing Contraband To Federal Inmates",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-04-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.523502+00:00",
+"day": "2023-04-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdtn/pr/maury-county-corrections-officer-convicted-obstruction-justice",
+"title": "Maury County Corrections Officer Convicted Of Obstruction Of Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-04-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.523130+00:00",
+"day": "2023-04-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/rensselaer-county-officials-indicted-civil-rights-conspiracy",
+"title": "Rensselaer County Officials Indicted for Civil Rights Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-04-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.523459+00:00",
+"day": "2023-04-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/hinds-county-sheriff-candidate-indicted-soliciting-bribes-and-providing-ammunition",
+"title": "Hinds County Sheriff Candidate Indicted for Soliciting Bribes and Providing Ammunition to a Convicted Felon",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-04-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.523306+00:00",
+"day": "2023-04-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/former-st-joseph-police-officer-and-his-wife-former-deputy-plead-guilty-fraud-scheme",
+"title": "Former St. Joseph Police Officer and His Wife, a Former Deputy, Plead Guilty to Fraud Scheme Against Fraternal Order of Police",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2023-04-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.523408+00:00",
+"day": "2023-04-27",
+"bf": 1
+}
+]

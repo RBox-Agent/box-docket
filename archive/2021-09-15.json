@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-massachusetts-state-representative-sentenced-prison-embezzling-campaign-funds-bank",
+"title": "Former Massachusetts State Representative Sentenced to Prison for Embezzling Campaign Funds, Bank Fraud and Tax Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2021-09-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.525723+00:00",
+"day": "2021-09-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/worcester-man-pleads-guilty-fraud-and-identity-theft-charges-related-covid-19-pandemic",
+"title": "Worcester Man Pleads Guilty to Fraud and Identity Theft Charges Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-09-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.525815+00:00",
+"day": "2021-09-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/middlesex-county-man-charged-13-million-paycheck-protection-program-and-economic-injury",
+"title": "Middlesex County Man Charged with $1.3 Million in Paycheck Protection Program and Economic Injury Disaster Loan Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-09-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.477009+00:00",
+"day": "2021-09-15",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/malden-man-indicted-cares-act-pandemic-unemployment-fraud-and-identity-fraud",
+"title": "Malden Man Indicted for CARES Act Pandemic Unemployment Fraud and Identity Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-07-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.523052+00:00",
+"day": "2020-07-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/former-deputy-director-signal-network-enterprise-center-fort-gordon-sentenced-federal",
+"title": "Former deputy director of Signal Network Enterprise Center at Fort Gordon sentenced to federal prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-07-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.522514+00:00",
+"day": "2020-07-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/former-jackson-police-officer-charged-enticement-minor-and-obstruction-investigation",
+"title": "Former Jackson Police Officer Charged with Enticement of a Minor and Obstruction of an Investigation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-07-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.522470+00:00",
+"day": "2020-07-21",
+"bf": 1
+}
+]

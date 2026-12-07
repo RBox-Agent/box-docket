@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/arkansas-man-charged-100-million-covid-19-health-care-fraud-scheme",
+"title": "Arkansas Man Charged in $100 Million COVID-19 Health Care Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-11-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.581637+00:00",
+"day": "2021-11-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-newark-police-officer-sentenced-46-months-prison-bribery-and-assisting-preparing",
+"title": "Former Newark Police Officer Sentenced to 46 Months in Prison for Bribery and Assisting in Preparing False Federal Tax Return",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-11-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.483134+00:00",
+"day": "2021-11-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/tigard-man-indicted-insurance-fraud-scheme-and-obtaining-pandemic-unemployment-assistance",
+"title": "Tigard Man Indicted for Insurance Fraud Scheme and Obtaining Pandemic Unemployment Assistance for Time in Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-11-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.483199+00:00",
+"day": "2021-11-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/greer-man-pleads-guilty-wire-fraud-and-money-laundering-involving-just-under-2-million",
+"title": "Greer Man Pleads Guilty to Wire Fraud and Money Laundering Involving Just Under $2 Million in Coronavirus Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-11-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.581796+00:00",
+"day": "2021-11-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdar/pr/lavaca-man-charged-100-million-covid-19-health-care-fraud-scheme",
+"title": "Lavaca Man Charged in $100 Million COVID-19 Health Care Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-11-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.581728+00:00",
+"day": "2021-11-03",
+"bf": 1
+}
+]

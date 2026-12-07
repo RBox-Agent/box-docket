@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edpa/pr/philadelphia-police-officer-indicted-false-statement-and-obstruction-charges",
+"title": "Philadelphia Police Officer Indicted on False Statement and Obstruction Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-04-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.560374+00:00",
+"day": "2021-04-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/man-pleads-guilty-counterfeit-covid-19-stimulus-checks-scheme",
+"title": "Man Pleads Guilty to Counterfeit COVID-19 Stimulus Checks Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-04-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.458576+00:00",
+"day": "2021-04-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/muncie-police-officers-indicted-additional-charges-excessive-force-and-obstruction",
+"title": "Muncie Police Officers Indicted on Additional Charges of Excessive Force and Obstruction",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-04-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.560233+00:00",
+"day": "2021-04-14",
+"bf": 1
+}
+]

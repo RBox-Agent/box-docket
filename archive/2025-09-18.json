@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndca/pr/former-antioch-police-officer-found-guilty-conspiracy-against-rights",
+"title": "Former Antioch Police Officer Found Guilty Of Conspiracy Against Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-09-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.501677+00:00",
+"day": "2025-09-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndwv/pr/two-convicted-covid-fraud-west-virginia",
+"title": "Two Convicted of COVID Fraud in West Virginia",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-09-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.371645+00:00",
+"day": "2025-09-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/former-essex-county-sheriffs-officer-admits-bank-fraud-conspiracy",
+"title": "Former Essex County Sheriff’s Officer Admits Bank Fraud Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2025-09-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.526791+00:00",
+"day": "2025-09-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/former-assistant-district-attorney-lafayette-convicted-conspiracy-and-bribery-charges",
+"title": "Former Assistant District Attorney in Lafayette Convicted of Conspiracy and Bribery Charges in Federal Case",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-09-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.593885+00:00",
+"day": "2025-09-18",
+"bf": 1
+}
+]

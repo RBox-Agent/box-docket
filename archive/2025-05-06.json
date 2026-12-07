@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/union-county-man-sentenced-24-months-prison-900000-covid-19-relief-program-fraud",
+"title": "Union County Man Sentenced to 24 Months in Prison for $900,000 COVID-19 Relief Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.456175+00:00",
+"day": "2025-05-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/former-nycha-superintendent-sentenced-18-months-prison-after-trial-conviction-bribery",
+"title": "Former NYCHA Superintendent Sentenced To 18 Months In Prison After Trial Conviction For Bribery And Extortion Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.456126+00:00",
+"day": "2025-05-06",
+"bf": 1
+}
+]

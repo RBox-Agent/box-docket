@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edky/pr/six-former-kentucky-state-corrections-officers-sentenced-violating-civil-rights-inmate",
+"title": "Six Former Kentucky State Corrections Officers Sentenced for Violating the Civil Rights of an Inmate and Obstruction of Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.376116+00:00",
+"day": "2024-03-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/former-chairman-village-hempstead-housing-authority-sentenced-10-years-prison-fraud",
+"title": "Former Chairman of the Village of Hempstead Housing Authority Sentenced to 10 Years in Prison for Fraud and Corruption",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-03-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.419346+00:00",
+"day": "2024-03-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-vt/pr/new-haven-vermont-woman-sentenced-prison-term-pandemic-fraud",
+"title": "New Haven, Vermont Woman Sentenced to Prison Term for Pandemic Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.376040+00:00",
+"day": "2024-03-11",
+"bf": 1
+}
+]

@@ -1,0 +1,86 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/current-and-former-louisville-kentucky-police-officers-charged-federal-crimes-related-death",
+"title": "Current and Former Louisville, Kentucky Police Officers Charged with Federal Crimes Related to Death of Breonna Taylor",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.593452+00:00",
+"day": "2022-08-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-governor-puerto-rico-arrested-bribery-scheme",
+"title": "Former Governor of Puerto Rico Arrested in Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2022-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.593386+00:00",
+"day": "2022-08-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtx/pr/former-north-texas-mayor-and-land-developer-husband-sentenced-public-corruption",
+"title": "Former North Texas Mayor and Land Developer Husband Sentenced for Public Corruption Convictions",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.593564+00:00",
+"day": "2022-08-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/former-erie-county-sheriff-sergeant-charged-deprivation-rights",
+"title": "Former Erie County Sheriff Sergeant Charged with Deprivation of Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.593508+00:00",
+"day": "2022-08-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/las-vegas-felon-sentenced-prison-unlawful-possession-stolen-firearm-and-covid-relief",
+"title": "Las Vegas Felon Sentenced To Prison For Unlawful Possession Of A Stolen Firearm And COVID Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.593732+00:00",
+"day": "2022-08-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/former-long-term-employee-miami-dade-police-department-convicted-covid-19-relief-fraud",
+"title": "Former Long-Term Employee of Miami-Dade Police Department Convicted of Covid-19 Relief Fraud Sentenced to Prison Time",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.593663+00:00",
+"day": "2022-08-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/employee-cottonport-housing-authority-pleads-guilty-theft-federal-program-funds",
+"title": "Employee of Cottonport Housing Authority Pleads Guilty to Theft of Federal Program Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.395920+00:00",
+"day": "2022-08-04",
+"bf": 1
+}
+]

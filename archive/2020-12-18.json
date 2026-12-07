@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/quincy-man-pleads-guilty-covid-19-related-offense",
+"title": "Quincy Man Pleads Guilty to COVID-19 Related Offense",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-12-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.528301+00:00",
+"day": "2020-12-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndok/pr/two-men-charged-after-fraudulently-applying-paycheck-protection-program-loans",
+"title": "Two Men Charged After Fraudulently Applying for Paycheck Protection Program Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-12-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.342950+00:00",
+"day": "2020-12-18",
+"bf": 1
+}
+]

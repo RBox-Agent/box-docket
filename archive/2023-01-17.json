@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/physician-convicted-misappropriating-approximately-250000-covid-19-relief-programs",
+"title": "Physician Convicted for Misappropriating Approximately $250,000 from COVID-19 Relief Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-01-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.357819+00:00",
+"day": "2023-01-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/chicago-area-businesswoman-charged-covid-relief-fraud",
+"title": "Chicago-Area Businesswoman Charged With COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-01-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.357760+00:00",
+"day": "2023-01-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/two-suburban-chicago-police-officers-indicted-federal-corruption-charges",
+"title": "Two Suburban Chicago Police Officers Indicted on Federal Corruption Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-01-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.357704+00:00",
+"day": "2023-01-17",
+"bf": 1
+}
+]

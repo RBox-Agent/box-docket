@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edca/pr/fresno-man-pleads-guilty-committing-144000-covid-19-fraud",
+"title": "Fresno Man Pleads Guilty to Committing $144,000 in COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-11-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.376602+00:00",
+"day": "2024-11-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/scranton-man-charged-committing-850000-covid-19-pandemic-fraud",
+"title": "Scranton Man Charged With Committing $850,000 In Covid-19 Pandemic Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-11-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.376554+00:00",
+"day": "2024-11-06",
+"bf": 1
+}
+]

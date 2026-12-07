@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/department-justice-requesting-data-governors-states-issued-covid-19-orders-may-have-resulted",
+"title": "Department of Justice Requesting Data From Governors of States that Issued COVID-19 Orders that May Have Resulted in Deaths of Elderly Nursing Home Residents",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "reported",
+"pub": "2020-08-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.455647+00:00",
+"day": "2020-08-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/miami-neighbors-charged-covid-relief-fraud-after-falsely-claiming-be-farmers",
+"title": "Miami Neighbors Charged with COVID-Relief Fraud after Falsely Claiming to be Farmers",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-08-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.455816+00:00",
+"day": "2020-08-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/nevada-man-charged-using-covid-relief-funds-buy-house",
+"title": "Nevada Man Charged with Using COVID-Relief Funds to Buy House",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-08-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.455747+00:00",
+"day": "2020-08-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/north-carolina-state-legislator-pleads-guilty-making-false-statement-bank",
+"title": "North Carolina State Legislator Pleads Guilty to Making a False Statement to a Bank",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2020-08-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.455691+00:00",
+"day": "2020-08-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/buffalo-woman-pleads-guilty-assault-spitting-postal-employee-and-claiming-have",
+"title": "Buffalo Woman Pleads Guilty To Assault For Spitting On Postal Employee And Claiming To Have The Coronavirus",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-08-26T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.455899+00:00",
+"day": "2020-08-26",
+"bf": 1
+}
+]

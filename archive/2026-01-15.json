@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/chicago-businessman-sentenced-role-bank-fraud-and-pandemic-relief-fraud-schemes",
+"title": "Chicago Businessman Sentenced for Role in Bank Fraud and Pandemic-Relief Fraud Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.495921+00:00",
+"day": "2026-01-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-de/pr/semblex-corporation-agrees-pay-3-million-resolve-false-claims-act-allegations-relating",
+"title": "Semblex Corporation Agrees to Pay $3 Million to Resolve False Claims Act Allegations Relating to Paycheck Protection Program Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-01-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.495829+00:00",
+"day": "2026-01-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/tampa-man-sentenced-federal-prison-stealing-more-half-million-dollars-covid-relief",
+"title": "Tampa Man Sentenced to Federal Prison for Stealing More Than Half a Million Dollars in COVID Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.495866+00:00",
+"day": "2026-01-15",
+"bf": 1
+}
+]

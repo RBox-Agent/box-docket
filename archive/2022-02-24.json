@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/three-former-minneapolis-police-officers-convicted-federal-civil-rights-violations-death",
+"title": "Three Former Minneapolis Police Officers Convicted of Federal Civil Rights Violations for Death of George Floyd",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-02-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.356741+00:00",
+"day": "2022-02-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/dc-department-corrections-officer-arrested-bribery-and-smuggling-contraband",
+"title": "D.C. Department of Corrections Officer Arrested for Bribery and Smuggling of Contraband",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-02-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.356584+00:00",
+"day": "2022-02-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/hull-man-sentenced-fraudulently-submitting-cares-act-small-business-loans",
+"title": "Hull Man Sentenced for Fraudulently Submitting CARES Act Small Business Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-02-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.356694+00:00",
+"day": "2022-02-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/chesterland-man-sentenced-prison-and-ordered-pay-restitution-covid-19-relief-fraud",
+"title": "Chesterland Man Sentenced to Prison and Ordered to Pay Restitution for COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-02-24T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.356644+00:00",
+"day": "2022-02-24",
+"bf": 1
+}
+]

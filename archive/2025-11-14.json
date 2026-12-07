@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/odessa-man-indicted-stealing-more-250000-ppp-funds",
+"title": "Odessa Man Indicted For Stealing More Than $250,000 In PPP Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-11-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.509388+00:00",
+"day": "2025-11-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/mt-carmel-borough-police-officers-sentenced-prison-violating-civil-rights",
+"title": "Mt. Carmel Borough Police Officers Sentenced To Prison For Violating Civil Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-11-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.459357+00:00",
+"day": "2025-11-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndms/pr/ruleville-police-officer-arrested-extortion-during-traffic-stop",
+"title": "Ruleville Police Officer Arrested for Extortion During Traffic Stop",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2025-11-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.438475+00:00",
+"day": "2025-11-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nm/pr/texas-man-indicted-federal-charges-covid-19-unemployment-fraud-scheme",
+"title": "Texas Man Indicted on Federal Charges for COVID-19 Unemployment Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-11-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.459405+00:00",
+"day": "2025-11-14",
+"bf": 1
+}
+]

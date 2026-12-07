@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-state-senator-and-sisterbusiness-owner-charged-obstruction-justice",
+"title": "Former State Senator and Sister/Business Owner Charged with Obstruction of Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2024-06-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.562286+00:00",
+"day": "2024-06-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/stoughton-man-sentenced-over-11-years-role-cocaine-trafficking-conspiracy-and-bank-and",
+"title": "Stoughton Man Sentenced to Over 11 Years for Role in Cocaine Trafficking Conspiracy and Bank and Wire Fraud Scheme Related to COVID-19 Pandemic Relief Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.450958+00:00",
+"day": "2024-06-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/covid-19-stimulus-check-theft-sends-houston-resident-prison",
+"title": "COVID-19 stimulus check theft sends Houston resident to prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2024-06-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.450869+00:00",
+"day": "2024-06-21",
+"bf": 1
+}
+]

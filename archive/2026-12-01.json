@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/miami-developer-agrees-plead-guilty-defrauding-pandemic-relief-loan-programs",
+"title": "Miami Developer Agrees to Plead Guilty to Defrauding Pandemic Relief Loan Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-12-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.433305+00:00",
+"day": "2026-12-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/west-roxbury-man-sentenced-fraudulently-obtaining-covid-relief-funds",
+"title": "West Roxbury Man Sentenced for Fraudulently Obtaining COVID-Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-12-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.433358+00:00",
+"day": "2026-12-01",
+"bf": 1
+}
+]

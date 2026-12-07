@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/statement-solicitor-general-noel-francisco-passing-former-deputy-solicitor-general-lawrence",
+"title": "Statement from Solicitor General Noel Francisco on the Passing of Former Deputy Solicitor General Lawrence Wallace",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-02-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.436512+00:00",
+"day": "2020-02-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/cincinnati-city-council-president-charged-honest-services-wire-fraud-bribery-attempted",
+"title": "Cincinnati City Council president charged with honest services wire fraud, bribery, attempted extortion",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-02-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.436586+00:00",
+"day": "2020-02-25",
+"bf": 1
+}
+]

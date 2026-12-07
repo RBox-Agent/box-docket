@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/huntington-county-woman-sentenced-one-year-and-one-day-federal-prison-pandemic-fraud",
+"title": "Huntington County Woman Sentenced To One Year And One Day In Federal Prison For Pandemic Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-01-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.540723+00:00",
+"day": "2022-01-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/drug-trafficker-sentenced-additional-prison-time-committing-ppp-fraud-while-bond",
+"title": "Drug trafficker sentenced to additional prison time for committing PPP fraud while on bond",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-01-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.540863+00:00",
+"day": "2022-01-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/utica-police-officer-pleads-guilty-civil-rights-violation-felony",
+"title": "Utica Police Officer Pleads Guilty to Civil Rights Violation Felony",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-01-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.540809+00:00",
+"day": "2022-01-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-or/pr/portland-man-pleads-guilty-bank-fraud-after-stealing-covid-relief-funds",
+"title": "Portland Man Pleads Guilty to Bank Fraud After Stealing Covid-Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-01-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.540771+00:00",
+"day": "2022-01-25",
+"bf": 1
+}
+]

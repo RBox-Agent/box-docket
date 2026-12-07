@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-oregon-state-employee-pleads-guilty-federal-civil-rights-charges-after-violating",
+"title": "Former Oregon State Employee Pleads Guilty to Federal Civil Rights Charges After Violating Civil Rights of a Woman with Disabilities",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.446723+00:00",
+"day": "2024-01-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/north-las-vegas-man-sentenced-prison-11-million-covid-19-relief-fraud",
+"title": "North Las Vegas Man Sentenced To Prison For $1.1 Million COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.400955+00:00",
+"day": "2024-01-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/kanawha-county-woman-sentenced-covid-19-relief-fraud-scheme",
+"title": "Kanawha County Woman Sentenced for COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-01-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.446679+00:00",
+"day": "2024-01-09",
+"bf": 1
+}
+]

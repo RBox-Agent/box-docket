@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmo/pr/university-city-man-admits-missouri-medicaid-pandemic-loan-fraud",
+"title": "University City Man Admits Missouri Medicaid, Pandemic Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2023-02-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.584274+00:00",
+"day": "2023-02-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-me/pr/norway-man-charged-ppp-loan-fraud",
+"title": "Norway Man Charged with PPP Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-02-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.420802+00:00",
+"day": "2023-02-21",
+"bf": 1
+}
+]

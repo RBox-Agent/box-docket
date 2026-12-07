@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/statement-deputy-attorney-general-lisa-o-monaco-sentencing-el-shafee-elsheikh",
+"title": "Statement by Deputy Attorney General Lisa O. Monaco on the Sentencing of El Shafee Elsheikh",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "reported",
+"pub": "2022-08-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.560540+00:00",
+"day": "2022-08-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ks/pr/kansas-chiropractor-indicted-ppp-loan-fraud",
+"title": "Kansas Chiropractor Indicted for PPP Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-08-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.376655+00:00",
+"day": "2022-08-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/las-vegas-resident-indicted-covid-19-relief-fraud-scheme",
+"title": "Las Vegas Resident Indicted For COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-08-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.560618+00:00",
+"day": "2022-08-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/north-las-vegas-felon-pleads-guilty-unlawful-possession-ammunition-and-covid-19-relief",
+"title": "North Las Vegas Felon Pleads Guilty To Unlawful Possession Of Ammunition And COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-08-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.560700+00:00",
+"day": "2022-08-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/buffalo-man-arrested-charged-fraudulently-receiving-millions-dollars-covid-19-funds",
+"title": "Buffalo Man Arrested, Charged With Fraudulently Receiving Millions Of Dollars In COVID 19 Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-08-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.559916+00:00",
+"day": "2022-08-19",
+"bf": 1
+}
+]

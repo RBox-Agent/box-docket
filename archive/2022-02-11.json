@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/northern-virginia-company-settles-false-claims-act-allegations-improper-paycheck-protection",
+"title": "Northern Virginia Company Settles False Claims Act Allegations of Improper Paycheck Protection Program Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2022-02-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.441759+00:00",
+"day": "2022-02-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/mayor-stonecrest-and-bookkeeper-plead-guilty-theft-covid-19-relief-funds",
+"title": "Mayor of Stonecrest and bookkeeper plead guilty to theft of COVID-19 relief funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-02-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.339870+00:00",
+"day": "2022-02-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/former-city-councilman-adam-mcfadden-going-prison-wire-fraud-conviction-and-filing",
+"title": "Former City Councilman Adam McFadden Going To Prison For Wire Fraud Conviction And Filing A False Tax Return",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2022-02-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.339991+00:00",
+"day": "2022-02-11",
+"bf": 1
+}
+]

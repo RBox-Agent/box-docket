@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/california-tax-preparer-pleads-guilty-filing-false-returns-and-fraudulently-obtaining-covid",
+"title": "California Tax Preparer Pleads Guilty to Filing False Returns and Fraudulently Obtaining COVID Benefits; Caused More than $25 Million in Losses to the Government",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-05-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.397521+00:00",
+"day": "2026-05-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/tangipahoa-woman-guilty-cares-act-fraud",
+"title": "Tangipahoa Woman Guilty of Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-05-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.397663+00:00",
+"day": "2026-05-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/chicago-police-sergeant-charged-federal-court-fraudulently-obtaining-covid-relief",
+"title": "Chicago Police Sergeant Charged in Federal Court With Fraudulently Obtaining Covid-Relief Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-05-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.397571+00:00",
+"day": "2026-05-05",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/new-york-brothers-charged-covid-relief-fraud",
+"title": "New York Brothers Charged With COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-09-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.446165+00:00",
+"day": "2020-09-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/seven-charged-connection-over-750000-money-laundering-scheme-involving-funds-paycheck",
+"title": "Seven Charged in Connection with Over $750,000 Money Laundering Scheme Involving Funds From Paycheck Protection Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-09-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.446020+00:00",
+"day": "2020-09-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/bridgeport-police-chief-and-personnel-director-charged-fraud-false-statements",
+"title": "Bridgeport Police Chief And Personnel Director Charged With Fraud, False Statements In Connection With City’s Hiring Of The Police Chief",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-09-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.446120+00:00",
+"day": "2020-09-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/two-brothers-charged-covid-relief-fraud",
+"title": "Two Brothers Charged With COVID Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-09-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.441208+00:00",
+"day": "2020-09-10",
+"bf": 1
+}
+]

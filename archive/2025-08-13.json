@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/guy-van-baalen-appointed-acting-us-trustee-florida-georgia-puerto-rico-and-us-virgin-islands",
+"title": "Guy A. Van Baalen Appointed as Acting U.S. Trustee for Florida, Georgia, Puerto Rico, and U.S. Virgin Islands",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2025-08-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.397234+00:00",
+"day": "2025-08-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdga/pr/southwest-georgia-man-found-guilty-trial-pandemic-wire-fraud-scheme",
+"title": "Southwest Georgia Man Found Guilty at Trial of Pandemic Wire Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-08-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.502413+00:00",
+"day": "2025-08-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/former-city-council-member-guilty-facilitating-bribe-payments",
+"title": "Former city council member guilty of facilitating bribe payments",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2025-08-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.502356+00:00",
+"day": "2025-08-13",
+"bf": 1
+}
+]

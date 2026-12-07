@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edpa/pr/dauphin-county-man-pleads-guilty-pandemic-unemployment-assistance-scheme",
+"title": "Dauphin County Man Pleads Guilty to Pandemic Unemployment Assistance Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-03-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.485686+00:00",
+"day": "2026-03-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edwi/pr/former-milwaukee-police-officer-sentenced-five-years-federal-prison",
+"title": "Former Milwaukee Police Officer Sentenced to Five Years in Federal Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-03-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.425952+00:00",
+"day": "2026-03-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nm/pr/texas-man-sentenced-covid-19-unemployment-fraud-scheme",
+"title": "Texas Man Sentenced for COVID-19 Unemployment Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-03-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.425992+00:00",
+"day": "2026-03-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/dunkirk-man-pleads-guilty-theft-government-funds-involving-covid-19-fraud-0",
+"title": "Dunkirk man pleads guilty to theft of government funds involving COVID-19 fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-03-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.443544+00:00",
+"day": "2026-03-25",
+"bf": 1
+}
+]

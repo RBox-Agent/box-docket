@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edny/pr/former-long-island-school-official-pleads-guilty-kickback-scheme",
+"title": "Former Long Island School Official Pleads Guilty in Kickback Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-11-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.508805+00:00",
+"day": "2022-11-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdny/pr/former-rochester-housing-authority-chair-going-prison-fraud-money-laundering-and-lying",
+"title": "Former Rochester Housing Authority Chair Going To Prison For Fraud, Money Laundering And Lying To The FBI",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2022-11-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.404526+00:00",
+"day": "2022-11-29",
+"bf": 1
+}
+]

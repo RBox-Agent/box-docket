@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edpa/pr/bucks-county-man-pleads-guilty-ponzi-schemes-money-laundering-and-stealing-over-6",
+"title": "Bucks County Man Pleads Guilty to “Ponzi” Schemes, Money Laundering, and Stealing Over $6 Million in Federal Pandemic Relief",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.453896+00:00",
+"day": "2023-11-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/alexandria-man-pleads-guilty-12m-covid-fraud-scheme",
+"title": "Alexandria Man Pleads Guilty to $1.2M COVID Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.568757+00:00",
+"day": "2023-11-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/man-who-opened-fire-atf-agents-and-lakeland-police-officers-after-highspeed-chase-i-4",
+"title": "Man Who Opened Fire On ATF Agents And Lakeland Police Officers After Highspeed Chase On I-4 Pleads Guilty",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-11-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.453843+00:00",
+"day": "2023-11-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdtn/pr/former-tennessee-supervisory-corrections-officer-sentenced-civil-rights-offenses-after",
+"title": "Former Tennessee Supervisory Corrections Officer Sentenced for Civil Rights Offenses After Assaulting an Inmate and Ignoring His Medical Needs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.453976+00:00",
+"day": "2023-11-01",
+"bf": 1
+}
+]

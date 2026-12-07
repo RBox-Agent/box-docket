@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/former-lasd-deputy-sentenced-two-years-federal-prison-falsely-imprisoning-victim-and",
+"title": "Former LASD Deputy Sentenced to Two Years in Federal Prison for Falsely Imprisoning a Victim and Then Trying to Cover Up His Crime",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-12-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.524044+00:00",
+"day": "2023-12-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/albany-man-pleads-guilty-pandemic-relief-fraud",
+"title": "Albany Man Pleads Guilty to Pandemic Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-12-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.564923+00:00",
+"day": "2023-12-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/former-miami-dade-police-officer-sentenced-covid-19-relief-fraud",
+"title": "Former Miami-Dade Police Officer Sentenced for COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-12-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.524001+00:00",
+"day": "2023-12-11",
+"bf": 1
+}
+]

@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-ednc/pr/six-indicted-covid-19-hope-fraud-scheme-allegedly-defrauded-north-carolina-rental",
+"title": "Six Indicted in COVID-19 HOPE Fraud Scheme that Allegedly Defrauded North Carolina Rental Assistance Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.393958+00:00",
+"day": "2023-11-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-massachusetts-state-senator-arrested-covid-fraud",
+"title": "Former Massachusetts State Senator Arrested for COVID Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2023-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.357335+00:00",
+"day": "2023-11-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/former-correctional-officer-sentenced-federal-prison-smuggling-controlled-substances",
+"title": "Former Correctional Officer Sentenced to Federal Prison for Smuggling Controlled Substances Into The Prince George’s County Department of Corrections Detention Facility",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.411786+00:00",
+"day": "2023-11-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdla/pr/former-west-baton-rouge-parish-sheriffs-employee-sentenced-10-months-federal-prison",
+"title": "Former West Baton Rouge Parish Sheriff’s Employee Sentenced to 10 Months in Federal Prison for Theft of Over $150,000 in Official Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.411731+00:00",
+"day": "2023-11-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/middlesex-county-man-admits-stealing-covid-19-unemployment-benefits",
+"title": "Middlesex County Man Admits Stealing COVID-19 Unemployment Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2023-11-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.411869+00:00",
+"day": "2023-11-17",
+"bf": 1
+}
+]

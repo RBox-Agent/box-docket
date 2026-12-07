@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-louisiana-police-officer-indicted-assaulting-arrestee-and-attempting-cover-it",
+"title": "Former Louisiana Police Officer Indicted for Assaulting an Arrestee and Attempting to Cover It Up",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-10-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.550209+00:00",
+"day": "2021-10-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/louisiana-man-indicted-fraudulently-obtaining-covid-19-relief-funds-and-money-laundering",
+"title": "Louisiana Man Indicted for Fraudulently Obtaining COVID-19 Relief Funds and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-10-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.550138+00:00",
+"day": "2021-10-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/second-former-state-employee-pleads-guilty-2-million-scheme-defraud-office-aids",
+"title": "Second Former State Employee Pleads Guilty in $2 Million Scheme to Defraud the Office of AIDS",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-10-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.339748+00:00",
+"day": "2021-10-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/former-monroe-police-officer-indicted-assaulting-arrestee-and-attempting-cover-it",
+"title": "Former Monroe Police Officer Indicted for Assaulting an Arrestee and Attempting to Cover it Up",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-10-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.339645+00:00",
+"day": "2021-10-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/monroe-man-charged-fraudulently-obtaining-covid-19-relief-funds-and-money-laundering",
+"title": "Monroe Man Charged with Fraudulently Obtaining COVID-19 Relief Funds and Money Laundering",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-10-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.550339+00:00",
+"day": "2021-10-28",
+"bf": 1
+}
+]

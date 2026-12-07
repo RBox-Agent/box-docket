@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/brothers-charged-stealing-millions-dollars-covid-19-relief-funds",
+"title": "Brothers Charged for Stealing Millions of Dollars in COVID-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-04-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.390818+00:00",
+"day": "2023-04-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mt/pr/clinton-business-owner-admits-covid-19-relief-loan-fraud",
+"title": "Clinton business owner admits COVID-19 relief loan fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2023-04-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.545167+00:00",
+"day": "2023-04-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/two-south-florida-residents-indicted-stealing-millions-covid-19-relief-funds",
+"title": "Two South Florida Residents Indicted for Stealing Millions in COVID-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2023-04-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.545315+00:00",
+"day": "2023-04-14",
+"bf": 1
+}
+]

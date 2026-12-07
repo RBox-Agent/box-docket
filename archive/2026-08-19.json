@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/former-west-virginia-sheriffs-office-deputy-indicted-alleged-sexual-assault-female-inmate",
+"title": "Former West Virginia Sheriff’s Office Deputy Indicted for Alleged Deprivation of Rights of Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-08-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.496054+00:00",
+"day": "2026-08-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-az/pr/phoenix-man-sentenced-prison-fraudulently-obtaining-1-million-ppp-loans",
+"title": "Phoenix Man Sentenced to Prison for Fraudulently Obtaining $1 Million in PPP Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-08-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.424757+00:00",
+"day": "2026-08-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/former-prince-georges-county-police-officer-sentenced-connection-insurance-fraud-scheme",
+"title": "Former Prince George’s County Police Officer Sentenced in Connection With Insurance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-08-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.495979+00:00",
+"day": "2026-08-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/former-kanawha-county-sheriffs-deputy-indicted-alleged-deprivation-rights-inmate",
+"title": "Former Kanawha County Sheriff’s Deputy Indicted for Alleged Deprivation of Rights of Inmate",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-08-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.424830+00:00",
+"day": "2026-08-19",
+"bf": 1
+}
+]

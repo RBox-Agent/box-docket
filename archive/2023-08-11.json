@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/orlando-man-sentenced-more-six-years-federal-prison-bribery-public-official-covid-19",
+"title": "Orlando Man Sentenced To More Than Six Years In Federal Prison For Bribery Of Public Official, COVID-19 Fraud, And Enticement Of Prostitution",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-08-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.406891+00:00",
+"day": "2023-08-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdtn/pr/former-tennessee-state-senator-and-co-conspirator-sentenced-campaign-finance-scheme",
+"title": "FORMER TENNESSEE STATE SENATOR AND CO-CONSPIRATOR SENTENCED FOR CAMPAIGN FINANCE SCHEME",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2023-08-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.406843+00:00",
+"day": "2023-08-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/bloomington-woman-sentenced-nearly-55-years-federal-prison-55-million-international",
+"title": "Bloomington Woman Sentenced to Nearly 5.5 Years in Federal Prison for $5.5 Million International COVID Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-08-11T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.406799+00:00",
+"day": "2023-08-11",
+"bf": 1
+}
+]

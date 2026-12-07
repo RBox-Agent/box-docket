@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-az/pr/phoenix-man-sentenced-10-years-prison-22-million-covid-19-fraud-scheme-and-firearm",
+"title": "Phoenix Man Sentenced to 10 Years in Prison for $2.2 Million Covid-19 Fraud Scheme and Firearm Offenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-10-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.506371+00:00",
+"day": "2026-10-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/bureau-prisons-correctional-officer-indicted-bribery",
+"title": "Bureau of Prisons Correctional Officer Indicted for Bribery",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-10-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.506429+00:00",
+"day": "2026-10-14",
+"bf": 1
+}
+]

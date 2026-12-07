@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/three-charged-fraudulently-seeking-29-billion-covid-19-tax-credits",
+"title": "Three Charged for Fraudulently Seeking $2.9 Billion in COVID-19 Tax Credits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-03-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.421165+00:00",
+"day": "2024-03-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/las-vegas-man-sentenced-prison-covid-19-relief-loan-scheme-committed-while-supervised",
+"title": "Las Vegas Man Sentenced To Prison For COVID-19 Relief Loan Scheme Committed While On Supervised Release",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.421106+00:00",
+"day": "2024-03-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdms/pr/former-pearl-police-officer-pleads-guilty-civil-rights-offense",
+"title": "Former Pearl Police Officer Pleads Guilty to Civil Rights Offense",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-03-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.570544+00:00",
+"day": "2024-03-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdpa/pr/former-bethel-park-police-lieutenant-sentenced-transporting-illegal-alien-within",
+"title": "Former Bethel Park Police Lieutenant Sentenced for Transporting Illegal Alien Within the United States",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-03-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.570504+00:00",
+"day": "2024-03-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/canadian-resident-sentenced-3-years-prison-more-1-million-fraud-covid-relief-programs",
+"title": "Canadian resident sentenced to 3+ years in prison for more than $1 million fraud on COVID relief programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.570450+00:00",
+"day": "2024-03-14",
+"bf": 1
+}
+]

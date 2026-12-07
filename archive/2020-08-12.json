@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-houston-independent-school-district-employee-agrees-plead-guilty-college",
+"title": "Former Houston Independent School District Employee Agrees to Plead Guilty in College Admissions Case",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "charged",
+"pub": "2020-08-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.555565+00:00",
+"day": "2020-08-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwi/pr/former-rusk-county-employee-pleads-guilty-fraud-scheme-identity-theft",
+"title": "Former Rusk County Employee Pleads Guilty to Fraud Scheme &amp; Identity Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-08-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.555644+00:00",
+"day": "2020-08-12",
+"bf": 1
+}
+]

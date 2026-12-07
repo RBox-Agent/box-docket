@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-secures-language-access-agreement-sheriffs-office-washington-state",
+"title": "Justice Department Secures Language Access Agreement with Sheriff’s Office in Washington State",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2024-02-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.500583+00:00",
+"day": "2024-02-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/new-york-man-sentenced-600000-covid-fraud-using-stolen-identities",
+"title": "New York Man Sentenced for $600,000 COVID Fraud Using Stolen Identities",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-02-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.534834+00:00",
+"day": "2024-02-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/huron-man-charged-over-25-million-covid-19-relief-fraud",
+"title": "Huron Man Charged with Over $2.5 Million in COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-02-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.534898+00:00",
+"day": "2024-02-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/barred-broker-dealer-sentenced-45-months-prison-12-million-investment-fraud-and",
+"title": "Barred Broker Dealer Sentenced to 45 Months in Prison for $1.2 Million Investment Fraud and Fraudulent $96,000 CARES Act Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-02-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.520078+00:00",
+"day": "2024-02-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/paterson-police-officer-admits-civil-rights-violations",
+"title": "Paterson Police Officer Admits Civil Rights Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2024-02-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.520004+00:00",
+"day": "2024-02-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/brooklyn-woman-sentenced-three-years-prison-covid-19-fraud-scheme-and-fraud-nycha",
+"title": "Brooklyn Woman Sentenced To Three Years In Prison For COVID-19 Fraud Scheme And Fraud On NYCHA",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-02-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.534956+00:00",
+"day": "2024-02-08",
+"bf": 1
+}
+]

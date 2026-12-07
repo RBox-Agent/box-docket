@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/two-former-missouri-police-officers-indicted-federal-civil-rights-violations",
+"title": "Two Former Missouri Police Officers Indicted for Federal Civil Rights Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-07-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.441100+00:00",
+"day": "2024-07-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ednc/pr/durham-man-sentenced-seven-years-role-mortgage-and-covid-19-pandemic-fund-frauds",
+"title": "Durham Man Sentenced to Seven Years for Role in Mortgage and COVID-19 Pandemic Fund Frauds Exceeds $2.9 Million",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-07-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.441167+00:00",
+"day": "2024-07-09",
+"bf": 1
+}
+]

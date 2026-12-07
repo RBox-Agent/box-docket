@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-edtn/pr/justice-department-secures-agreement-addressing-racial-harassments-tennessee-school",
+"title": "Justice Department Secures Agreement with Tennessee School District to Protect Students from Racial Harassment",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2024-06-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.465287+00:00",
+"day": "2024-06-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/two-individuals-sentenced-prison-connection-75-million-multi-state-ppp-fraud-scheme",
+"title": "Two Individuals Sentenced to Prison in Connection With $7.5 Million Multi-State PPP Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.465443+00:00",
+"day": "2024-06-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/lee-county-man-sentenced-prison-135-million-covid-19-relief-fraud-scheme",
+"title": "Lee County Man Sentenced To Prison For $1.35 Million COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-06-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.510243+00:00",
+"day": "2024-06-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nh/pr/woman-sentenced-dozens-fraudulent-applications-pandemic-relief-funds-resulting-theft",
+"title": "Woman Sentenced for Dozens of Fraudulent Applications for Pandemic Relief Funds Resulting in the Theft of More Than $200,000 from Taxpayers",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.465375+00:00",
+"day": "2024-06-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/georgia-siblings-sentenced-federal-prison-defrauding-unemployment-covid-19-relief",
+"title": "Georgia siblings sentenced to federal prison for defrauding unemployment, COVID-19 relief programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-06-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.510197+00:00",
+"day": "2024-06-10",
+"bf": 1
+}
+]

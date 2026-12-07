@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ri/pr/ri-man-charged-fraudulently-seeking-47-million-covid-19-stimulus-loans",
+"title": "RI Man Charged with Fraudulently Seeking $4.7 Million in Covid-19 Stimulus Loans",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-09-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.422982+00:00",
+"day": "2020-09-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/former-broward-county-employee-sentenced-prison-term-accepting-bribes",
+"title": "Former Broward County Employee Sentenced to Prison Term for Accepting Bribes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2020-09-22T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.404428+00:00",
+"day": "2020-09-22",
+"bf": 1
+}
+]

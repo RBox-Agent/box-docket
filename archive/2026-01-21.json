@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-md/pr/dc-man-sentenced-federal-prison-unemployment-insurance-benefits-scheme-during-covid-19",
+"title": "D.C. Man Sentenced to Federal Prison for Unemployment Insurance Benefits Scheme During COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.465170+00:00",
+"day": "2026-01-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/former-georgia-state-representative-pleads-guilty-pandemic-unemployment-fraud-scheme",
+"title": "Former Georgia State Representative Pleads Guilty to Pandemic Unemployment Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2026-01-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.568796+00:00",
+"day": "2026-01-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/former-suburban-chicago-police-officer-convicted-federal-corruption-charges",
+"title": "Former Suburban Chicago Police Officer Convicted of Federal Corruption Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-21T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.568829+00:00",
+"day": "2026-01-21",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-edla/pr/marrero-woman-guilty-tax-fraud-and-ppp-fraud",
+"title": "Marrero Woman Guilty of Tax Fraud and PPP Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.338003+00:00",
+"day": "2026-05-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndal/pr/shelby-county-man-charged-multi-million-dollar-covid-19-loan-fraud-scheme",
+"title": "Shelby County Man Charged in Multi-Million Dollar COVID-19 Loan Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2026-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.504484+00:00",
+"day": "2026-05-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/deputy-district-director-united-states-congressman-indicted-fraudulently-obtaining",
+"title": "Deputy District Director to United States Congressman Indicted for Fraudulently Obtaining Covid-Relief Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2026-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.338119+00:00",
+"day": "2026-05-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/two-brothers-and-public-official-sentenced-collective-55-years-prison-fraud-and",
+"title": "Two Brothers and a Public Official Sentenced to a Collective 55 Years in Prison for Fraud and Bribery Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-05-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.504553+00:00",
+"day": "2026-05-06",
+"bf": 1
+}
+]

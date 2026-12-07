@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/corrections-officer-charged-along-inmates-and-others-conspiracy-smuggle-contraband-dc",
+"title": "Corrections Officer Charged Along with Inmates and Others in Conspiracy to Smuggle Contraband into the D.C. Jail",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.349804+00:00",
+"day": "2024-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/yuba-county-man-sentenced-2-years-and-11-months-prison-submitting-false-claims-against",
+"title": "Yuba County Man Sentenced to 2 Years and 11 Months in Prison for Submitting False Claims Against the United States in Relation to a COVID-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.349569+00:00",
+"day": "2024-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ri/pr/former-rhode-island-correctional-officer-sentenced-smuggling-contraband-federal",
+"title": "Former Rhode Island Correctional Officer Sentenced for Smuggling Contraband into a Federal Detention Center",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.349858+00:00",
+"day": "2024-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/putnam-county-man-sentenced-fraudulently-obtaining-unemployment-and-covid-19-benefits",
+"title": "Putnam County Man Sentenced for Fraudulently Obtaining Unemployment and COVID-19 Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.584668+00:00",
+"day": "2024-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/former-tennessee-state-senator-resentenced-and-additional-fine-imposed",
+"title": "Former Tennessee State Senator Resentenced and an Additional Fine Imposed",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "convicted",
+"pub": "2024-11-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.349677+00:00",
+"day": "2024-11-19",
+"bf": 1
+}
+]

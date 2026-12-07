@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/three-former-memphis-tennessee-police-officers-convicted-federal-felonies-related-death-tyre",
+"title": "Three Former Memphis, Tennessee, Police Officers Convicted of Federal Felonies Related to Death of Tyre Nichols",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-10-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.365900+00:00",
+"day": "2024-10-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/former-cape-girardeau-city-councilman-indicted",
+"title": "Former Cape Girardeau City Councilman Indicted",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-10-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.365854+00:00",
+"day": "2024-10-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtn/pr/three-former-memphis-police-officers-convicted-federal-felonies-related-death-tyre",
+"title": "Three Former Memphis Police Officers Convicted of Federal Felonies Related to Death of Tyre Nichols",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-10-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.354025+00:00",
+"day": "2024-10-03",
+"bf": 1
+}
+]

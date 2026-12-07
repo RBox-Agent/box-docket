@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-louisville-kentucky-police-officer-sentenced-using-excessive-force",
+"title": "Former Louisville, Kentucky Police Officer Sentenced for Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-02-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.384841+00:00",
+"day": "2022-02-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/woman-pleads-guilty-misappropriating-funds-care-covid-19-patients",
+"title": "Woman Pleads Guilty to Misappropriating Funds for Care of COVID-19 Patients",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-02-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.478458+00:00",
+"day": "2022-02-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/springfield-woman-pleads-guilty-unemployment-fraud-related-covid-19-pandemic",
+"title": "Springfield Woman Pleads Guilty to Unemployment Fraud Related to COVID-19 Pandemic",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-02-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.478342+00:00",
+"day": "2022-02-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdga/pr/former-muscogee-county-deputy-clerk-convicted-multimillion-dollar-fraud-co-defendants",
+"title": "Former Muscogee County Deputy Clerk Convicted in Multimillion-Dollar Fraud, Co-Defendants Plead Guilty to Related Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-02-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.478408+00:00",
+"day": "2022-02-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/22-people-charged-connection-multi-million-dollar-paycheck-protection-program-fraud",
+"title": "22 people charged in connection with a multi-million dollar Paycheck Protection Program fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-02-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.384793+00:00",
+"day": "2022-02-01",
+"bf": 1
+}
+]

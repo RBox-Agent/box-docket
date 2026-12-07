@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edtx/pr/two-convicted-eastern-district-texas-covid-fraud-scheme",
+"title": "Two convicted in Eastern District of Texas COVID fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-02-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.512687+00:00",
+"day": "2025-02-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/federal-jury-convicts-former-deputy-using-excessive-force",
+"title": "Federal Jury Convicts Former Deputy For Using Excessive Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2025-02-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.512644+00:00",
+"day": "2025-02-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/south-carolina-woman-sentenced-money-laundering-relation-covid-19-relief-fraud-scheme",
+"title": "South Carolina Woman Sentenced for Money Laundering in Relation to COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-02-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.512745+00:00",
+"day": "2025-02-10",
+"bf": 1
+}
+]

@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-mississippi-police-officer-pleads-guilty-excessive-force-charge",
+"title": "Former Mississippi Police Officer Pleads Guilty to Excessive Force Charge",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-07-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.366983+00:00",
+"day": "2021-07-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdva/pr/southwest-virginia-man-sentenced-108-months-role-pandemic-unemployment-fraud-scheme",
+"title": "Southwest Virginia Man Sentenced to 108 Months for Role in Pandemic Unemployment Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-07-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.366940+00:00",
+"day": "2021-07-27",
+"bf": 1
+}
+]

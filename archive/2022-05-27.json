@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/retired-massachusetts-state-trooper-sentenced-overtime-abuse-investigation-0",
+"title": "Retired Massachusetts State Trooper Sentenced in Overtime Abuse Investigation",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-05-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.346756+00:00",
+"day": "2022-05-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/luzerne-county-woman-charged-covid-19-related-fraud",
+"title": "Luzerne County Woman Charged With Covid-19 Related Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-05-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.346705+00:00",
+"day": "2022-05-27",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/texas-woman-charged-fraudulently-obtaining-nearly-2-million-covid-relief-funds",
+"title": "Texas Woman Charged with Fraudulently Obtaining Nearly $2 Million in COVID Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-09-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.440859+00:00",
+"day": "2020-09-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndok/pr/us-attorney-tulsa-police-chief-and-atf-assistant-director-announce-2150-initiative",
+"title": "U.S. Attorney, Tulsa Police Chief, and ATF Assistant Director announce the “2150 Initiative” in memory of Tulsa Police Sergeant Craig Johnson",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2020-09-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.441053+00:00",
+"day": "2020-09-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/texas-woman-charged-fraudulently-obtaining-nearly-2m-covid-relief-funds",
+"title": "Texas woman charged with fraudulently obtaining nearly $2M in Covid relief funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-09-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.440792+00:00",
+"day": "2020-09-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtx/pr/federal-judge-san-antonio-accepts-guilty-plea-and-sentences-quantadyn-corporation-pay",
+"title": "Federal Judge in San Antonio Accepts Guilty Plea and Sentences QuantaDyn Corporation to Pay Millions of Dollars in Fines and Restitution for Bribery and Government Contract Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-09-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.440912+00:00",
+"day": "2020-09-15",
+"bf": 1
+}
+]

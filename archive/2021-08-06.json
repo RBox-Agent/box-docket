@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-detroit-police-department-officer-sentenced-18-months-bribery",
+"title": "Former Detroit Police Department Officer Sentenced to 18 Months for Bribery",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-08-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.590305+00:00",
+"day": "2021-08-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndok/pr/tulsa-man-sentenced-applying-paycheck-protection-program-loans-under-false-pretenses",
+"title": "Tulsa Man Sentenced for Applying for Paycheck Protection Program Loans under False Pretenses",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-08-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.549544+00:00",
+"day": "2021-08-06",
+"bf": 1
+}
+]

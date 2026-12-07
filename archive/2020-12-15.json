@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-files-race-discrimination-lawsuit-against-housing-authority-oklahoma",
+"title": "Justice Department Files Race Discrimination Lawsuit Against Housing Authority in Oklahoma",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2020-12-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.590393+00:00",
+"day": "2020-12-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/santa-ana-police-officer-agrees-plead-guilty-bribery-charge",
+"title": "Santa Ana Police Officer Agrees to Plead Guilty to Bribery Charge",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2020-12-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.575954+00:00",
+"day": "2020-12-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mt/pr/laurel-man-admits-covid-19-relief-fraud-paycheck-protection-program",
+"title": "Laurel man admits COVID-19 relief fraud with Paycheck Protection Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2020-12-15T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.576055+00:00",
+"day": "2020-12-15",
+"bf": 1
+}
+]

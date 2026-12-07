@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/haverhill-man-arrested-and-charged-filing-fraudulent-pandemic-unemployment-assistance",
+"title": "Haverhill Man Arrested and Charged With Filing Fraudulent Pandemic Unemployment Assistance Claim",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-03-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.459144+00:00",
+"day": "2024-03-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nm/pr/former-state-representative-and-friend-charged-fraud-scheme",
+"title": "Former State Representative and Friend Charged for Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "charged",
+"pub": "2024-03-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.463466+00:00",
+"day": "2024-03-28",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ut/pr/utah-residents-accused-running-covid-19-relief-fraud-scheme-face-federal-charges",
+"title": "Utah Residents Accused of Running a COVID-19 Relief Fraud Scheme Face Federal Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-03-28T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.459219+00:00",
+"day": "2024-03-28",
+"bf": 1
+}
+]

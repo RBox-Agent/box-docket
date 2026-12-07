@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/florida-man-sentenced-25-million-covid-relief-fraud",
+"title": "Florida Man Sentenced for $2.5 Million COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-09-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.397356+00:00",
+"day": "2023-09-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdal/pr/montgomery-woman-convicted-covid-19-era-paycheck-protection-program-loan-fraud",
+"title": "Montgomery Woman Convicted for COVID-19 Era Paycheck Protection Program Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-09-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.397311+00:00",
+"day": "2023-09-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdga/pr/georgia-man-sentenced-key-role-drug-trafficking-ring-engaged-covid-fraud",
+"title": "Georgia man sentenced for key role in drug trafficking ring that engaged in COVID fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-09-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.553969+00:00",
+"day": "2023-09-27",
+"bf": 1
+}
+]

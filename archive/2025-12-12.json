@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/new-york-developer-charged-defrauding-pandemic-relief-loan-programs-more-8-million",
+"title": "New York Developer Charged With Defrauding Pandemic Relief Loan Programs of More Than $8 Million",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-12-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.449313+00:00",
+"day": "2025-12-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/southwick-company-agrees-pay-2-million-resolve-allegations-ppp-loan-fraud",
+"title": "Southwick Company Agrees to Pay $2 Million to Resolve Allegations of PPP Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-12-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.449421+00:00",
+"day": "2025-12-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/illinois-woman-pleads-guilty-covid-19-fraud",
+"title": "Illinois Woman Pleads Guilty To COVID-19 Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-12-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.491606+00:00",
+"day": "2025-12-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/federal-jury-convicts-san-diego-county-sheriffs-deputy-using-excessive-force-violating",
+"title": "Federal Jury Convicts San Diego County Sheriff’s Deputy of Using Excessive Force, Violating Inmate’s Civil Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-12-12T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.491717+00:00",
+"day": "2025-12-12",
+"bf": 1
+}
+]

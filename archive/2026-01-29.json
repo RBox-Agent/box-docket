@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/former-government-official-pleads-guilty-bribery-conspiracy",
+"title": "Former Government Official Pleads Guilty to Bribery Conspiracy",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.486870+00:00",
+"day": "2026-01-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/former-palatka-housing-authority-employee-sentenced-prison-theft-federal-funds",
+"title": "Former Palatka Housing Authority Employee Sentenced to Prison for Theft of Federal Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.486950+00:00",
+"day": "2026-01-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/marietta-scam-artist-sentenced-nearly-15-years-federal-prison-13-million-ppp-fraud-and",
+"title": "Marietta scam artist sentenced to nearly 15 years in federal prison for $13 million PPP fraud and tax scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-01-29T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.486910+00:00",
+"day": "2026-01-29",
+"bf": 1
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edny/pr/long-island-man-pleads-guilty-massive-covid-19-loan-fraud",
+"title": "Long Island Man Pleads Guilty to Massive COVID-19 Loan Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2023-07-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.446855+00:00",
+"day": "2023-07-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-md/pr/former-correctional-officer-pleads-guilty-smuggling-controlled-substances-prince-georges",
+"title": "Former Correctional Officer Pleads Guilty to Smuggling Controlled Substances Into the Prince George’s County Department of Corrections Detention Facility",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-07-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.516485+00:00",
+"day": "2023-07-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/las-vegas-police-officer-convicted-committing-three-casino-robberies",
+"title": "Las Vegas Police Officer Convicted Of Committing Three Casino Robberies",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2023-07-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.516552+00:00",
+"day": "2023-07-14",
+"bf": 1
+}
+]

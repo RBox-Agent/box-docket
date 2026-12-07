@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/justice-department-finds-civil-rights-violations-worcester-police-department-and-city",
+"title": "Justice Department Finds Civil Rights Violations by the Worcester Police Department and City of Worcester, Massachusetts",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2024-12-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470466+00:00",
+"day": "2024-12-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/lawrence-man-charged-covid-relief-and-social-security-fraud",
+"title": "Lawrence Man Charged with COVID Relief and Social Security Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-12-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470564+00:00",
+"day": "2024-12-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/former-rensselaer-county-elections-commissioner-sentenced-identity-theft",
+"title": "Former Rensselaer County Elections Commissioner Sentenced for Identity Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-12-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.470511+00:00",
+"day": "2024-12-09",
+"bf": 1
+}
+]

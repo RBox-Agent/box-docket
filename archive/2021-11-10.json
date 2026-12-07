@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/usao-ndga/pr/mayor-stonecrest-and-bookkeeper-arraigned-federal-charges-relating-theft-covid-19",
+"title": "Mayor of Stonecrest and bookkeeper arraigned on federal charges relating to theft of COVID-19 relief funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2021-11-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.524620+00:00",
+"day": "2021-11-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdin/pr/former-muncie-mayor-convicted-and-sentenced-corruption-charges",
+"title": "Former Muncie Mayor Convicted and Sentenced on Corruption Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-11-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.365342+00:00",
+"day": "2021-11-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/penitas-city-manager-pleads-guilty",
+"title": "Penitas city manager pleads guilty",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-11-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.365423+00:00",
+"day": "2021-11-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdpa/pr/former-corrections-officer-sentenced-prison-role-bribery-conspiracy-involving",
+"title": "Former Corrections Officer Sentenced To Prison For Role In Bribery Conspiracy Involving Contraband Cellphones Smuggled Into The Indiana County Jail",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-11-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.383626+00:00",
+"day": "2021-11-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdwa/pr/pair-indicted-defrauding-covid-19-benefit-programs",
+"title": "Pair indicted for defrauding COVID-19 benefit programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-11-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.365394+00:00",
+"day": "2021-11-10",
+"bf": 1
+}
+]

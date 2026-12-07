@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-rapides-parish-correctional-officer-sentenced-violating-civil-rights-three-inmates",
+"title": "Former Rapides Parish Correctional Officer Sentenced for Violating the Civil Rights of Three Inmates",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.359011+00:00",
+"day": "2021-05-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/nevada-man-pleads-guilty-election-fundraising-scam-and-cheating-taxpayers-out-paycheck",
+"title": "Nevada Man Pleads Guilty to Election Fundraising Scam and Cheating Taxpayers Out of Paycheck Protection Loan Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.575324+00:00",
+"day": "2021-05-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/three-correctional-officers-indicted-and-arrested-introducing-contraband-state-prison",
+"title": "Three Correctional Officers Indicted and Arrested For Introducing Contraband into State Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-05-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.358946+00:00",
+"day": "2021-05-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ri/pr/guilty-plea-first-nation-cares-act-fraud-case",
+"title": "Guilty Plea in First-In-The-Nation Cares Act fraud Case",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-05-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.358863+00:00",
+"day": "2021-05-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/former-rapides-parish-sheriffs-office-deputy-sentenced-assaulting-inmates",
+"title": "Former Rapides Parish Sheriff&#039;s Office Deputy Sentenced for Assaulting Inmates",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-05-17T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.359062+00:00",
+"day": "2021-05-17",
+"bf": 1
+}
+]

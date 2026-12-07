@@ -1,0 +1,86 @@
+[
+{
+"link": "https://www.justice.gov/usao-dc/pr/driver-who-crashed-during-police-chase-gets-12-year-prison-sentence",
+"title": "Driver Who Crashed During a Police Chase Gets 12 Year Prison Sentence",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "reported",
+"pub": "2024-03-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.401739+00:00",
+"day": "2024-03-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edky/pr/former-boyle-county-sheriffs-deputy-found-guilty-federal-civil-rights-charges",
+"title": "Former Boyle County Sheriff’s Deputy Found Guilty of Federal Civil Rights Charges following Multiple Assaults and Obstruction",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.493588+00:00",
+"day": "2024-03-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/leesburg-man-pleads-guilty-covid-relief-fraud-scheme",
+"title": "Leesburg man pleads guilty to COVID relief fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.493847+00:00",
+"day": "2024-03-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/doctor-sentenced-prison-unlawful-drug-distribution-false-statements-medicare-and",
+"title": "Doctor Sentenced To Prison For Unlawful Drug Distribution, False Statements To Medicare, And Paycheck Protection Program Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.450661+00:00",
+"day": "2024-03-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/broward-sheriffs-office-deputy-convicted-trial-covid-19-relief-fraud",
+"title": "Broward Sheriff’s Office deputy convicted at trial of COVID-19 relief fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-03-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.493807+00:00",
+"day": "2024-03-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/brooklyn-woman-sentenced-33-months-prison-multifaceted-covid-19-fraud-scheme",
+"title": "Brooklyn Woman Sentenced To 33 Months In Prison For Multifaceted COVID-19 Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.493753+00:00",
+"day": "2024-03-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/cincinnati-man-sentenced-prison-submitting-false-ppp-loan-application",
+"title": "Cincinnati man sentenced to prison for submitting false PPP loan application",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-03-06T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.493696+00:00",
+"day": "2024-03-06",
+"bf": 1
+}
+]

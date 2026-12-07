@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/georgia-couple-arrested-stealing-more-17-million-dollars-covid-relief-funds",
+"title": "Georgia Couple Arrested For Stealing More Than $1.7 Million Dollars In COVID Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-06-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.481996+00:00",
+"day": "2025-06-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/asheville-company-agrees-pay-over-21-million-resolve-false-claims-act-allegations",
+"title": "Asheville Company Agrees To Pay Over $2.1 Million To Resolve False Claims Act Allegations Relating To COVID Pandemic Relief Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-06-13T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.481924+00:00",
+"day": "2025-06-13",
+"bf": 1
+}
+]

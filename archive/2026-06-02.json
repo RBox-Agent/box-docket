@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edpa/pr/lancaster-county-man-pleads-guilty-defrauding-pandemic-broadband-assistance-program",
+"title": "Lancaster County Man Pleads Guilty to Defrauding Pandemic Broadband Assistance Program of More Than $741,000",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-06-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.400213+00:00",
+"day": "2026-06-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/correctional-officer-sentenced-federal-prison-bribery-and-introduction-contraband",
+"title": "Correctional Officer Sentenced to Federal Prison for Bribery and Introduction of Contraband",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2026-06-02T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.400157+00:00",
+"day": "2026-06-02",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/georgia-man-sentenced-244-months-prison-his-role-ponzi-and-covid-19-fraud-schemes",
+"title": "Georgia Man Sentenced to 244 Months in Prison for His Role in Ponzi and COVID-19 Fraud Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-12-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.533370+00:00",
+"day": "2022-12-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-secures-settlement-southern-california-school-district-protect-civil",
+"title": "Justice Department Secures Settlement with Southern California School District to Protect the Civil Rights of English Learner Students",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2022-12-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.533303+00:00",
+"day": "2022-12-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/justice-department-secures-settlement-colton-joint-unified-school-district-protect",
+"title": "Justice Department Secures Settlement with Colton Joint Unified School District to Protect the Civil Rights of English Learner Students",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "board",
+"st": "reported",
+"pub": "2022-12-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.448014+00:00",
+"day": "2022-12-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/correctional-officer-us-bureau-prisons-convicted-jury-violating-inmates-civil-rights",
+"title": "Correctional Officer with the U.S. Bureau of Prisons Convicted by Jury of Violating Inmate&#039;s Civil Rights",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-12-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.533165+00:00",
+"day": "2022-12-20",
+"bf": 1
+}
+]

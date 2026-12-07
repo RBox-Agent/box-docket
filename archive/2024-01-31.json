@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-dc-metro-transit-police-officer-sentenced-federal-civil-rights-violation-beating",
+"title": "Former D.C. Metro Transit Police Officer Sentenced for Federal Civil Rights Violation in Beating of Unarmed Transit Rider",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.353417+00:00",
+"day": "2024-01-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/new-orleans-man-pleads-guilty-cares-act-fraud",
+"title": "New Orleans Man Pleads Guilty to Cares Act Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.353366+00:00",
+"day": "2024-01-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/former-wayne-county-employee-sentenced-1-12-years-prison-defrauding-county-out-over-23",
+"title": "FORMER WAYNE COUNTY EMPLOYEE SENTENCED TO 1½ YEARS IN PRISON FOR DEFRAUDING COUNTY OUT OF OVER $2.3 MILLION IN TAXPAYER FUNDS",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2024-01-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.450727+00:00",
+"day": "2024-01-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtx/pr/four-indicted-university-athletic-billing-scheme-and-covid-19-billing-scheme",
+"title": "Four indicted in university athletic billing scheme and COVID-19 billing scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-01-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.377014+00:00",
+"day": "2024-01-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mt/pr/former-blackfeet-tribal-operations-manager-admits-stealing-tribal-covid-19-relief",
+"title": "Former Blackfeet Tribal operations manager admits stealing tribal COVID-19 relief funding",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "reported",
+"pub": "2024-01-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.376951+00:00",
+"day": "2024-01-31",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/las-vegas-resident-sentenced-prison-covid-19-relief-loan-scheme-committed-while",
+"title": "Las Vegas Resident Sentenced To Prison For COVID-19 Relief Loan Scheme Committed While On Supervised Release",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-01-31T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.450790+00:00",
+"day": "2024-01-31",
+"bf": 1
+}
+]

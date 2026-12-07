@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/federal-correctional-officer-arrested-bribery-and-introduction-contraband-prison",
+"title": "Federal Correctional Officer Arrested For Bribery And Introduction Of Contraband Into Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-03-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.527119+00:00",
+"day": "2025-03-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/federal-correctional-officer-pleads-guilty-bribery-and-introduction-contraband-prison",
+"title": "Federal Correctional Officer Pleads Guilty To Bribery And Introduction Of Contraband Into Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-03-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.527175+00:00",
+"day": "2025-03-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdky/pr/federal-grand-jury-louisville-indicts-one-former-and-two-current-kentucky-state-police",
+"title": "Federal Grand Jury in Louisville Indicts One Former and Two Current Kentucky State Police Troopers for Federal Civil Rights Violations",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2025-03-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.527305+00:00",
+"day": "2025-03-04",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/usao-ma/pr/former-boston-police-clerk-sentenced-overtime-fraud",
+"title": "Former Boston Police Clerk Sentenced for Overtime Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-03-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.400865+00:00",
+"day": "2022-03-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/new-cumberland-man-sentenced-18-months-prison-pandemic-unemployment-fraud",
+"title": "New Cumberland Man Sentenced To 18 Months In Prison For Pandemic Unemployment Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.372625+00:00",
+"day": "2022-03-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/camden-county-man-admits-fraudulently-obtaining-paycheck-protection-program-loan",
+"title": "Camden County Man Admits Fraudulently Obtaining Paycheck Protection Program Loan",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "alleged",
+"pub": "2022-03-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.372709+00:00",
+"day": "2022-03-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtx/pr/former-judson-isd-police-officer-convicted-making-threats-against-biden",
+"title": "Former Judson ISD Police Officer Convicted of Making Threats Against Biden",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-14T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.400899+00:00",
+"day": "2022-03-14",
+"bf": 1
+}
+]

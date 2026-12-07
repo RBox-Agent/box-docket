@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-edmi/pr/michigan-man-charged-covid-relief-fraud",
+"title": "Michigan Man Charged With Covid-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2020-09-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.591666+00:00",
+"day": "2020-09-01",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/former-suburban-mayor-and-cook-county-commissioner-pleads-guilty-federal-extortion-and",
+"title": "Former Suburban Mayor and Cook County Commissioner Pleads Guilty to Federal Extortion and Tax Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2020-09-01T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.591619+00:00",
+"day": "2020-09-01",
+"bf": 1
+}
+]

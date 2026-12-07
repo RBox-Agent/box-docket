@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-az/pr/former-customs-and-border-protection-officer-sentenced-30-months-prison-bribery",
+"title": "Former Customs and Border Protection Officer Sentenced to 30 Months in Prison for Bribery",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-01-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.442472+00:00",
+"day": "2021-01-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndny/pr/former-state-employee-charged-conspiracy-commit-wire-fraud",
+"title": "Former State Employee Charged with Conspiracy to Commit Wire Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-01-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.335636+00:00",
+"day": "2021-01-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/philadelphia-man-arrested-covid-19-ppe-fraud",
+"title": "Philadelphia Man Arrested for COVID-19 PPE Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-01-20T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.442413+00:00",
+"day": "2021-01-20",
+"bf": 1
+}
+]

@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-nj/pr/paterson-police-officer-indicted-civil-rights-violations-and-obstruction",
+"title": "Paterson Police Officer Indicted on Civil Rights Violations and Obstruction",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2022-01-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.497043+00:00",
+"day": "2022-01-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdpa/pr/pittsburgh-woman-pleads-guilty-fraud-related-pandemic-unemployment-benefits",
+"title": "Pittsburgh Woman Pleads Guilty to Fraud Related to Pandemic Unemployment Benefits",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-01-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.497094+00:00",
+"day": "2022-01-18",
+"bf": 1
+}
+]

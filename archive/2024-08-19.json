@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-congressman-george-santos-pleads-guilty-fraud-and-identity-theft",
+"title": "Former Congressman George Santos Pleads Guilty to Fraud and Identity Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-08-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.496988+00:00",
+"day": "2024-08-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/dc-city-councilmember-arrested-bribery-charge",
+"title": "D.C. Councilmember Arrested on Bribery Charge",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2024-08-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.496855+00:00",
+"day": "2024-08-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/former-congressman-george-santos-pleads-guilty-wire-fraud-and-aggravated-identity",
+"title": "Former Congressman George Santos Pleads Guilty to Wire Fraud and Aggravated Identity Theft",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-08-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.496959+00:00",
+"day": "2024-08-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/nigerian-man-arrested-alleged-10-million-pandemic-unemployment-assistance-fraud-scheme",
+"title": "Nigerian Man Arrested in Alleged $10 Million Pandemic Unemployment Assistance Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-08-19T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.496927+00:00",
+"day": "2024-08-19",
+"bf": 1
+}
+]

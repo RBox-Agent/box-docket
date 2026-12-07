@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/massachusetts-man-convicted-covid-19-relief-fraud",
+"title": "Massachusetts Man Convicted of COVID-19 Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-02-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.519187+00:00",
+"day": "2022-02-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/irvine-man-arrested-charge-alleging-he-fraudulently-obtained-more-5-million-covid",
+"title": "Irvine Man Arrested on Charge Alleging He Fraudulently Obtained More Than $5 Million in COVID-Relief Loans for Sham Companies",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-02-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.387392+00:00",
+"day": "2022-02-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/winchester-man-convicted-covid-relief-fraud",
+"title": "Winchester Man Convicted of COVID-Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-02-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.519222+00:00",
+"day": "2022-02-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/bloomsburg-woman-sentenced-12-months-imprisonment-430000-fraud-scheme-including-300000",
+"title": "Bloomsburg Woman Sentenced To 12 Months’ Imprisonment For $430,000 Fraud Scheme, Including $300,000 In Covid Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-02-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.387289+00:00",
+"day": "2022-02-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/miami-dade-police-department-employee-pleads-guilty-covid-relief-fraud",
+"title": "Miami-Dade Police Department Employee Pleads Guilty to COVID Relief Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-02-25T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.387181+00:00",
+"day": "2022-02-25",
+"bf": 1
+}
+]

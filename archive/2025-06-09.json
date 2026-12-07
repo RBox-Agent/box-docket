@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/former-corrections-officer-sentenced-over-six-years-prison-federal-civil-rights-charges",
+"title": "Former Corrections Officer Sentenced to Over Six Years in Prison on Federal Civil Rights Charges in Connection with Death of Inmate at West Virginia Jail",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2025-06-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.433931+00:00",
+"day": "2025-06-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/former-orange-county-supervisor-sentenced-5-years-prison-bribery-scheme-involving-more",
+"title": "Former Orange County Supervisor Sentenced to 5 Years in Prison for Bribery Scheme Involving More Than $10 Million in COVID Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-06-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.433995+00:00",
+"day": "2025-06-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/passaic-county-lawyer-sentenced-21-months-fraudulently-obtaining-more-300000-covid-19",
+"title": "Passaic County Lawyer Sentenced To 21 Months for Fraudulently Obtaining More Than $300,000 in Covid-19 Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-06-09T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.434053+00:00",
+"day": "2025-06-09",
+"bf": 1
+}
+]

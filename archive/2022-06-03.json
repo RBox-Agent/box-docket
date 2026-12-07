@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-cdca/pr/orange-county-man-agrees-plead-guilty-federal-charges-obtaining-more-5-million-covid",
+"title": "Orange County Man Agrees to Plead Guilty to Federal Charges for Obtaining More Than $5 Million in COVID Loans for Sham Companies",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-06-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.394262+00:00",
+"day": "2022-06-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/us-capitol-police-officer-indicted-federal-charges-georgetown-hit-and-run-traffic-crash",
+"title": "U.S. Capitol Police Officer Indicted on Federal Charges for Georgetown Hit-And-Run Traffic Crash and Cover-Up",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-06-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.394172+00:00",
+"day": "2022-06-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdpa/pr/monroe-county-man-pleads-guilty-covid-relief-fraud-mid-trial",
+"title": "Monroe County Man Pleads Guilty To Covid-Relief Fraud Mid-Trial",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-06-03T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.394318+00:00",
+"day": "2022-06-03",
+"bf": 1
+}
+]

@@ -1,0 +1,50 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/justice-department-announces-investigation-city-phoenix-and-phoenix-police-department",
+"title": "Justice Department Announces Investigation of the City of Phoenix and the Phoenix Police Department",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "investigated",
+"pub": "2021-08-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.580274+00:00",
+"day": "2021-08-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/former-tangipahoa-parish-sheriff-s-office-employee-sentenced-role-bribery-scheme",
+"title": "Former Tangipahoa Parish Sheriff’s Office Employee Sentenced for Role in Bribery Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2021-08-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.580062+00:00",
+"day": "2021-08-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtn/pr/knoxville-woman-pleads-guilty-scheme-defraud-small-business-administration-s-covid-19",
+"title": "Knoxville Woman Pleads Guilty To Scheme To Defraud The Small Business Administration’s COVID-19 Economic Relief Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-08-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.580424+00:00",
+"day": "2021-08-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mt/pr/shepherd-man-charged-covid-19-relief-fraud-scheme",
+"title": "Shepherd man charged in COVID-19 relief fraud scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-08-05T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.580139+00:00",
+"day": "2021-08-05",
+"bf": 1
+}
+]

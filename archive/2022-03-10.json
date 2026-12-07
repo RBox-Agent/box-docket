@@ -1,0 +1,74 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/california-man-pleads-guilty-misappropriating-covid-19-funds",
+"title": "California Man Pleads Guilty to Misappropriating COVID-19 Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.472019+00:00",
+"day": "2022-03-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-sheriff-franklin-county-arkansas-sentenced-four-years-prison-assaulting-two-people",
+"title": "Former Sheriff of Franklin County, Arkansas Sentenced to Four Years in Prison for Assaulting Two People in Custody",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2022-03-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.471978+00:00",
+"day": "2022-03-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/hollywood-executive-agrees-plead-guilty-fraud-and-money-laundering-charges-stealing",
+"title": "Hollywood Executive Agrees to Plead Guilty to Fraud and Money Laundering Charges for Stealing Money from COVID Relief Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-03-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.472110+00:00",
+"day": "2022-03-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nv/pr/las-vegas-man-pleads-guilty-committing-covid-relief-fraud-while-pretrial-release",
+"title": "Las Vegas Man Pleads Guilty To Committing COVID Relief Fraud While On Pretrial Release",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.565793+00:00",
+"day": "2022-03-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdar/pr/former-sheriff-franklin-county-arkansas-sentenced-4-years-federal-prison-assaulting-two",
+"title": "Former Sheriff of Franklin County, Arkansas Sentenced to 4 Years in Federal Prison for Assaulting Two People in Custody",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.565843+00:00",
+"day": "2022-03-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/charlotte-man-convicted-using-stolen-identities-defraud-government-funded-covid-19",
+"title": "Charlotte Man Convicted Of Using Stolen Identities To Defraud Government-Funded COVID-19 Relief Programs Is Sentenced To Five Years In Prison",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-03-10T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.412691+00:00",
+"day": "2022-03-10",
+"bf": 1
+}
+]

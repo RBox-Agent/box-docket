@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-gary-police-officer-indicted-federal-civil-rights-charge-assaulting-arrestee",
+"title": "Former Gary Police Officer Indicted on Federal Civil Rights Charge for Assaulting Arrestee",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-10-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.477962+00:00",
+"day": "2021-10-27",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmi/pr/two-detroit-police-officers-indicted-bribery-and-bribery-conspiracy",
+"title": "TWO DETROIT POLICE OFFICERS INDICTED FOR BRIBERY AND BRIBERY CONSPIRACY",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "charged",
+"pub": "2021-10-27T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.477912+00:00",
+"day": "2021-10-27",
+"bf": 1
+}
+]

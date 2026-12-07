@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/california-restaurant-owner-convicted-tax-and-covid-19-fraud-schemes",
+"title": "California Restaurant Owner Convicted of Tax and COVID-19 Fraud Schemes",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.441557+00:00",
+"day": "2024-09-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/boston-man-pleads-guilty-fraudulently-obtaining-covid-relief-funds",
+"title": "Boston Man Pleads Guilty to Fraudulently Obtaining COVID-Relief Funds",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2024-09-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.441509+00:00",
+"day": "2024-09-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/former-assistant-district-attorney-indicted-bribery-money-laundering-conspiracy-and",
+"title": "Former Assistant District Attorney Indicted on Bribery, Money Laundering Conspiracy, and Other Felony Charges",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2024-09-18T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.522816+00:00",
+"day": "2024-09-18",
+"bf": 1
+}
+]

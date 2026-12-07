@@ -1,0 +1,62 @@
+[
+{
+"link": "https://www.justice.gov/opa/pr/school-official-pleads-guilty-29m-scheme-defraud-veterans-education-programs",
+"title": "School Official Pleads Guilty to 2.9M Scheme to Defraud Veterans’ Education Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-04-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.559693+00:00",
+"day": "2025-04-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-az/pr/jury-finds-former-border-patrol-agent-guilty-corruption",
+"title": "Jury Finds Former Border Patrol Agent Guilty of Corruption",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2025-04-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.554682+00:00",
+"day": "2025-04-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/school-official-pleads-guilty-29m-scheme-defraud-veterans-education-programs",
+"title": "School official pleads guilty in $2.9M Scheme to defraud veterans’ education programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-04-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.559789+00:00",
+"day": "2025-04-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndca/pr/former-antioch-police-officer-found-guilty-conspiracy-distribute-anabolic-steroids-and",
+"title": "Former Antioch Police Officer Found Guilty Of Conspiracy To Distribute Anabolic Steroids And Obstruction Of Justice",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-04-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.554755+00:00",
+"day": "2025-04-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdwv/pr/kanawha-county-woman-pleads-guilty-covid-19-relief-fraud-scheme-2",
+"title": "Kanawha County Woman Pleads Guilty to COVID-19 Relief Fraud Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2025-04-30T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.348347+00:00",
+"day": "2025-04-30",
+"bf": 1
+}
+]

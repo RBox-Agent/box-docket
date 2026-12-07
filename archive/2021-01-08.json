@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/archives/opa/pr/former-hamtramck-michigan-police-officer-pleads-guilty-federal-civil-rights-charge-excessive",
+"title": "Former Hamtramck, Michigan Police Officer Pleads Guilty to Federal Civil Rights Charge For Excessive Use of Force",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2021-01-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.528771+00:00",
+"day": "2021-01-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/archives/opa/pr/statement-acting-attorney-general-jeffrey-rosen-death-us-capitol-police-officer-brian-d",
+"title": "Statement of Acting Attorney General Jeffrey A. Rosen on the Death of U.S. Capitol Police Officer Brian D. Sicknick",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "state",
+"st": "reported",
+"pub": "2021-01-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.528893+00:00",
+"day": "2021-01-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/miami-nurse-charged-defrauding-covid-19-relief-programs",
+"title": "Miami Nurse Charged with Defrauding Covid-19 Relief Programs",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2021-01-08T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.424586+00:00",
+"day": "2021-01-08",
+"bf": 1
+}
+]

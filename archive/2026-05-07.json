@@ -1,0 +1,38 @@
+[
+{
+"link": "https://www.justice.gov/usao-edny/pr/brooklyn-clothing-company-pays-3-million-settle-claims-it-defrauded-federal-covid-loan",
+"title": "Brooklyn Clothing Company Pays $3 Million to Settle Claims That it Defrauded Federal Covid Loan Program",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-05-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.404801+00:00",
+"day": "2026-05-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/former-citrus-county-correctional-officer-pleads-guilty-accepting-bribe",
+"title": "Former Citrus County Correctional Officer Pleads Guilty to Accepting a Bribe",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-05-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.404703+00:00",
+"day": "2026-05-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/south-florida-tax-preparer-admits-wire-fraud-41-million-ppp-loan-scheme",
+"title": "South Florida Tax Preparer Admits to Wire Fraud in $4.1 Million PPP Loan Scheme",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "alleged",
+"pub": "2026-05-07T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.389107+00:00",
+"day": "2026-05-07",
+"bf": 1
+}
+]

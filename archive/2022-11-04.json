@@ -1,0 +1,26 @@
+[
+{
+"link": "https://www.justice.gov/usao-co/pr/littleton-man-charged-covid-fraud",
+"title": "Littleton Man Charged with Covid Fraud",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "charged",
+"pub": "2022-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.532692+00:00",
+"day": "2022-11-04",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/cleveland-man-sentenced-prison-covid-19-loan-fraud-and-illegal-possession-firearm",
+"title": "Cleveland Man Sentenced to Prison for COVID-19 Loan Fraud and Illegal Possession of a Firearm",
+"desc": "",
+"src": "DOJ press release (backfilled)",
+"lane": "fed",
+"st": "convicted",
+"pub": "2022-11-04T12:00:00+00:00",
+"seen": "2026-12-07T20:27:45.559450+00:00",
+"day": "2022-11-04",
+"bf": 1
+}
+]
