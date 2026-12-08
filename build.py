@@ -7,6 +7,8 @@ from collections import defaultdict
 from feeds import FEEDS
 import parse as P
 import geo
+import party as PTY
+PN = {'R': 'REPUBLICAN', 'D': 'DEMOCRAT', 'I': 'INDEPENDENT', 'O': 'OTHER'}
 E = html.escape
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36'
@@ -98,6 +100,7 @@ allitems = sorted(arch.values(), key=eff, reverse=True)
 recent = [i for i in allitems if now - eff(i) < timedelta(days=10)]
 for it in allitems:
     it['stt'], it['place'] = geo.locate(it)
+    it['pty'] = PTY.parties(it['title'])
 alltime = {k: sum(1 for i in allitems if i['st'] == k) for k in STL}
 geo.score_all(recent, now, eff)
 shown = recent[:90]
@@ -107,7 +110,9 @@ def card(d, day=False):
     ds = d.get('desc') or ''
     ds = ds[:170].rsplit(' ', 1)[0] + '...' if len(ds) > 170 else ds
     if ds.startswith(d['title'][:30]): ds = ''
-    return (f'<article class="item st-{d["st"]}" data-src="{E(d["src"])}" data-st="{d["st"]}" data-lane="{d["lane"]}"><div class="meta"><span class="tag s-{d["st"]}">{STL[d["st"]]}</span> <span class="lane">[{LANES[d["lane"]]}]</span> <span>{E(d["src"])}</span> <span>{when}</span></div>'
+    pty = d.get('pty') or []
+    ptags = ''.join(f' <span class="tag p-{c}">{PN[c]}</span>' for c in pty)
+    return (f'<article class="item st-{d["st"]}" data-src="{E(d["src"])}" data-st="{d["st"]}" data-lane="{d["lane"]}" data-pty={E(",".join(pty), quote=True)}><div class="meta"><span class="tag s-{d["st"]}">{STL[d["st"]]}</span> <span class="lane">[{LANES[d["lane"]]}]</span>{ptags} <span>{E(d["src"])}</span> <span>{when}</span></div>'
             f'<h3><a href="{E(d["link"],quote=True)}" target="_blank" rel="noopener noreferrer">{E(d["title"])}</a></h3>' + (f'<p>{E(ds)}</p>' if ds else '') + '</article>')
 NAV = ('<nav class="topnav panel"><a href="https://rboxdev.neocities.org/rbox-mirror/games">Games</a><a href="https://rbox-agent.github.io/RBox.Agent/">The Box Brief</a>'
        '<a href="https://rbox-agent.github.io/RBox.Agent/security/">Out of the Box Security</a><a href="{h}history/">History</a></nav>')
@@ -130,22 +135,24 @@ def chips():
     return f'<div class="chips">{s}</div><div class="chips">{l}</div>'
 warn = f'<p class="small">Feeds with no results on this run: {E(", ".join(failed))}</p>' if failed else ''
 boot = (f'> opening docket... {len(FEEDS)} sources wired\\n> {len(recent)} open files on the desk\\n> charged: {counts["charged"]}  investigated: {counts["investigated"]}  convicted: {counts["convicted"]}  cleared: {counts["cleared"]}\\n> reminder: an allegation is not a verdict\\n> ')
-DATA = json.dumps([dict(t=i['title'], l=i['link'], s=i['src'], k=i['st'], a=i['lane'], e=int(eff(i).timestamp()), c=i['sc'], n=i['n'], r=1 if i['rep'] else 0, g=i.get('stt') or '', p=i.get('place') or '', v=1 if COVID.search(i['title'] + ' ' + (i.get('desc') or '')) else 0) for i in recent], ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+DATA = json.dumps([dict(t=i['title'], l=i['link'], s=i['src'], k=i['st'], a=i['lane'], e=int(eff(i).timestamp()), c=i['sc'], n=i['n'], r=1 if i['rep'] else 0, g=i.get('stt') or '', p=i.get('place') or '', v=1 if COVID.search(i['title'] + ' ' + (i.get('desc') or '')) else 0, y=i['pty']) for i in recent], ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 STJ = json.dumps(geo.STATES, separators=(',', ':'))
 APP = r"""<script>(function(){
-var D=__DATA__,S=__STATES__,LN={fed:"Federal",state:"State",local:"Local",board:"Boards",org:"Orgs"},KN={charged:"CHARGED",convicted:"CONVICTED",investigated:"INVESTIGATED",cleared:"CLEARED",alleged:"ALLEGED",reported:"REPORTED"};
-var st="",pl="",kd="",ln="",cv=0,q="",lim=60,now=Date.now()/1000;
+var D=__DATA__,S=__STATES__,LN={fed:"Federal",state:"State",local:"Local",board:"Boards",org:"Orgs"},KN={charged:"CHARGED",convicted:"CONVICTED",investigated:"INVESTIGATED",cleared:"CLEARED",alleged:"ALLEGED",reported:"REPORTED"},PN={R:"REPUBLICAN",D:"DEMOCRAT",I:"INDEPENDENT",O:"OTHER"};
+var st="",pl="",kd="",ln="",pt="",cv=0,q="",lim=60,now=Date.now()/1000;
 var $=function(i){return document.getElementById(i)};
 function ago(e){var s=now-e;return s<3600?Math.max(1,Math.floor(s/60))+"m ago":s<86400?Math.floor(s/3600)+"h ago":Math.floor(s/86400)+"d ago"}
 function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n}
-function base(){return D.filter(function(i){return (!st||i.g===st)&&(!pl||i.p===pl)&&(!ln||i.a===ln)&&(!cv||i.v)&&(!q||(i.t+" "+i.s+" "+i.p+" "+(S[i.g]||"")).toLowerCase().indexOf(q)>-1)})}
+function base(){return D.filter(function(i){return (!st||i.g===st)&&(!pl||i.p===pl)&&(!ln||i.a===ln)&&(!cv||i.v)&&(!pt||(i.y&&i.y.indexOf(pt)>-1))&&(!q||(i.t+" "+i.s+" "+i.p+" "+(S[i.g]||"")).toLowerCase().indexOf(q)>-1)})}
 function fillStates(){var c={};D.forEach(function(i){if(i.g)c[i.g]=(c[i.g]||0)+1});var s=$("st");var keep=st;s.innerHTML="";var o=el("option","","All states ("+D.length+" files)");o.value="";s.appendChild(o);Object.keys(S).sort(function(a,b){return S[a]<S[b]?-1:1}).forEach(function(a){if(!c[a])return;var x=el("option","",S[a]+" ("+c[a]+")");x.value=a;s.appendChild(x)});s.value=keep}
 function fillPlaces(){var s=$("pl"),c={},mx={};D.forEach(function(i){if(i.g===st&&i.p){c[i.p]=(c[i.p]||0)+1;mx[i.p]=Math.max(mx[i.p]||0,i.c)}});s.innerHTML="";var o=el("option","",st?"Whole state / any city":"Pick a state first");o.value="";s.appendChild(o);s.disabled=!st;Object.keys(c).sort(function(a,b){return mx[b]-mx[a]}).forEach(function(p){var x=el("option","",p+" ("+c[p]+")");x.value=p;s.appendChild(x)});s.value=pl}
 function render(){
  var all=base(),cnt={charged:0,convicted:0,investigated:0,cleared:0,alleged:0,reported:0};all.forEach(function(i){cnt[i.k]++});
  ["investigated","charged","convicted","cleared"].forEach(function(k){$("n-"+k).textContent=cnt[k]});
  document.querySelectorAll(".sc").forEach(function(b){b.firstChild.textContent=KN[b.dataset.v]+" "+cnt[b.dataset.v]+"";b.classList.toggle("on",b.dataset.v===kd)});
- document.querySelectorAll(".lc").forEach(function(b){b.classList.toggle("on",b.dataset.v===ln)});$("cvb").classList.toggle("on",!!cv);$("cvb").textContent="COVID "+D.filter(function(i){return i.v&&i.r&&(!st||i.g===st)&&(!pl||i.p===pl)}).length;
+ document.querySelectorAll(".lc").forEach(function(b){b.classList.toggle("on",b.dataset.v===ln)});
+ ["R","D","I","O"].forEach(function(k){var b=document.querySelector('.pc[data-v="'+k+'"]');if(!b)return;var n=0;all.forEach(function(i){if(i.y&&i.y.indexOf(k)>-1)n++});b.firstChild.textContent=PN[k]+" "+n;b.classList.toggle("on",b.dataset.v===pt)});
+ $("cvb").classList.toggle("on",!!cv);$("cvb").textContent="COVID "+D.filter(function(i){return i.v&&i.r&&(!st||i.g===st)&&(!pl||i.p===pl)}).length;
  var f=all.filter(function(i){return i.r&&(!kd||i.k===kd)});
  var maj=f.slice().sort(function(a,b){return b.c-a.c}).slice(0,st||pl?6:8);
  var ids={};maj.forEach(function(i){ids[i.l]=1});
@@ -159,7 +166,7 @@ function render(){
  $("more").style.display=rest.length>lim?"":"none";
  if(!f.length){r.appendChild(el("p","small","No files match. Try a wider area, or the whole state. A place only shows up when a headline names it."))}
 }
-function card(i,big){var a=el("article","item st-"+i.k+(big?" major":""));var m=el("div","meta");m.appendChild(el("span","tag s-"+i.k,KN[i.k]));m.appendChild(document.createTextNode(" "));m.appendChild(el("span","lane","["+LN[i.a]+"]"));if(i.v){m.appendChild(document.createTextNode(" "));m.appendChild(el("span","tag s-covid","COVID"))}m.appendChild(document.createTextNode(" "+i.s+" "+ago(i.e)));if(i.g){m.appendChild(document.createTextNode(" \u00b7 "+(i.p?i.p+", ":"")+i.g))}if(i.n>1){m.appendChild(document.createTextNode(" \u00b7 "));m.appendChild(el("span","multi","+"+(i.n-1)+" more outlet"+(i.n>2?"s":"")))}
+function card(i,big){var a=el("article","item st-"+i.k+(big?" major":""));var m=el("div","meta");m.appendChild(el("span","tag s-"+i.k,KN[i.k]));m.appendChild(document.createTextNode(" "));m.appendChild(el("span","lane","["+LN[i.a]+"]"));if(i.v){m.appendChild(document.createTextNode(" "));m.appendChild(el("span","tag s-covid","COVID"))}if(i.y)i.y.forEach(function(c){m.appendChild(document.createTextNode(" "));m.appendChild(el("span","tag p-"+c,PN[c]))})m.appendChild(document.createTextNode(" "+i.s+" "+ago(i.e)));if(i.g){m.appendChild(document.createTextNode(" \u00b7 "+(i.p?i.p+", ":"")+i.g))}if(i.n>1){m.appendChild(document.createTextNode(" \u00b7 "));m.appendChild(el("span","multi","+"+(i.n-1)+" more outlet"+(i.n>2?"s":"")))}
  a.appendChild(m);var h=el("h3");var l=el("a","",i.t);l.href=i.l;l.target="_blank";l.rel="noopener noreferrer";h.appendChild(l);a.appendChild(h);return a}
 $("st").addEventListener("change",function(){st=this.value;pl="";fillPlaces();lim=60;render()});
 $("pl").addEventListener("change",function(){pl=this.value;lim=60;render()});
@@ -167,17 +174,18 @@ var SJ=null,SL=0,slim=60,lastq="";
 function lev(a,b){var m=a.length,n=b.length,p=[],i,j;for(j=0;j<=n;j++)p[j]=j;for(i=1;i<=m;i++){var c=[i];for(j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]}
 function hit(qt,ws){for(var k=0;k<ws.length;k++){var w=ws[k];if(w.indexOf(qt)===0)return 1;if(qt.length>=5&&w.length>=4){var d=qt.length>=8?2:1;if(lev(qt,w)<=d||lev(qt,w.slice(0,qt.length))<=d)return 1}}return 0}
 function sfind(v){var qts=v.split(/\s+/).filter(function(x){return x.length>=2});if(!qts.length)return[];return SJ.filter(function(i){var ws=(i.t+" "+i.s+" "+i.p+" "+(S[i.g]||"")).toLowerCase().match(/[a-z0-9']+/g)||[];for(var k=0;k<qts.length;k++){if(!hit(qts[k],ws))return 0}return 1}).sort(function(a,b){return b.d<a.d?-1:b.d>a.d?1:0})}
-function scard(i){var a=el("article","item st-"+i.k);var m=el("div","meta");m.appendChild(el("span","tag s-"+i.k,KN[i.k]));m.appendChild(document.createTextNode(" "+i.s+" \u00b7 "+i.d));if(i.g)m.appendChild(document.createTextNode(" \u00b7 "+(i.p?i.p+", ":"")+i.g));a.appendChild(m);var h=el("h3");var l=el("a","",i.t);l.href=i.l;l.target="_blank";l.rel="noopener noreferrer";h.appendChild(l);a.appendChild(h);return a}
+function scard(i){var a=el("article","item st-"+i.k);var m=el("div","meta");m.appendChild(el("span","tag s-"+i.k,KN[i.k]));if(i.y)i.y.forEach(function(c){m.appendChild(document.createTextNode(" "));m.appendChild(el("span","tag p-"+c,PN[c]))});m.appendChild(document.createTextNode(" "+i.s+" \u00b7 "+i.d));if(i.g)m.appendChild(document.createTextNode(" \u00b7 "+(i.p?i.p+", ":"")+i.g));a.appendChild(m);var h=el("h3");var l=el("a","",i.t);l.href=i.l;l.target="_blank";l.rel="noopener noreferrer";h.appendChild(l);a.appendChild(h);return a}
 function runSearch(){var on=q.length>=2;$("sres").style.display=on?"":"none";$("majp").style.display=on?"none":$("majp").style.display;$("latp").style.display=on?"none":"";if(!on){render();return}
  function go(){var r=sfind(q);$("scount").textContent="("+r.length+" match"+(r.length==1?"":"es")+" across "+SJ.length+" files)";var b=$("sbody");b.innerHTML="";r.slice(0,slim).forEach(function(i){b.appendChild(scard(i))});$("smore").style.display=r.length>slim?"":"none";if(!r.length)b.appendChild(el("p","small","Nothing in the archive matches that. Try fewer letters of the name."))}
  if(SL===2)return go();if(SL===1){go();return}SL=1;SJ=[];$("scount").textContent="(loading archive...)";fetch("history/search/index.json").then(function(x){return x.json()}).then(function(ix){var k=0;(function nx(){if(k>=ix.length){SL=2;go();return}fetch("history/search/"+ix[k].m+".json").then(function(x){return x.json()}).then(function(j){SJ=SJ.concat(j);k++;go();nx()})})()})}
 $("smore").addEventListener("click",function(){slim+=60;runSearch()});
 $("q").addEventListener("input",function(){q=this.value.toLowerCase().trim();lim=60;slim=60;if(q.length>=2)runSearch();else{$("sres").style.display="none";$("latp").style.display="";render()}});
-$("q").addEventListener("keydown",function(e){if(e.key==="Enter"&&/^(clear|reset)$/i.test(this.value.trim())){this.value="";q=st=pl=kd=ln="";cv=0;$("st").value="";fillPlaces();$("sres").style.display="none";$("latp").style.display="";render()}});
+$("q").addEventListener("keydown",function(e){if(e.key==="Enter"&&/^(clear|reset)$/i.test(this.value.trim())){this.value="";q=st=pl=kd=ln=pt="";cv=0;$("st").value="";fillPlaces();$("sres").style.display="none";$("latp").style.display="";render()}});
 $("more").addEventListener("click",function(){lim+=60;render()});
 document.querySelectorAll(".sc").forEach(function(b){b.addEventListener("click",function(){kd=kd===b.dataset.v?"":b.dataset.v;render()})});
 $("cvb").addEventListener("click",function(){cv=cv?0:1;render()});
 document.querySelectorAll(".lc").forEach(function(b){b.addEventListener("click",function(){ln=ln===b.dataset.v?"":b.dataset.v;render()})});
+document.querySelectorAll(".pc").forEach(function(b){b.addEventListener("click",function(){pt=pt===b.dataset.v?"":b.dataset.v;render()})});
 fillStates();fillPlaces();render();
 var hm=location.hash.match(/^#q=(.+)$/);if(hm){var v=decodeURIComponent(hm[1]);$("q").value=v;q=v.toLowerCase().trim();if(q.length>=2)runSearch()}
 })();</script>"""
@@ -193,7 +201,8 @@ main = (head('The Box Docket // Accountability news', '') +
  f'<div class="geo"><label>STATE <select id="st"></select></label><label>CITY / COUNTY <select id="pl"></select></label></div>'
  f'<div class="chips">' + ''.join(f'<button class="sc" data-v="{k}"><span>{STL[k]}</span></button>' for k in ('charged','convicted','investigated','cleared','alleged')) + '</div>'
  f'<div class="chips">' + ''.join(f'<button class="lc" data-v="{k}">{v}</button>' for k, v in LANES.items()) + '<button id="cvb" class="cvb">COVID</button></div>'
- f'<p class="small"><span class="tag s-charged">CHARGED</span> arrested or indicted. <span class="tag s-convicted">CONVICTED</span> guilty verdict, plea or sentence. <span class="tag s-investigated">INVESTIGATED</span> probe, audit or subpoena. <span class="tag s-cleared">CLEARED</span> dropped, dismissed or acquitted. <span class="tag s-alleged">ALLEGED</span> accused, no formal action seen. Tags and places come from headline keywords, so some are wrong or missing: a place only appears when the headline names it. Older files: <a href="history/">History</a>.</p>{warn}</section>'
+ f'<div class="chips">' + ''.join(f'<button class="pc" data-v="{k}"><span>{PN[k]}</span></button>' for k in ('R', 'D', 'I', 'O')) + '</div>'
+ f'<p class="small"><span class="tag s-charged">CHARGED</span> arrested or indicted. <span class="tag s-convicted">CONVICTED</span> guilty verdict, plea or sentence. <span class="tag s-investigated">INVESTIGATED</span> probe, audit or subpoena. <span class="tag s-cleared">CLEARED</span> dropped, dismissed or acquitted. <span class="tag s-alleged">ALLEGED</span> accused, no formal action seen. Tags and places come from headline keywords, so some are wrong or missing: a place only appears when the headline names it. Party tags appear only when the headline states a party or names an official whose party is in the public rosters (Congress, governors, recent presidents); the tag is the party of the named official, not a finding about them, and no tag means no match. Older files: <a href="history/">History</a>.</p>{warn}</section>'
  f'<section class="panel" id="sres" style="display:none"><h2>Search results <span class="small" id="scount"></span></h2><p class="small">Searches every file in the archive, not just the current view. Close misspellings still match.</p><div class="cols" id="sbody"></div><p><button id="smore" class="button-link">Show more</button></p></section>'
  f'<section class="panel" id="majp"><h2>Major files <span class="small">(ranked: how serious the status, how senior the office, how many outlets cover it, how fresh)</span></h2><div class="cols" id="major"></div></section>'
  f'<section class="panel" id="latp"><h2>Latest filings</h2><div class="cols" id="rest"></div><p><button id="more" class="button-link">Show more</button></p><noscript><p class="small">This page needs JavaScript to list files. The History page works without it.</p></noscript></section>'
@@ -214,17 +223,17 @@ files['history/index.html'] = (head('Box Docket // History', '../') +
   f'<section class="panel"><h2>Search everything</h2><div class="prompt"><label for="sq">docket&gt;</label><input id="sq" class="srch" placeholder="search all files (a name, a city, an agency)..." autocomplete="off"></div><p class="small" id="sc"></p><div id="sr"></div></section>'
   f'<section class="panel"><h2>Days</h2><ul class="days">{rows}</ul></section>' + FOOT +
   '''<script>(function(){var D=null,q=document.getElementById("sq"),r=document.getElementById("sr"),c=document.getElementById("sc");function esc(s){return s.replace(/[&<>"]/g,function(x){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[x]})}
-function run(){var v=q.value.toLowerCase().trim();if(v.length<2){r.innerHTML="";c.textContent="";return}var out=D.filter(function(i){return(i.t+" "+i.s).toLowerCase().indexOf(v)>-1});c.textContent=out.length+" match"+(out.length==1?"":"es")+(out.length>150?" (showing 150)":"");r.innerHTML=out.slice(0,150).map(function(i){return '<article class="item"><div class="meta"><span class="tag s-'+i.k+'">'+i.k.toUpperCase()+'</span> <span>'+esc(i.s)+'</span> <a href="'+i.d+'.html">'+i.d+'</a></div><h3><a href="'+esc(i.l)+'" target="_blank" rel="noopener noreferrer">'+esc(i.t)+'</a></h3></article>'}).join("")}
+function run(){var v=q.value.toLowerCase().trim();if(v.length<2){r.innerHTML="";c.textContent="";return}var out=D.filter(function(i){return(i.t+" "+i.s).toLowerCase().indexOf(v)>-1});c.textContent=out.length+" match"+(out.length==1?"":"es")+(out.length>150?" (showing 150)":"");r.innerHTML=out.slice(0,150).map(function(i){return '<article class="item"><div class="meta"><span class="tag s-'+i.k+'">'+i.k.toUpperCase()+'</span> '+(i.y||[]).map(function(c){return '<span class="tag p-'+c+'">'+({R:'REPUBLICAN',D:'DEMOCRAT',I:'INDEPENDENT',O:'OTHER'})[c]+'</span> '}).join('')+'<span>'+esc(i.s)+'</span> <a href="'+i.d+'.html">'+i.d+'</a></div><h3><a href="'+esc(i.l)+'" target="_blank" rel="noopener noreferrer">'+esc(i.t)+'</a></h3></article>'}).join("")}
 var ld=0;q.addEventListener("input",function(){if(ld===2)return run();if(ld===1){return}ld=1;D=[];c.textContent="loading archive...";fetch("search/index.json").then(function(x){return x.json()}).then(function(ix){var k=0;(function nx(){if(k>=ix.length){ld=2;run();return}fetch("search/"+ix[k].m+".json").then(function(x){return x.json()}).then(function(j){D=D.concat(j);k++;run();nx()})})()})})})();</script></body></html>''')
 def base(u): return re.match(r'https?://[^/]+', u).group(0)
 sl = ''
 for k, v in LANES.items():
     sl += f'<h2>{v}</h2><ul class="srcs">' + ''.join(f'<li><a href="{E(base(u),quote=True)}" target="_blank" rel="noopener noreferrer">{E(n)}</a></li>' for n, l, u in FEEDS if l == k) + '</ul>'
 files['sources.html'] = (head('Box Docket // Sources', '', '<meta name="robots" content="noindex,nofollow">') +
-  '<header class="panel"><p class="eyebrow">DOCKET // INTERNAL</p><h1>SOURCES</h1><p class="small">Coverage: items tagged "DOJ press release (backfilled)" are US Justice Department cases back to December 2019, filtered to public officials, public bodies and COVID relief fraud. State, local and board stories from other outlets start at launch (Dec 2026), plus a few older ones. This is not a complete record. "News search" lines are news searches that pick up local papers, TV stations and boards across the country. The source name on each file is the outlet that published it.</p></header>'
+  '<header class="panel"><p class="eyebrow">DOCKET // INTERNAL</p><h1>SOURCES</h1><p class="small">Coverage: items tagged "DOJ press release (backfilled)" are US Justice Department cases back to December 2019, filtered to public officials, public bodies and COVID relief fraud. State, local and board stories from other outlets start at launch (Dec 2026), plus a few older ones. This is not a complete record. "News search" lines are news searches that pick up local papers, TV stations and boards across the country. The source name on each file is the outlet that published it. Party tags come from the headline itself or from public rosters: the unitedstates/congress-legislators open dataset for Congress, and the list of current US governors (sourced to the National Governors Association), plus recent presidents and vice presidents. A party tag is the registered or caucus party of the named official. It is not a finding about them, and most files carry no party tag.</p></header>'
   f'<section class="panel">{sl}</section>' + FOOT + '</body></html>')
 shards = defaultdict(list)
-for i in allitems: shards[i['day'][:7]].append(dict(t=i['title'], s=i['src'], l=i['link'], d=i['day'], k=i['st'], g=i.get('stt') or '', p=i.get('place') or '', a=i['lane']))
+for i in allitems: shards[i['day'][:7]].append(dict(t=i['title'], s=i['src'], l=i['link'], d=i['day'], k=i['st'], g=i.get('stt') or '', p=i.get('place') or '', a=i['lane'], y=i['pty']))
 months = sorted(shards, reverse=True)
 for m in months: files[f'history/search/{m}.json'] = json.dumps(shards[m], ensure_ascii=False, separators=(',', ':'))
 files['history/search/index.json'] = json.dumps([dict(m=m, n=len(shards[m])) for m in months], separators=(',', ':'))

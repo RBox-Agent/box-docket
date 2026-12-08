@@ -1,0 +1,4904 @@
+[
+{
+"name": "Greg Abbott",
+"last": "Abbott",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Alma Adams",
+"last": "Adams",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Alma S. Adams",
+"last": "Adams",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Robert Aderholt",
+"last": "Aderholt",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Robert B. Aderholt",
+"last": "Aderholt",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Pete Aguilar",
+"last": "Aguilar",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mark Alford",
+"last": "Alford",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Rick Allen",
+"last": "Allen",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Rick W. Allen",
+"last": "Allen",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Angela Alsobrooks",
+"last": "Alsobrooks",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Angela D. Alsobrooks",
+"last": "Alsobrooks",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Gabe Amo",
+"last": "Amo",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mark Amodei",
+"last": "Amodei",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mark E. Amodei",
+"last": "Amodei",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Yassamin Ansari",
+"last": "Ansari",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "David M. Apatang",
+"last": "Apatang",
+"office": "gov",
+"party": "I"
+},
+{
+"name": "Kelly Armstrong",
+"last": "Armstrong",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Jodey Arrington",
+"last": "Arrington",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jodey C. Arrington",
+"last": "Arrington",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jake Auchincloss",
+"last": "Auchincloss",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Kelly Ayotte",
+"last": "Ayotte",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Brian Babin",
+"last": "Babin",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Don Bacon",
+"last": "Bacon",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "James Baird",
+"last": "Baird",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "James R. Baird",
+"last": "Baird",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Troy Balderson",
+"last": "Balderson",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Tammy Baldwin",
+"last": "Baldwin",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Becca Balint",
+"last": "Balint",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jim Banks",
+"last": "Banks",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Andy Barr",
+"last": "Barr",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Garland Barr",
+"last": "Barr",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Nanette Barragán",
+"last": "Barragán",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Nanette Diaz Barragán",
+"last": "Barragán",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "John Barrasso",
+"last": "Barrasso",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Tom Barrett",
+"last": "Barrett",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Michael Baumgartner",
+"last": "Baumgartner",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Aaron Bean",
+"last": "Bean",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Joyce Beatty",
+"last": "Beatty",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Nicholas Begich",
+"last": "Begich",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Nicholas J. Begich III",
+"last": "Begich",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Wesley Bell",
+"last": "Bell",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Michael Bennet",
+"last": "Bennet",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Michael F. Bennet",
+"last": "Bennet",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Cliff Bentz",
+"last": "Bentz",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Ami Bera",
+"last": "Bera",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jack Bergman",
+"last": "Bergman",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Andy Beshear",
+"last": "Beshear",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Donald Beyer",
+"last": "Beyer",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Donald S. Beyer, Jr.",
+"last": "Beyer",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Stephanie Bice",
+"last": "Bice",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Stephanie I. Bice",
+"last": "Bice",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Joe Biden",
+"last": "Biden",
+"office": "prez",
+"party": "D"
+},
+{
+"name": "Andy Biggs",
+"last": "Biggs",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Sheri Biggs",
+"last": "Biggs",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Gus Bilirakis",
+"last": "Bilirakis",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Gus M. Bilirakis",
+"last": "Bilirakis",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Sanford Bishop",
+"last": "Bishop",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Sanford D. Bishop, Jr.",
+"last": "Bishop",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Marsha Blackburn",
+"last": "Blackburn",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Everton Blair",
+"last": "Blair",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Everton Blair Jr.",
+"last": "Blair",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Richard Blumenthal",
+"last": "Blumenthal",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Lisa Blunt Rochester",
+"last": "Blunt Rochester",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Lauren Boebert",
+"last": "Boebert",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Suzanne Bonamici",
+"last": "Bonamici",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Cory A. Booker",
+"last": "Booker",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Cory Booker",
+"last": "Booker",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "John Boozman",
+"last": "Boozman",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Mike Bost",
+"last": "Bost",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Muriel Bowser",
+"last": "Bowser",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Brendan Boyle",
+"last": "Boyle",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Brendan F. Boyle",
+"last": "Boyle",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mike Braun",
+"last": "Braun",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Josh Brecheen",
+"last": "Brecheen",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Robert Bresnahan",
+"last": "Bresnahan",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Robert P. Bresnahan, Jr.",
+"last": "Bresnahan",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Katie Boyd Britt",
+"last": "Britt",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Katie Britt",
+"last": "Britt",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Shontel Brown",
+"last": "Brown",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Shontel M. Brown",
+"last": "Brown",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Julia Brownley",
+"last": "Brownley",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Vern Buchanan",
+"last": "Buchanan",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Ted Budd",
+"last": "Budd",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Nicole (Nikki) Budzinski",
+"last": "Budzinski",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Nikki Budzinski",
+"last": "Budzinski",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Tim Burchett",
+"last": "Burchett",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Eric Burlison",
+"last": "Burlison",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "George W. Bush",
+"last": "Bush",
+"office": "prez",
+"party": "R"
+},
+{
+"name": "Janelle Bynum",
+"last": "Bynum",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Janelle S. Bynum",
+"last": "Bynum",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ken Calvert",
+"last": "Calvert",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Kat Cammack",
+"last": "Cammack",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Katherine Cammack",
+"last": "Cammack",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Maria Cantwell",
+"last": "Cantwell",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Shelley Capito",
+"last": "Capito",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Shelley Moore Capito",
+"last": "Capito",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Salud Carbajal",
+"last": "Carbajal",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Salud O. Carbajal",
+"last": "Carbajal",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mike Carey",
+"last": "Carey",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "André Carson",
+"last": "Carson",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Buddy Carter",
+"last": "Carter",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Earl Carter",
+"last": "Carter",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Earl L. \"Buddy\" Carter",
+"last": "Carter",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "John Carter",
+"last": "Carter",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "John R. Carter",
+"last": "Carter",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Troy A. Carter",
+"last": "Carter",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Troy Carter",
+"last": "Carter",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Greg Casar",
+"last": "Casar",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Gregorio Casar",
+"last": "Casar",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ed Case",
+"last": "Case",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Bill Cassidy",
+"last": "Cassidy",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Sean Casten",
+"last": "Casten",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Kathy Castor",
+"last": "Castor",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Joaquin Castro",
+"last": "Castro",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Dick Cheney",
+"last": "Cheney",
+"office": "vp",
+"party": "R"
+},
+{
+"name": "Judy Chu",
+"last": "Chu",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Juan Ciscomani",
+"last": "Ciscomani",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Gilbert Cisneros",
+"last": "Cisneros",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Gilbert Ray Cisneros, Jr.",
+"last": "Cisneros",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Katherine Clark",
+"last": "Clark",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Katherine M. Clark",
+"last": "Clark",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Yvette Clarke",
+"last": "Clarke",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Yvette D. Clarke",
+"last": "Clarke",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Emanuel Cleaver",
+"last": "Cleaver",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ben Cline",
+"last": "Cline",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Bill Clinton",
+"last": "Clinton",
+"office": "prez",
+"party": "D"
+},
+{
+"name": "Hillary Clinton",
+"last": "Clinton",
+"office": "prez",
+"party": "D"
+},
+{
+"name": "Michael Cloud",
+"last": "Cloud",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "James Clyburn",
+"last": "Clyburn",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "James E. Clyburn",
+"last": "Clyburn",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jim Clyburn",
+"last": "Clyburn",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Andrew Clyde",
+"last": "Clyde",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Andrew S. Clyde",
+"last": "Clyde",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Steve Cohen",
+"last": "Cohen",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Tom Cole",
+"last": "Cole",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mike Collins",
+"last": "Collins",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Susan Collins",
+"last": "Collins",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Susan M. Collins",
+"last": "Collins",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "James Comer",
+"last": "Comer",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Herbert C. Conaway, Jr.",
+"last": "Conaway",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Herbert Conaway",
+"last": "Conaway",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Christopher A. Coons",
+"last": "Coons",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Christopher Coons",
+"last": "Coons",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "John Cornyn",
+"last": "Cornyn",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "J. Correa",
+"last": "Correa",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "J. Luis Correa",
+"last": "Correa",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Catherine Cortez Masto",
+"last": "Cortez Masto",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Jim Costa",
+"last": "Costa",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Tom Cotton",
+"last": "Cotton",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Joe Courtney",
+"last": "Courtney",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Spencer Cox",
+"last": "Cox",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Angie Craig",
+"last": "Craig",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Kevin Cramer",
+"last": "Cramer",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Eli Crane",
+"last": "Crane",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Elijah Crane",
+"last": "Crane",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jeff Crank",
+"last": "Crank",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Michael Crapo",
+"last": "Crapo",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Mike Crapo",
+"last": "Crapo",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Eric A. \"Rick\" Crawford",
+"last": "Crawford",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Eric Crawford",
+"last": "Crawford",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Rick Crawford",
+"last": "Crawford",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Dan Crenshaw",
+"last": "Crenshaw",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jasmine Crockett",
+"last": "Crockett",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jason Crow",
+"last": "Crow",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ted Cruz",
+"last": "Cruz",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Henry Cuellar",
+"last": "Cuellar",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "John Curtis",
+"last": "Curtis",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "John R. Curtis",
+"last": "Curtis",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Steve Daines",
+"last": "Daines",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Sharice Davids",
+"last": "Davids",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Warren Davidson",
+"last": "Davidson",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Danny Davis",
+"last": "Davis",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Danny K. Davis",
+"last": "Davis",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Donald Davis",
+"last": "Davis",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Donald G. Davis",
+"last": "Davis",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Monica De La Cruz",
+"last": "De La Cruz",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mónica De La Cruz",
+"last": "De La Cruz",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Diana DeGette",
+"last": "DeGette",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Rosa DeLauro",
+"last": "DeLauro",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Rosa L. DeLauro",
+"last": "DeLauro",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ron DeSantis",
+"last": "DeSantis",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Mark DeSaulnier",
+"last": "DeSaulnier",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mike DeWine",
+"last": "DeWine",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Madeleine Dean",
+"last": "Dean",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Suzan DelBene",
+"last": "DelBene",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Suzan K. DelBene",
+"last": "DelBene",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Chris Deluzio",
+"last": "Deluzio",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Christopher R. Deluzio",
+"last": "Deluzio",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Scott DesJarlais",
+"last": "DesJarlais",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Maxine Dexter",
+"last": "Dexter",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mario Diaz-Balart",
+"last": "Diaz-Balart",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Debbie Dingell",
+"last": "Dingell",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Lloyd Doggett",
+"last": "Doggett",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Byron Donalds",
+"last": "Donalds",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Troy Downing",
+"last": "Downing",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Tammy Duckworth",
+"last": "Duckworth",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Neal Dunn",
+"last": "Dunn",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Neal P. Dunn",
+"last": "Dunn",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Richard Durbin",
+"last": "Durbin",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Richard J. Durbin",
+"last": "Durbin",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Charles (Chuck) Edwards",
+"last": "Edwards",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Chuck Edwards",
+"last": "Edwards",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Sarah Elfreth",
+"last": "Elfreth",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jake Ellzey",
+"last": "Ellzey",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Tom Emmer",
+"last": "Emmer",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Joni Ernst",
+"last": "Ernst",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Veronica Escobar",
+"last": "Escobar",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Adriano Espaillat",
+"last": "Espaillat",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ron Estes",
+"last": "Estes",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Dwight Evans",
+"last": "Evans",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Gabe Evans",
+"last": "Evans",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Tony Evers",
+"last": "Evers",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Mike Ezell",
+"last": "Ezell",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Pat Fallon",
+"last": "Fallon",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Patrick Fallon",
+"last": "Fallon",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Julie Fedorchak",
+"last": "Fedorchak",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Randy Feenstra",
+"last": "Feenstra",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "John Fetterman",
+"last": "Fetterman",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Cleo Fields",
+"last": "Fields",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Shomari Figures",
+"last": "Figures",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Randall Fine",
+"last": "Fine",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Randy Fine",
+"last": "Fine",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Brad Finstad",
+"last": "Finstad",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Michelle Fischbach",
+"last": "Fischbach",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Deb Fischer",
+"last": "Fischer",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Scott Fitzgerald",
+"last": "Fitzgerald",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Brian Fitzpatrick",
+"last": "Fitzpatrick",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Brian K. Fitzpatrick",
+"last": "Fitzpatrick",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Charles Fleischmann",
+"last": "Fleischmann",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Charles J. \"Chuck\" Fleischmann",
+"last": "Fleischmann",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Chuck Fleischmann",
+"last": "Fleischmann",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Lizzie Fletcher",
+"last": "Fletcher",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mike Flood",
+"last": "Flood",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Vince Fong",
+"last": "Fong",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Bill Foster",
+"last": "Foster",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Valerie Foushee",
+"last": "Foushee",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Valerie P. Foushee",
+"last": "Foushee",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Virginia Foxx",
+"last": "Foxx",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Lois Frankel",
+"last": "Frankel",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "C. Franklin",
+"last": "Franklin",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Scott Franklin",
+"last": "Franklin",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Laura Friedman",
+"last": "Friedman",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Maxwell Frost",
+"last": "Frost",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Russell Fry",
+"last": "Fry",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Russ Fulcher",
+"last": "Fulcher",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Clay Fuller",
+"last": "Fuller",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "James Gallagher",
+"last": "Gallagher",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Ruben Gallego",
+"last": "Gallego",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "John Garamendi",
+"last": "Garamendi",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Andrew Garbarino",
+"last": "Garbarino",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Andrew R. Garbarino",
+"last": "Garbarino",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Robert Garcia",
+"last": "Garcia",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Sylvia Garcia",
+"last": "Garcia",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Sylvia R. Garcia",
+"last": "Garcia",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Chuy García",
+"last": "García",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jesús G. \"Chuy\" García",
+"last": "García",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jesús García",
+"last": "García",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Greg Gianforte",
+"last": "Gianforte",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Brandon Gill",
+"last": "Gill",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Laura Gillen",
+"last": "Gillen",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Kirsten E. Gillibrand",
+"last": "Gillibrand",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Kirsten Gillibrand",
+"last": "Gillibrand",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Carlos A. Gimenez",
+"last": "Gimenez",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Carlos Gimenez",
+"last": "Gimenez",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Marie Gluesenkamp Perez",
+"last": "Gluesenkamp Perez",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jared F. Golden",
+"last": "Golden",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jared Golden",
+"last": "Golden",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Craig A. Goldman",
+"last": "Goldman",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Craig Goldman",
+"last": "Goldman",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Dan Goldman",
+"last": "Goldman",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Daniel S. Goldman",
+"last": "Goldman",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jimmy Gomez",
+"last": "Gomez",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Vicente Gonzalez",
+"last": "Gonzalez",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jenniffer González-Colón",
+"last": "González-Colón",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Lance Gooden",
+"last": "Gooden",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Maggie Goodlander",
+"last": "Goodlander",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mark Gordon",
+"last": "Gordon",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Paul A. Gosar",
+"last": "Gosar",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Paul Gosar",
+"last": "Gosar",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Josh Gottheimer",
+"last": "Gottheimer",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Darline Graham",
+"last": "Graham Nordone",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Darline Graham Nordone",
+"last": "Graham Nordone",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Charles Grassley",
+"last": "Grassley",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Chuck Grassley",
+"last": "Grassley",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Sam Graves",
+"last": "Graves",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Adam Gray",
+"last": "Gray",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Al Green",
+"last": "Green",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "dab=politician",
+"last": "Green",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "H. Griffith",
+"last": "Griffith",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "H. Morgan Griffith",
+"last": "Griffith",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Adelita Grijalva",
+"last": "Grijalva",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Adelita S. Grijalva",
+"last": "Grijalva",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Michelle Lujan Grisham",
+"last": "Grisham",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Glenn Grothman",
+"last": "Grothman",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Lou Leon Guerrero",
+"last": "Guerrero",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Michael Guest",
+"last": "Guest",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Brett Guthrie",
+"last": "Guthrie",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Harriet Hageman",
+"last": "Hageman",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Harriet M. Hageman",
+"last": "Hageman",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Bill Hagerty",
+"last": "Hagerty",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Abraham Hamadeh",
+"last": "Hamadeh",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Abraham J. Hamadeh",
+"last": "Hamadeh",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Josh Harder",
+"last": "Harder",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mike Haridopolos",
+"last": "Haridopolos",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Pat Harrigan",
+"last": "Harrigan",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Andy Harris",
+"last": "Harris",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Kamala Harris",
+"last": "Harris",
+"office": "vp",
+"party": "D"
+},
+{
+"name": "Mark Harris",
+"last": "Harris",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Diana Harshbarger",
+"last": "Harshbarger",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Maggie Hassan",
+"last": "Hassan",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Margaret Hassan",
+"last": "Hassan",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Margaret Wood Hassan",
+"last": "Hassan",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Josh Hawley",
+"last": "Hawley",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Joshua Hawley",
+"last": "Hawley",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Jahana Hayes",
+"last": "Hayes",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Maura Healey",
+"last": "Healey",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Martin Heinrich",
+"last": "Heinrich",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Kevin Hern",
+"last": "Hern",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Pablo José Hernández",
+"last": "Hernández Rivera",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Pablo José Hernández Rivera",
+"last": "Hernández Rivera",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "John Hickenlooper",
+"last": "Hickenlooper",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "John W. Hickenlooper",
+"last": "Hickenlooper",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Clay Higgins",
+"last": "Higgins",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "J. French Hill",
+"last": "Hill",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "J. Hill",
+"last": "Hill",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "James A. Himes",
+"last": "Himes",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "James Himes",
+"last": "Himes",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jim Himes",
+"last": "Himes",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ashley Hinson",
+"last": "Hinson",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mazie Hirono",
+"last": "Hirono",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Mazie K. Hirono",
+"last": "Hirono",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Katie Hobbs",
+"last": "Hobbs",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Kathy Hochul",
+"last": "Hochul",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "John Hoeven",
+"last": "Hoeven",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Steven Horsford",
+"last": "Horsford",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Erin Houchin",
+"last": "Houchin",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Chrissy Houlahan",
+"last": "Houlahan",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Steny H. Hoyer",
+"last": "Hoyer",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Steny Hoyer",
+"last": "Hoyer",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Val T. Hoyle",
+"last": "Hoyle",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Valerie Hoyle",
+"last": "Hoyle",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Richard Hudson",
+"last": "Hudson",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jared Huffman",
+"last": "Huffman",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Bill Huizenga",
+"last": "Huizenga",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Wesley Hunt",
+"last": "Hunt",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jeff Hurd",
+"last": "Hurd",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jon Husted",
+"last": "Husted",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Cindy Hyde-Smith",
+"last": "Hyde-Smith",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Darrell Issa",
+"last": "Issa",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Glenn Ivey",
+"last": "Ivey",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Kay Ivey",
+"last": "Ivey",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Brian Jack",
+"last": "Jack",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jonathan Jackson",
+"last": "Jackson",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jonathan L. Jackson",
+"last": "Jackson",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ronny Jackson",
+"last": "Jackson",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Sara Jacobs",
+"last": "Jacobs",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "John James",
+"last": "James",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Pramila Jayapal",
+"last": "Jayapal",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Hakeem Jeffries",
+"last": "Jeffries",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Hakeem S. Jeffries",
+"last": "Jeffries",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Dusty Johnson",
+"last": "Johnson",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Hank Johnson",
+"last": "Johnson",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Henry C. \"Hank\" Johnson, Jr.",
+"last": "Johnson",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Henry Johnson",
+"last": "Johnson",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Julie Johnson",
+"last": "Johnson",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mike Johnson",
+"last": "Johnson",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Ron Johnson",
+"last": "Johnson",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Jim Jordan",
+"last": "Jordan",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "David Joyce",
+"last": "Joyce",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "David P. Joyce",
+"last": "Joyce",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "John Joyce",
+"last": "Joyce",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Albert Bryan Jr.",
+"last": "Jr.",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "James C. Justice",
+"last": "Justice",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Jim Justice",
+"last": "Justice",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Tim Kaine",
+"last": "Kaine",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Timothy Kaine",
+"last": "Kaine",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Sydney Kamlager-Dove",
+"last": "Kamlager-Dove",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Marcy Kaptur",
+"last": "Kaptur",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Thomas H. Kean, Jr.",
+"last": "Kean",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Thomas Kean",
+"last": "Kean",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "William Keating",
+"last": "Keating",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "William R. Keating",
+"last": "Keating",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mike Kehoe",
+"last": "Kehoe",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Laura Kelly",
+"last": "Kelly",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Mark Kelly",
+"last": "Kelly",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Mike Kelly",
+"last": "Kelly",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Robin Kelly",
+"last": "Kelly",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Robin L. Kelly",
+"last": "Kelly",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Trent Kelly",
+"last": "Kelly",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Brian Kemp",
+"last": "Kemp",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "John Kennedy",
+"last": "Kennedy",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Mike Kennedy",
+"last": "Kennedy",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Timothy Kennedy",
+"last": "Kennedy",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Timothy M. Kennedy",
+"last": "Kennedy",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ro Khanna",
+"last": "Khanna",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jennifer A. Kiggans",
+"last": "Kiggans",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jennifer Kiggans",
+"last": "Kiggans",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Kevin Kiley",
+"last": "Kiley",
+"office": "rep",
+"party": "I"
+},
+{
+"name": "Andy Kim",
+"last": "Kim",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Young Kim",
+"last": "Kim",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Angus King",
+"last": "King",
+"office": "sen",
+"party": "I"
+},
+{
+"name": "Angus S. King, Jr.",
+"last": "King",
+"office": "sen",
+"party": "I"
+},
+{
+"name": "Kimberlyn King-Hinds",
+"last": "King-Hinds",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Amy Klobuchar",
+"last": "Klobuchar",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Brad Knott",
+"last": "Knott",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Tina Kotek",
+"last": "Kotek",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Jonathan Kreiss-Tomkins",
+"last": "Kreiss-Tomkins",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Raja Krishnamoorthi",
+"last": "Krishnamoorthi",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "David Kustoff",
+"last": "Kustoff",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Darin LaHood",
+"last": "LaHood",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Nick LaLota",
+"last": "LaLota",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Nicolas LaLota",
+"last": "LaLota",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Ned Lamont",
+"last": "Lamont",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Greg Landsman",
+"last": "Landsman",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Nicholas A. Langworthy",
+"last": "Langworthy",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Nicholas Langworthy",
+"last": "Langworthy",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "James Lankford",
+"last": "Lankford",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Rick Larsen",
+"last": "Larsen",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "John B. Larson",
+"last": "Larson",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "John Larson",
+"last": "Larson",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "George Latimer",
+"last": "Latimer",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Robert E. Latta",
+"last": "Latta",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Robert Latta",
+"last": "Latta",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Michael Lawler",
+"last": "Lawler",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Laurel Lee",
+"last": "Lee",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Laurel M. Lee",
+"last": "Lee",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mike Lee",
+"last": "Lee",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Summer L. Lee",
+"last": "Lee",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Summer Lee",
+"last": "Lee",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Susie Lee",
+"last": "Lee",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "dab=Tennessee politician",
+"last": "Lee",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Teresa Leger Fernandez",
+"last": "Leger Fernandez",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Julia Letlow",
+"last": "Letlow",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mike Levin",
+"last": "Levin",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Sam Liccardo",
+"last": "Liccardo",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Sam T. Liccardo",
+"last": "Liccardo",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ted Lieu",
+"last": "Lieu",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Brad Little",
+"last": "Little",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Zoe Lofgren",
+"last": "Lofgren",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Joe Lombardo",
+"last": "Lombardo",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Barry Loudermilk",
+"last": "Loudermilk",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Frank D. Lucas",
+"last": "Lucas",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Frank Lucas",
+"last": "Lucas",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Ben Luján",
+"last": "Luján",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Ben Ray Luján",
+"last": "Luján",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Cynthia Lummis",
+"last": "Lummis",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Cynthia M. Lummis",
+"last": "Lummis",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Anna Luna",
+"last": "Luna",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Anna Paulina Luna",
+"last": "Luna",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Morgan Luttrell",
+"last": "Luttrell",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Stephen F. Lynch",
+"last": "Lynch",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Stephen Lynch",
+"last": "Lynch",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Nancy Mace",
+"last": "Mace",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Ryan Mackenzie",
+"last": "Mackenzie",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Seth Magaziner",
+"last": "Magaziner",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Nicole Malliotakis",
+"last": "Malliotakis",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Celeste Maloy",
+"last": "Maloy",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Tracey Mann",
+"last": "Mann",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "John Mannion",
+"last": "Mannion",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "John W. Mannion",
+"last": "Mannion",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ed Markey",
+"last": "Markey",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Edward J. Markey",
+"last": "Markey",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Edward Markey",
+"last": "Markey",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Roger Marshall",
+"last": "Marshall",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Thomas Massie",
+"last": "Massie",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Brian J. Mast",
+"last": "Mast",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Brian Mast",
+"last": "Mast",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Doris Matsui",
+"last": "Matsui",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Doris O. Matsui",
+"last": "Matsui",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Lucy McBath",
+"last": "McBath",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Sarah McBride",
+"last": "McBride",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Michael McCaul",
+"last": "McCaul",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Michael T. McCaul",
+"last": "McCaul",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Lisa C. McClain",
+"last": "McClain",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Lisa McClain",
+"last": "McClain",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "April McClain Delaney",
+"last": "McClain Delaney",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jennifer L. McClellan",
+"last": "McClellan",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jennifer McClellan",
+"last": "McClellan",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Tom McClintock",
+"last": "McClintock",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Betty McCollum",
+"last": "McCollum",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mitch McConnell",
+"last": "McConnell",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Dave McCormick",
+"last": "McCormick",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "David McCormick",
+"last": "McCormick",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Rich McCormick",
+"last": "McCormick",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Richard McCormick",
+"last": "McCormick",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Kristen McDonald Rivet",
+"last": "McDonald Rivet",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Addison McDowell",
+"last": "McDowell",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Addison P. McDowell",
+"last": "McDowell",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Morgan McGarvey",
+"last": "McGarvey",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "James McGovern",
+"last": "McGovern",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "James P. McGovern",
+"last": "McGovern",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jim McGovern",
+"last": "McGovern",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "John J. McGuire III",
+"last": "McGuire",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "John McGuire",
+"last": "McGuire",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "LaMonica McIver",
+"last": "McIver",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Dan McKee",
+"last": "McKee",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Henry McMaster",
+"last": "McMaster",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Gregory Meeks",
+"last": "Meeks",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Gregory W. Meeks",
+"last": "Meeks",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Analilia Mejia",
+"last": "Mejia",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Christian D. Menefee",
+"last": "Menefee",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Christian Menefee",
+"last": "Menefee",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Robert Menendez",
+"last": "Menendez",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Grace Meng",
+"last": "Meng",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jeff Merkley",
+"last": "Merkley",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Mark B. Messmer",
+"last": "Messmer",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mark Messmer",
+"last": "Messmer",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Daniel Meuser",
+"last": "Meuser",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Matt Meyer",
+"last": "Meyer",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Kweisi Mfume",
+"last": "Mfume",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Carol D. Miller",
+"last": "Miller",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Carol Miller",
+"last": "Miller",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mary E. Miller",
+"last": "Miller",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mary Miller",
+"last": "Miller",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Max L. Miller",
+"last": "Miller",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Max Miller",
+"last": "Miller",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mariannette Miller-Meeks",
+"last": "Miller-Meeks",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Cory Mills",
+"last": "Mills",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Janet Mills",
+"last": "Mills",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Dave Min",
+"last": "Min",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ashley Moody",
+"last": "Moody",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "John Moolenaar",
+"last": "Moolenaar",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "John R. Moolenaar",
+"last": "Moolenaar",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Barry Moore",
+"last": "Moore",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Blake D. Moore",
+"last": "Moore",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Blake Moore",
+"last": "Moore",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Gwen Moore",
+"last": "Moore",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Riley M. Moore",
+"last": "Moore",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Riley Moore",
+"last": "Moore",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Tim Moore",
+"last": "Moore",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Wes Moore",
+"last": "Moore",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Jerry Moran",
+"last": "Moran",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Nathaniel Moran",
+"last": "Moran",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Joseph D. Morelle",
+"last": "Morelle",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Joseph Morelle",
+"last": "Morelle",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Bernie Moreno",
+"last": "Moreno",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Patrick Morrisey",
+"last": "Morrisey",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Kelly Morrison",
+"last": "Morrison",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jared Moskowitz",
+"last": "Moskowitz",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Seth Moulton",
+"last": "Moulton",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "James (Jim) Moylan",
+"last": "Moylan",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "James C. Moylan",
+"last": "Moylan",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Frank J. Mrvan",
+"last": "Mrvan",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Frank Mrvan",
+"last": "Mrvan",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Kevin Mullin",
+"last": "Mullin",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Lisa Murkowski",
+"last": "Murkowski",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Christopher Murphy",
+"last": "Murphy",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Gregory F. Murphy",
+"last": "Murphy",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Gregory Murphy",
+"last": "Murphy",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Patty Murray",
+"last": "Murray",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Jerrold Nadler",
+"last": "Nadler",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Richard E. Neal",
+"last": "Neal",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Richard Neal",
+"last": "Neal",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Joe Neguse",
+"last": "Neguse",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Troy E. Nehls",
+"last": "Nehls",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Troy Nehls",
+"last": "Nehls",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Dan Newhouse",
+"last": "Newhouse",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Gavin Newsom",
+"last": "Newsom",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Donald Norcross",
+"last": "Norcross",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ralph Norman",
+"last": "Norman",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Eleanor Holmes Norton",
+"last": "Norton",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Eleanor Norton",
+"last": "Norton",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Zachary (Zach) Nunn",
+"last": "Nunn",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Zachary Nunn",
+"last": "Nunn",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Barack Obama",
+"last": "Obama",
+"office": "prez",
+"party": "D"
+},
+{
+"name": "Jay Obernolte",
+"last": "Obernolte",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Alexandria Ocasio-Cortez",
+"last": "Ocasio-Cortez",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Andrew Ogles",
+"last": "Ogles",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Johnny Olszewski",
+"last": "Olszewski",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Johnny Olszewski, Jr.",
+"last": "Olszewski",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ilhan Omar",
+"last": "Omar",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Robert F. Onder, Jr.",
+"last": "Onder",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Robert Onder",
+"last": "Onder",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jon Ossoff",
+"last": "Ossoff",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Burgess Owens",
+"last": "Owens",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Clarence Owens",
+"last": "Owens",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Alejandro Padilla",
+"last": "Padilla",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Alex Padilla",
+"last": "Padilla",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Frank Pallone",
+"last": "Pallone",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Frank Pallone, Jr.",
+"last": "Pallone",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Gary J. Palmer",
+"last": "Palmer",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Gary Palmer",
+"last": "Palmer",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jimmy Panetta",
+"last": "Panetta",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Chris Pappas",
+"last": "Pappas",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jimmy Patronis",
+"last": "Patronis",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Rand Paul",
+"last": "Paul",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Nancy Pelosi",
+"last": "Pelosi",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mike Pence",
+"last": "Pence",
+"office": "vp",
+"party": "R"
+},
+{
+"name": "Scott Perry",
+"last": "Perry",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Gary C. Peters",
+"last": "Peters",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Gary Peters",
+"last": "Peters",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Scott H. Peters",
+"last": "Peters",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Scott Peters",
+"last": "Peters",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Brittany Pettersen",
+"last": "Pettersen",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "August Pfluger",
+"last": "Pfluger",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jim Pillen",
+"last": "Pillen",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Chellie Pingree",
+"last": "Pingree",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Stacey E. Plaskett",
+"last": "Plaskett",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Stacey Plaskett",
+"last": "Plaskett",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mark Pocan",
+"last": "Pocan",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jared Polis",
+"last": "Polis",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Nellie Pou",
+"last": "Pou",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ayanna Pressley",
+"last": "Pressley",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "JB Pritzker",
+"last": "Pritzker",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Pula Nikolao Pula",
+"last": "Pula",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Mike Quigley",
+"last": "Quigley",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Aumua Amata Coleman Radewagen",
+"last": "Radewagen",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Aumua Amata Radewagen",
+"last": "Radewagen",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Delia C. Ramirez",
+"last": "Ramirez",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Delia Ramirez",
+"last": "Ramirez",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Emily Randall",
+"last": "Randall",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jamie Raskin",
+"last": "Raskin",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jack Reed",
+"last": "Reed",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "John Reed",
+"last": "Reed",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Tate Reeves",
+"last": "Reeves",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Guy Reschenthaler",
+"last": "Reschenthaler",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Kim Reynolds",
+"last": "Reynolds",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Larry Rhoden",
+"last": "Rhoden",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Pete Ricketts",
+"last": "Ricketts",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Josh Riley",
+"last": "Riley",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "James E. Risch",
+"last": "Risch",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "James Risch",
+"last": "Risch",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Luz M. Rivas",
+"last": "Rivas",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Luz Rivas",
+"last": "Rivas",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Hal Rogers",
+"last": "Rogers",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Harold Rogers",
+"last": "Rogers",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mike Rogers",
+"last": "Rogers",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "John Rose",
+"last": "Rose",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "John W. Rose",
+"last": "Rose",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jacky Rosen",
+"last": "Rosen",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Deborah K. Ross",
+"last": "Ross",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Deborah Ross",
+"last": "Ross",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mike Rounds",
+"last": "Rounds",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "David Rouzer",
+"last": "Rouzer",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Chip Roy",
+"last": "Roy",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Marco Rubio",
+"last": "Rubio",
+"office": "cab",
+"party": "R"
+},
+{
+"name": "Raul Ruiz",
+"last": "Ruiz",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Michael A. Rulli",
+"last": "Rulli",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Michael Rulli",
+"last": "Rulli",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "John H. Rutherford",
+"last": "Rutherford",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "John Rutherford",
+"last": "Rutherford",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Patrick Ryan",
+"last": "Ryan",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Maria Elvira Salazar",
+"last": "Salazar",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Maria Salazar",
+"last": "Salazar",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Andrea Salinas",
+"last": "Salinas",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Bernard Sanders",
+"last": "Sanders",
+"office": "sen",
+"party": "I"
+},
+{
+"name": "Bernie Sanders",
+"last": "Sanders",
+"office": "sen",
+"party": "I"
+},
+{
+"name": "Sarah Huckabee Sanders",
+"last": "Sanders",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Steve Scalise",
+"last": "Scalise",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mary Gay Scanlon",
+"last": "Scanlon",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mary Scanlon",
+"last": "Scanlon",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jan Schakowsky",
+"last": "Schakowsky",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Janice D. Schakowsky",
+"last": "Schakowsky",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Janice Schakowsky",
+"last": "Schakowsky",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Brian Schatz",
+"last": "Schatz",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Adam B. Schiff",
+"last": "Schiff",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Adam Schiff",
+"last": "Schiff",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Derek Schmidt",
+"last": "Schmidt",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Eric Schmitt",
+"last": "Schmitt",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Brad Schneider",
+"last": "Schneider",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Bradley Schneider",
+"last": "Schneider",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Bradley Scott Schneider",
+"last": "Schneider",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Hillary J. Scholten",
+"last": "Scholten",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Hillary Scholten",
+"last": "Scholten",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Kim Schrier",
+"last": "Schrier",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Charles E. Schumer",
+"last": "Schumer",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Charles Schumer",
+"last": "Schumer",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Chuck Schumer",
+"last": "Schumer",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "David Schweikert",
+"last": "Schweikert",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Austin Scott",
+"last": "Scott",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Bobby Scott",
+"last": "Scott",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Phil Scott",
+"last": "Scott",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Rick Scott",
+"last": "Scott",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Robert C. \"Bobby\" Scott",
+"last": "Scott",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Robert Scott",
+"last": "Scott",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Tim Scott",
+"last": "Scott",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Keith Self",
+"last": "Self",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Pete Sessions",
+"last": "Sessions",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Terri A. Sewell",
+"last": "Sewell",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Terri Sewell",
+"last": "Sewell",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jeanne Shaheen",
+"last": "Shaheen",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Josh Shapiro",
+"last": "Shapiro",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Tim Sheehy",
+"last": "Sheehy",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Brad Sherman",
+"last": "Sherman",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mikie Sherrill",
+"last": "Sherrill",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Jefferson Shreve",
+"last": "Shreve",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Lateefah Simon",
+"last": "Simon",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Michael K. Simpson",
+"last": "Simpson",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Michael Simpson",
+"last": "Simpson",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mike Simpson",
+"last": "Simpson",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Elissa Slotkin",
+"last": "Slotkin",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Adam Smith",
+"last": "Smith",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Adrian Smith",
+"last": "Smith",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Chris Smith",
+"last": "Smith",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Christopher H. Smith",
+"last": "Smith",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Christopher Smith",
+"last": "Smith",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jason Smith",
+"last": "Smith",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Tina Smith",
+"last": "Smith",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Lloyd Smucker",
+"last": "Smucker",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Eric Sorensen",
+"last": "Sorensen",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Darren Soto",
+"last": "Soto",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Abigail Spanberger",
+"last": "Spanberger",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Victoria Spartz",
+"last": "Spartz",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Melanie A. Stansbury",
+"last": "Stansbury",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Melanie Stansbury",
+"last": "Stansbury",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Greg Stanton",
+"last": "Stanton",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Pete Stauber",
+"last": "Stauber",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Elise M. Stefanik",
+"last": "Stefanik",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Elise Stefanik",
+"last": "Stefanik",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Bryan Steil",
+"last": "Steil",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Josh Stein",
+"last": "Stein",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "W. Gregory Steube",
+"last": "Steube",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "W. Steube",
+"last": "Steube",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Haley M. Stevens",
+"last": "Stevens",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Haley Stevens",
+"last": "Stevens",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Kevin Stitt",
+"last": "Stitt",
+"office": "gov",
+"party": "R"
+},
+{
+"name": "Marilyn Strickland",
+"last": "Strickland",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Dale Strong",
+"last": "Strong",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Dale W. Strong",
+"last": "Strong",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Marlin A. Stutzman",
+"last": "Stutzman",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Marlin Stutzman",
+"last": "Stutzman",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Suhas Subramanyam",
+"last": "Subramanyam",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Dan Sullivan",
+"last": "Sullivan",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Thomas R. Suozzi",
+"last": "Suozzi",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Thomas Suozzi",
+"last": "Suozzi",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Emilia Strong Sykes",
+"last": "Sykes",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Emilia Sykes",
+"last": "Sykes",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Linda Sánchez",
+"last": "Sánchez",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Linda T. Sánchez",
+"last": "Sánchez",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Mark Takano",
+"last": "Takano",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "David J. Taylor",
+"last": "Taylor",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "David Taylor",
+"last": "Taylor",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mark Tedford",
+"last": "Tedford",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Claudia Tenney",
+"last": "Tenney",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Shri Thanedar",
+"last": "Thanedar",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Bennie G. Thompson",
+"last": "Thompson",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Bennie Thompson",
+"last": "Thompson",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Glenn Thompson",
+"last": "Thompson",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Mike Thompson",
+"last": "Thompson",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "John Thune",
+"last": "Thune",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Thomas P. Tiffany",
+"last": "Tiffany",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Thomas Tiffany",
+"last": "Tiffany",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Thom Tillis",
+"last": "Tillis",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "William R. Timmons IV",
+"last": "Timmons",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "William Timmons",
+"last": "Timmons",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Dina Titus",
+"last": "Titus",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Rashida Tlaib",
+"last": "Tlaib",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jill N. Tokuda",
+"last": "Tokuda",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Jill Tokuda",
+"last": "Tokuda",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Paul Tonko",
+"last": "Tonko",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Norma J. Torres",
+"last": "Torres",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Norma Torres",
+"last": "Torres",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ritchie Torres",
+"last": "Torres",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Lori Trahan",
+"last": "Trahan",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Derek Tran",
+"last": "Tran",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Donald Trump",
+"last": "Trump",
+"office": "prez",
+"party": "R"
+},
+{
+"name": "Tommy Tuberville",
+"last": "Tuberville",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Michael R. Turner",
+"last": "Turner",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Michael Turner",
+"last": "Turner",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Lauren Underwood",
+"last": "Underwood",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "David G. Valadao",
+"last": "Valadao",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "David Valadao",
+"last": "Valadao",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Jefferson Van Drew",
+"last": "Van Drew",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Beth Van Duyne",
+"last": "Van Duyne",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Matt Van Epps",
+"last": "Van Epps",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Chris Van Hollen",
+"last": "Van Hollen",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Derrick Van Orden",
+"last": "Van Orden",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "J. D. Vance",
+"last": "Vance",
+"office": "vp",
+"party": "R"
+},
+{
+"name": "JD Vance",
+"last": "Vance",
+"office": "vp",
+"party": "R"
+},
+{
+"name": "Juan Vargas",
+"last": "Vargas",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Gabe Vasquez",
+"last": "Vasquez",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Gabriel (Gabe) Vasquez",
+"last": "Vasquez",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Marc A. Veasey",
+"last": "Veasey",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Marc Veasey",
+"last": "Veasey",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Nydia M. Velázquez",
+"last": "Velázquez",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Nydia Velázquez",
+"last": "Velázquez",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Eugene Simon Vindman",
+"last": "Vindman",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Eugene Vindman",
+"last": "Vindman",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Ann Wagner",
+"last": "Wagner",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Aisha Wahab",
+"last": "Wahab",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Tim Walberg",
+"last": "Walberg",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "James R. Walkinshaw",
+"last": "Walkinshaw",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "James Walkinshaw",
+"last": "Walkinshaw",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Tim Walz",
+"last": "Walz",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Mark R. Warner",
+"last": "Warner",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Mark Warner",
+"last": "Warner",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Raphael G. Warnock",
+"last": "Warnock",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Raphael Warnock",
+"last": "Warnock",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Elizabeth Warren",
+"last": "Warren",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Debbie Wasserman Schultz",
+"last": "Wasserman Schultz",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Maxine Waters",
+"last": "Waters",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Bonnie Watson Coleman",
+"last": "Watson Coleman",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Randy K. Weber, Sr.",
+"last": "Weber",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Randy Weber",
+"last": "Weber",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Daniel Webster",
+"last": "Webster",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Peter Welch",
+"last": "Welch",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Bruce Westerman",
+"last": "Westerman",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Sheldon Whitehouse",
+"last": "Whitehouse",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "George Whitesides",
+"last": "Whitesides",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Gretchen Whitmer",
+"last": "Whitmer",
+"office": "gov",
+"party": "D"
+},
+{
+"name": "Roger F. Wicker",
+"last": "Wicker",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Roger Wicker",
+"last": "Wicker",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Tony Wied",
+"last": "Wied",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Nikema Williams",
+"last": "Williams",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Roger Williams",
+"last": "Williams",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Frederica S. Wilson",
+"last": "Wilson",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Frederica Wilson",
+"last": "Wilson",
+"office": "rep",
+"party": "D"
+},
+{
+"name": "Joe Wilson",
+"last": "Wilson",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Robert J. Wittman",
+"last": "Wittman",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Robert Wittman",
+"last": "Wittman",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Steve Womack",
+"last": "Womack",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Ron Wyden",
+"last": "Wyden",
+"office": "sen",
+"party": "D"
+},
+{
+"name": "Rudy Yakym",
+"last": "Yakym",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Rudy Yakym III",
+"last": "Yakym",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Todd Young",
+"last": "Young",
+"office": "sen",
+"party": "R"
+},
+{
+"name": "Ryan K. Zinke",
+"last": "Zinke",
+"office": "rep",
+"party": "R"
+},
+{
+"name": "Ryan Zinke",
+"last": "Zinke",
+"office": "rep",
+"party": "R"
+}
+]
