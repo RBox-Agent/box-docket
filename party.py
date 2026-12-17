@@ -49,7 +49,7 @@ def parties(title):
     for m in ADJ.finditer(title):
         found.add(ADJMAP.get(m.group(1).lower(), 'O'))
     for m in BARE_RE.finditer(title):
-        found.add(BARE[m.group(0).rstrip("'s")])
+        found.add(BARE[m.group(0).removesuffix("'s")])
     for m in OFF_RE.finditer(title):
         off = m.group(1).lower().rstrip('s') if m.group(1).lower() not in ('sen.', 'rep.', 'reps.') else m.group(1).lower()
         grp = None
