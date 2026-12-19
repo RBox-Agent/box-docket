@@ -29,6 +29,23 @@ jobs:
           git diff --cached --quiet || git commit -m "archive $(date -u +%F-%H%M)"
           git pull --rebase -q origin main
           git push
+      - name: Add cookie-free Cloudflare Web Analytics
+        run: |
+          python - <<'PYTHON'
+          from pathlib import Path
+          beacon = '<!-- Cloudflare Web Analytics --><script type=\'module\' src=\'https://static.cloudflareinsights.com/beacon.min.js\' data-cf-beacon=\'{"token": "5166abecdcf8435798f52039097433b2"}\'></script><!-- End Cloudflare Web Analytics -->'
+          paths = list(Path('site').rglob("*.html"))
+          assert paths, "No site pages were built"
+          count = 0
+          for path in paths:
+              page = path.read_text(encoding="utf-8")
+              if "data-cf-beacon=" in page or "</body>" not in page:
+                  continue
+              head, tail = page.rsplit("</body>", 1)
+              path.write_text(head + beacon + "\n</body>" + tail, encoding="utf-8")
+              count += 1
+          print(f"Added the analytics beacon to {count} of {len(paths)} pages")
+          PYTHON
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: site
