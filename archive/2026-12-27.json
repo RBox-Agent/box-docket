@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQODBvQk00Qk1QeTkzdDNqQVJGX1ctUW9xSHhHLXJqcUl3V1QzbU1FX1UtcjZCdTZMMFFIR3UzU0M3TXpQY2RnekhaYWNwVlJCQjRKNWpTLUk0c2hHaXNSVERwMk9QcGQ5bV9UcWR2cUgzSnpwcE9wd2l5SGNHQ19iVUtxMkRDVEhTUTkxQjJ0cF9PMjJEWU1UYmJNbGwyN29YeTVxOVNQWWk3UDZDbWdKR0ZLeDJoR1FITS1PMUJTTTYzV3FpbmtEZVB2b0k4TlJobnBVVlg2dw?oc=5",
+"title": "🚨 Pierce County sheriff reports recent felony arrests, tip lines",
+"desc": "",
+"src": "NewsBreak: Local News & Alerts",
+"lane": "local",
+"st": "charged",
+"qs": "WI",
+"pub": "2026-12-23T23:25:01+00:00",
+"seen": "2026-12-27T12:55:46.727355+00:00",
+"day": "2026-12-27"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPOWktVTZ0enVRajJrZGVVZE5FZmMtNFZUNTdZQllTc1NPVkM2LUxlUENxZ2JfZ0gzUW5XRTQ3TmhPUjRrM2F6QlFSYXNLTFFvUTN0Y0JkVHdYdEg1bzFsREI5NndCWHhTT0p6QTBJLTlIRFk5Y3V2VVAzLTFFVkw0NVZaZm5rNWppa3VwQ1YtLVBrRXVHQ0dnY2FSWDllcEFTZjNyQ2NyV2lMM0F2N2k0cG83SDJNdGUyOGhlbU9HMnVGdzk0S0t1b3BJcG5EUHc4cEFJRGd4SkxETjFENDZMQXpCOGMyX3V4QUhnWGlVNlBRb1hWcHhiTVdQeXhCNUNaOTgyZlVRSlU0djlTYXc5aURJZk03SUltX2VKVFZFeF9mZGpSVkV3SXp1NlRfRHlZOElqeGRJSnI5eXRHWHdxWjJGZmJWQ0Z4eWRPNzlHUWdvaGJQT1lQc0g2MA?oc=5",
 "title": "Shyne Pardoned By New York Governor Kathy Hochul 25 Years After Being Convicted In 1999 Nightclub Shooting: ‘I Am Extremely Grateful & Will Continue To Honor The Gov’s Decision’",
 "desc": "",
@@ -21,6 +33,17 @@
 "qs": "WA",
 "pub": "2026-12-25T18:24:04+00:00",
 "seen": "2026-12-27T08:49:57.899444+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaFkwZnhGLUJZeDAxVE0xV293UlROT2hFMkk4WGw4QWhxbzdPVm5nQXY0RWxqREVmS2x6a2FRSVZaR2I2aTN1b0MwV0dNN2k4SWN3d3A2WUFGakJXeGlnUVFxSkg4REJ1SWNFWTFldjFxY2J0WXhZb2xKeUxOWnM4QWtWUVpVdm02YzRtWXhicWJaMU15RVIzNlE5ckc2STZHV1NzeUtvVk1BbXlYVkVfTlpmbXQzYnpPTTdEOWswdzJ3RXZELVNBV0huNTR6bUc4azR5SGo5MEtXSjRWbzd2UllB?oc=5",
+"title": "No Charges After Attorney General James' Office of Special Investigation Releases Report on Prison Death of Jonathan Faison",
+"desc": "",
+"src": "Yonkers Times",
+"lane": "state",
+"st": "cleared",
+"pub": "2026-12-27T12:28:11+00:00",
+"seen": "2026-12-27T12:55:46.727355+00:00",
 "day": "2026-12-27"
 },
 {
@@ -59,6 +82,17 @@
 "day": "2026-12-27"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UVHB6a0Ezd2pZeWo2cndCU1hEX0FERWVkbTV4UDhQSkdRaW1nSjNPYm9EVFVNQWVDZGtVQXZpWFFsUmNFdnlNc2dQQnJ2V08xSmw5WUlzR2Q2Z3lSSTVON0thWE04bG1fR0hwd2dlMjhCaHREMHZpTWhOazk?oc=5",
+"title": "Federal Prosecutors Issue 80 Subpoenas in Ilhan Omar Probe",
+"desc": "",
+"src": "BeritaJejaring.co.id",
+"lane": "fed",
+"st": "investigated",
+"pub": "2026-12-27T11:58:50+00:00",
+"seen": "2026-12-27T12:55:46.727355+00:00",
+"day": "2026-12-27"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84Q2J1S210OXEtdVNPZDhKU1pHTjhWTkRYSVg0cVRpZXpNXzRid29KZ1d2VEVrVHdNR2szOXhXS0xmeFBmdDZLRVJBOEQxN1EyWnhfVkZJZGlXWm1QbzJvVHdWWTJ2N2pEek1ZOGd5TkhUa3kwUzJCZTl6SHrSAYIBQVVfeXFMTkp4NE11NWcySFQzMVpkcTRCdG9QcWpFdlp6RWJUNEQxQnkzZXZvbFd4WjdDWmpLeWR5MWVEdlQyUkJJQ1VGYnVjajB4WE5obmtrUXB5QU5XVGRDOGNGMXpPNEJJdzRURjJuX2tBUm55SHFka3Z1SUJnT1d2dXRyQ0UyZw?oc=5",
 "title": "Orange County Catholic priest arrested, accused of trying to meet minor for sex",
 "desc": "",
@@ -68,6 +102,29 @@
 "qs": "CA",
 "pub": "2026-12-27T04:57:24+00:00",
 "seen": "2026-12-27T08:49:57.899444+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc2ZrZ0RFRUx4RGtVWTk1eWxOVF9YQ2tkcTVQVHdNNkxUQUtKaXhna3BUQ1ZhYU1xbGtYYXBudUJxRTFXdVNUY0Nsbko1N1hiZXk5Um9rT3pXS2hidzl2OTZDM1A3X05UUlpCZGlidlNIcXdrZjRuTWlpRExmYTNWa3c0b1I?oc=5",
+"title": "Ex-Franklin County school employee pleads guilty to sex crimes",
+"desc": "",
+"src": "AOL.com",
+"lane": "local",
+"st": "convicted",
+"qs": "MO",
+"pub": "2026-12-24T14:31:26+00:00",
+"seen": "2026-12-27T12:55:46.727355+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaTVLeGlqcXk1ZDBDZFRkQzlrQWFVbUdrUWgxUVRSQzdCN1ZDdnM2WFRVZEhUR1lweERSbkRFa1VBdXBBQ1BZRU1VSy10YVlWUHhxc3pLaVZCSU13ZEJRa2JKYVhhZDg2c3lVTXV6blJHNHRfMzNXNFY3Q0Q4VXhMZDY2eENzYnlSOGtlYWNmd0JtX3RIZTg5NVA1eHFmc2NZeEpOZFcxWUp3emQ4c0NhQUExYzQ1c09makFtMTJ6SVpLMlkzM1NTOGlka1RmUTQtUGtLVDh5VUlXbjlQbTlXSkUzamxNalNVZTRJeXBYQk1ob0VmVkltdzBJZ2V6MTZ2TUJYQkxQZVo?oc=5",
+"title": "Former Prospect Park Councilman, Responsible For $900K Of Criminal Proceeds, Sentenced To 10 Years In Prison",
+"desc": "",
+"src": "TAPinto",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-12-21T02:49:13+00:00",
+"seen": "2026-12-27T12:55:46.727355+00:00",
 "day": "2026-12-27"
 },
 {
@@ -83,6 +140,17 @@
 "day": "2026-12-27"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGtVeGcwLTNyd2JKLThqOE13WDVZWGpOZ3huclN2V1g1Zi1yTmNiY2ZQZGtKUkpDUkcwWFpGQVdsZG1tTlNDZmIwVlNHS2NoemlYY0FvTXdyTzNzaHBkOGlzbnFpYWREUXhSQm1WWHREMkxKYkFfbVBQWGpWWk5QclVOOHN6OXFYeXR4MF9jQVFTa1k?oc=5",
+"title": "Former Geneva City Councilor pleads guilty to selling cocaine",
+"desc": "",
+"src": "WHEC.com",
+"lane": "local",
+"st": "convicted",
+"pub": "2026-12-24T21:41:34+00:00",
+"seen": "2026-12-27T12:55:46.727355+00:00",
+"day": "2026-12-27"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQlNfNVJEaUxDb2gwa0YzUVdBMkVNTWkyUTBEclBISkNOcUZDRnl4UEhYSmZ0S20xeFhQNlRFV1dUZ3FzOTRLUmoxQVotZjFUSUlwQW9GcmhWcWdJNVRWS1BZcmRGeEtzSFNjcHZYOE1HaFVxY2NsclROY0lGRms5SGpNVzJXTVFud0dOdGNEaHQ1WG44?oc=5",
 "title": "Man charged after bomb threat at Clermont County courthouse",
 "desc": "",
@@ -91,6 +159,30 @@
 "st": "charged",
 "pub": "2026-12-23T23:12:00+00:00",
 "seen": "2026-12-27T08:49:57.899444+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU2NjaHlQMFdyZmt1YzdTeW0yYjBCOXEyWmg4b3otTHZyeGxLdS16Q0JSTjl2YndadlVPODNodHBmcERrWXJlaFhUNEkwR09WSVZjSkt6T2NMZEktRmE5dmlNb2xvaTNBWHVIRFFhc1JxS1pBU0E1WFRaMVFQaGZuSUdEay11NTdBNHdDU0FwbEJhY1JBN2xlWNIBvgFBVV95cUxQSUNpSzBOelQ3OHM4NGUyQVdoVnc1WUVTMWNfU3phMGRTdWQxSHpNTHZ5VDZNMGJTeU9XUzBhQXd3T2VGZzhfWHIxMzljU3ZGMnljV3pmdFRLZEUtYzdmZzRETHpYd3lMZDhLelJsd2pDdS1tRGE3aTI2R2U1Vy1NcHNSNm5Lc0xRMjA0bWpFVDJMOEZaTDVNbTRoUXFpdGg3RGdOdmw4cU1NTEJRQlZ6aFZ4c3dTMW9EaDNPcFpB?oc=5",
+"title": "2 Murrieta Women Accused Of Stealing Mail In Temecula Arrested: Sheriff",
+"desc": "",
+"src": "Patch",
+"lane": "local",
+"st": "charged",
+"qs": "CA",
+"pub": "2026-12-24T18:38:32+00:00",
+"seen": "2026-12-27T12:55:46.727355+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzdzY2pTMEFlMnZXXzFaSE9JQzFNR3NETWVUWFdnRWkzNFdJMTlfUmpBSHozUzJxbDk5R2tXbTlVOGpscjk1SXp4ejJPYlVXLWxGZXU3ZzM2VHpPc0NtcDdGV1F3RnBvdGVYanFBVHBEM3BZRXo3ZElqQkZOcnVFU1F2RHpnWFhVd0RYeF9XalNFUEpBRFpJdWFFNmxsX1HSAaQBQVVfeXFMTW15WWpPRDJvelMwd0NjRUp6UENSVjFCSkF5S2lpQlUtaXltUFZhNE1LemVUSk1TVHdrdU4xQ0I0Vk5SYmhhOV9CTUd6d2dhR096VWdzamxDZGFzb3ctVjBBZkVuYzN3cHg4Y1ZzWkZDem51X1RTb1oxTUVoRUtwcWlraVpiZW9FV1Bodm5BQVN0eDNJU3oyQzRodEhWVm93b2dvM24?oc=5",
+"title": "8 arrested in Shelby County child sex trafficking operation",
+"desc": "",
+"src": "Alabama's 42",
+"lane": "local",
+"st": "charged",
+"qs": "AL",
+"pub": "2026-12-21T21:15:07+00:00",
+"seen": "2026-12-27T12:55:46.727355+00:00",
 "day": "2026-12-27"
 },
 {
@@ -186,6 +278,17 @@
 "day": "2026-12-27"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3JraFQzZHJaS09Yc2NLOERGd2UtVkxDQTI2ZW9hM0ZiaERaeEVBTkxZNGdFX2hvMmxSUEhWdzQybE9lQzlMSlItdFMyM1RJMFJCV2hiWFd6NzhYb19RT2d5R3lzMVYwSHZMeUtZQm9wUmJkNGE3bEZaWEE2bWR4a2pmdzVNbm8zM29idm5pS0lBUklnQk0tdWhsN2M0RWVBN3NGR29BLUJMS2U2UXRETA?oc=5",
+"title": "US Prosecutors Issue 80 Subpoenas In Investigation Into Ilhan Omar's Immigration History -",
+"desc": "",
+"src": "TVC News",
+"lane": "fed",
+"st": "investigated",
+"pub": "2026-12-27T09:32:00+00:00",
+"seen": "2026-12-27T12:55:46.727355+00:00",
+"day": "2026-12-27"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzJOS3dkRjRRRlAzY2M5OTJKSDNlVlltZXY1YThETlhEZHJNY2xfTW5hMFlOM2RwczlmMkdES0FKTDhxOGVYRDFKbzVuYkhBMHAxUk4xSnc5WGNiZVkwd0VWTTB3aV81Q2pUVnNyVkQtdVhIcjFYQmRYQzlKWFhydWFIUDMxMFN1WjU4b0xkc24wUnFVXzlmTUFTQ0FTbm9qZFZSRExFVXNuX1ZXZVZRddIBtgFBVV95cUxNRWZycF9SWmZFT2cwOHh5VFJOa29FTmFVcW1tR25nUXFnVXNISXBDOW5fWnJqSDNjQUtndUtMR2hBQ05FOVl2SjNrLXNvVlFOQ25qYlEwWFNyME1lalhfeVRCc0czbDV3b3J0TlJrOTBrYUV2ck1ldjRWdFc2ZldGZjRENFR1TlFXYnZqcEZQbnVVMHVhZDNQVDFEYTBOREdpZHRZNVBpbF8xWlVOc3VZSXRaWnkwZw?oc=5",
 "title": "Former Bartow police chief sexually harassed subordinate, investigation finds",
 "desc": "",
@@ -197,6 +300,39 @@
 "day": "2026-12-27"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlNDTXdrX3ZRMDFubVdmMFdQV3VHT0NycW9BMjNrcF9ZOFFZYlFGOUJqd29DVGpCc1Q2b3JNQWlqcUJzeGpoTVZYN05ROE5hOVQzTG1HeDhhemNjMHdxeHlRQUV1Mm9RSDVVU25MdlRLQjNEeWlmeFdNM1dyMWc2eTZ6aVBWUG1ESXB2ekRmckZ4aDh6dzBxRHZPRjB5dUQyS2ZwU1RMMEwyRENDU2xwckV3?oc=5",
+"title": "Federal judge dismisses Inama lawsuit over posters in the classroom",
+"desc": "",
+"src": "The Lewiston Tribune",
+"lane": "board",
+"st": "alleged",
+"pub": "2026-12-24T08:00:00+00:00",
+"seen": "2026-12-27T12:55:46.727355+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxONVpmMDBkVVdkNHRLUVdsLTV2V2w4LUZTRlJmMnlqOVJpVng5dTBmdFYzX3VQNEJJOWtwenZEQlpmbG1nVk5ZS2pCUWRxT3ZSQWJ4eDlodF8tQ1FKeUNPNnk2ZWtKQUNEN05FWlNxSURZWVhIVjRaamd2ZnE5enhHZy0wWThRcDNNTm0weE1IalZkNnQ5LUNNR2tBd21kOFN3OGtKWUNySjlxZGZCbGc4WTYtTjcwS0JxZEQ0LXd0Y0w3YndPM0hhWHVsVVZuUzJJZFZLWDF6c0FBTTQ2eUhFMDdhby1wbFRqLUNOM25jTGhQMG9ocG5YSTl5cFhZVWFlanVOb1pWTHRxb2libGdBdDlOdjFFUUZ0dkpONFFkZlRYMDlFaGdZYUhSTDczSUZzUXc?oc=5",
+"title": "WATCH: Jaipur Shocker! American Couple Arrested For Allegedly Making Obscene Videos Of Children Under NGO Cover – What Did Police Discover Inside Their Rented House?",
+"desc": "",
+"src": "The Sunday Guardian",
+"lane": "org",
+"st": "charged",
+"pub": "2026-12-27T10:03:45+00:00",
+"seen": "2026-12-27T12:55:46.727355+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYjhwTWxTRW5lYWFTWnY5dGJya1RPQW1Ra08xZ1ZNRmUxMzlfaWpHQ1g2eGgyVWxYUEJkNEpUQXZsWlY2ZjEycmw5SllyY1N3WExqcVNmZ1k2ZEhkRnh5MklfcS1kNnlMelhxU2pFcV9zS1lZZ0IzejMxazdzcmhKUFFyRk9zd1JmWDJQb1lJcDFBcWFNX3dUM3lqUG1BQmRLcERvYjh5NjdxODlld0R2c1dGUjVxZ9IBuwFBVV95cUxOc01OeTM2bk9VTndmekhZcnZhZHpIVDJaXzJOZWp2S1h0Mk1oLVBrVGh2QXpOSU1LeDF4akZzTjItQlhjUUdUczh3R1NSN3AyNjZ5R2M2OWM2S2IzODlJenQxeHF6QlZJZGJ1ZHBhaHQzV1RyUmpUZGlsWlNVc0hIdmgzWFg4cnFFYnpnVFhBQ3ZFU3ZZZ01DbkRfSWxENWlxcmdXYV9wSFYtU21tMEp4c1FSQVFSbV9TcV9z?oc=5",
+"title": "Kentucky’s first-ever contractor fraud prosecutor appointed by attorney general",
+"desc": "",
+"src": "FOX 56 News",
+"lane": "org",
+"st": "alleged",
+"pub": "2026-12-22T17:58:27+00:00",
+"seen": "2026-12-27T12:55:46.727355+00:00",
+"day": "2026-12-27"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMXFfZFZCX3ZEZnZQNVBGd2pGcWhlc1BRbDJhZDN5UXREUE54ZHZUYXpCR3Qta2p2dHp6NEpWRlhmWWlDWFBPSVJQd2R4UUZIbXV0eVIwMUFBalM2RVNCcjBJdjBCWDBKX3g3aFl6anNSZGtpWF9WWTZGMjhSWFFoX0U5Z2V0d2lMMFFaQW93enhRSXRDYjFuU3I5N01zSWMwR0lfekFrQ3JHdjNoX0E0SVgzNGtzcFHSAbwBQVVfeXFMUHo0YnAweFh3WGpVd280UkVwbVh4SHNTdFVCRjVZNGtZSHBTQk53dWdNVjZxWDdYMTZvSmRvZnRGWGhqdXpzcTlpVzVnSDQ2cWoxbFZZdnZ6RjVFck9VXzhCUlFYOTVMODBFalNhYnRhUXh5TVlQcG5DakZ5bmphUjk1cHh3YkZieVF4dzJja2oxdTRtRzVOZFBGM0w3NU1QcUNSaVg2eGlCZzBzWF9lTWkyQkQ5RFNkY1FKUzk?oc=5",
 "title": "Sheng Thao: Community reacts to guilty verdict in corruption trial of former Oakland mayor",
 "desc": "",
@@ -205,6 +341,28 @@
 "st": "alleged",
 "pub": "2026-12-24T05:01:38+00:00",
 "seen": "2026-12-27T08:49:57.899444+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWmctT2p2OWkzU1dWUXF3aXFyYlpnZEFDR05taWtDQnp2Y2tPYU5Bc1p3Z0NXZkgwTGxrcnl3SUJqUzZ4OUZJckZWcHBEeVJUekd0WW5oQ3MtUXJ3Q21RN0ZJMFNzQlFBbk9KS0pWRUpPTVI2MU0zdDBDa2JURVJTUWZWVTRDSFZteXhhMkJHUjhpUy1NTUM0RUxDR2lPUWF2R053aWJBeTVrOFZZUEItOUlVMWpGaDNPNlQ4TWVrekZMQQ?oc=5",
+"title": "Bauchi PRP Governorship Candidate Calls for Investigation into Government House Stampede",
+"desc": "",
+"src": "Real Broadcasting Network",
+"lane": "state",
+"st": "investigated",
+"pub": "2026-12-27T12:16:41+00:00",
+"seen": "2026-12-27T12:55:46.727355+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV04tcm1vTVhtQ3Z0c2VReHZjWDVBMXJmS3dBc3hwUkptTmZWYWxISmdNU2dMaFhKNGhvZmQwMlAxLUJmTkc4SDhiRWhaU2R1LUpHTGZldF9Sem4wc190WUxBUHNQUUtUVGtPX0Rwa1hKWG1sTzIwUV8wZER5aW9TYnRnLXdwSW5YRVdGTXo1YUY1T0NkZmlLUjVTWFZkVW1CTlFHQUdVVm0yN3l2TTFVUHRqUWdxTUJrdHVfY0p4SmNVYms?oc=5",
+"title": "Ren Zhufeng under investigation just over a month after resigning as Jiangxi vice-governor",
+"desc": "",
+"src": "联合早报",
+"lane": "state",
+"st": "investigated",
+"pub": "2026-12-27T12:19:52+00:00",
+"seen": "2026-12-27T12:55:46.727355+00:00",
 "day": "2026-12-27"
 },
 {
