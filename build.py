@@ -136,6 +136,15 @@ def chips():
 warn = f'<p class="small">Feeds with no results on this run: {E(", ".join(failed))}</p>' if failed else ''
 boot = (f'> opening docket... {len(FEEDS)} sources wired\\n> {len(recent)} open files on the desk\\n> charged: {counts["charged"]}  investigated: {counts["investigated"]}  convicted: {counts["convicted"]}  cleared: {counts["cleared"]}\\n> reminder: an allegation is not a verdict\\n> ')
 DATA = json.dumps([dict(t=i['title'], l=i['link'], s=i['src'], k=i['st'], a=i['lane'], e=int(eff(i).timestamp()), c=i['sc'], n=i['n'], r=1 if i['rep'] else 0, g=i.get('stt') or '', p=i.get('place') or '', v=1 if COVID.search(i['title'] + ' ' + (i.get('desc') or '')) else 0, y=i['pty']) for i in recent], ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+def split_recent(js):
+    """Inline only what the first screen shows; older records keep just the fields used for counts and filters."""
+    items = json.loads(js)
+    shown = sorted([x for x in items if x.get('r')], key=lambda x: -x['e'])[:80]
+    top = sorted([x for x in items if x.get('r') and not x.get('h')], key=lambda x: -x['c'])[:30]
+    keep = {id(x) for x in shown + top}
+    STUB = ('e', 'c', 'r', 'h', 'y', 'g', 'p', 'a', 'v', 'x', 'k')
+    light = [x if id(x) in keep else dict({k: x[k] for k in STUB if k in x}, z=1) for x in items]
+    return json.dumps(light, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 STJ = json.dumps(geo.STATES, separators=(',', ':'))
 APP = r"""<script>(function(){
 var D=__DATA__,S=__STATES__,LN={fed:"Federal",state:"State",local:"Local",board:"Boards",org:"Orgs"},KN={charged:"CHARGED",convicted:"CONVICTED",investigated:"INVESTIGATED",cleared:"CLEARED",alleged:"ALLEGED",reported:"REPORTED"},PN={R:"REPUBLICAN",D:"DEMOCRAT",I:"INDEPENDENT",O:"OTHER"};
@@ -146,6 +155,9 @@ function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null
 function base(){return D.filter(function(i){return (!st||i.g===st)&&(!pl||i.p===pl)&&(!ln||i.a===ln)&&(!cv||i.v)&&(!pt||(i.y&&i.y.indexOf(pt)>-1))&&(!q||(i.t+" "+i.s+" "+i.p+" "+(S[i.g]||"")).toLowerCase().indexOf(q)>-1)})}
 function fillStates(){var c={};D.forEach(function(i){if(i.g)c[i.g]=(c[i.g]||0)+1});var s=$("st");var keep=st;s.innerHTML="";var o=el("option","","All states ("+D.length+" files)");o.value="";s.appendChild(o);Object.keys(S).sort(function(a,b){return S[a]<S[b]?-1:1}).forEach(function(a){if(!c[a])return;var x=el("option","",S[a]+" ("+c[a]+")");x.value=a;s.appendChild(x)});s.value=keep}
 function fillPlaces(){var s=$("pl"),c={},mx={};D.forEach(function(i){if(i.g===st&&i.p){c[i.p]=(c[i.p]||0)+1;mx[i.p]=Math.max(mx[i.p]||0,i.c)}});s.innerHTML="";var o=el("option","",st?"Whole state / any city":"Pick a state first");o.value="";s.appendChild(o);s.disabled=!st;Object.keys(c).sort(function(a,b){return mx[b]-mx[a]}).forEach(function(p){var x=el("option","",p+" ("+c[p]+")");x.value=p;s.appendChild(x)});s.value=pl}
+var LD=0;
+function full(){if(LD)return;LD=1;fetch("recent.json?v=__VER__").then(function(x){if(!x.ok)throw 0;return x.json()}).then(function(j){D=j;render();fillPlaces()}).catch(function(){LD=0;$("where").textContent="Could not load the older files. Check your connection and try again."})}
+$("q").addEventListener("focus",full);
 function render(){
  var all=base(),cnt={charged:0,convicted:0,investigated:0,cleared:0,alleged:0,reported:0};all.forEach(function(i){cnt[i.k]++});
  ["investigated","charged","convicted","cleared"].forEach(function(k){$("n-"+k).textContent=cnt[k]});
@@ -157,6 +169,7 @@ function render(){
  var maj=f.slice().sort(function(a,b){return b.c-a.c}).slice(0,st||pl?6:8);
  var ids={};maj.forEach(function(i){ids[i.l]=1});
  var rest=f.filter(function(i){return !ids[i.l]}).sort(function(a,b){return b.e-a.e});
+ if(maj.concat(rest.slice(0,lim)).some(function(i){return i.z})){full();return}
  var where=pl?pl+", "+S[st]:st?S[st]:"the whole country";
  $("where").textContent="Showing "+f.length+" files for "+where+(kd?" ("+KN[kd].toLowerCase()+" only)":"");
  var m=$("major"),r=$("rest");m.innerHTML="";r.innerHTML="";
@@ -189,7 +202,7 @@ document.querySelectorAll(".pc").forEach(function(b){b.addEventListener("click",
 fillStates();fillPlaces();render();
 var hm=location.hash.match(/^#q=(.+)$/);if(hm){var v=decodeURIComponent(hm[1]);$("q").value=v;q=v.toLowerCase().trim();if(q.length>=2)runSearch()}
 })();</script>"""
-APP = APP.replace('__DATA__', DATA).replace('__STATES__', STJ)
+APP = APP.replace('__VER__', str(int(now.timestamp()))).replace('__DATA__', split_recent(DATA)).replace('__STATES__', STJ)
 hasgeo = sum(1 for i in recent if i.get('stt'))
 main = (head('The Box Docket // Accountability news', '') +
  f'<div class="tape"></div><header class="panel hero"><div><p class="eyebrow">CASE FILE // auto-refreshing</p><h1>THE BOX DOCKET</h1><p class="tagline">Accountability news. Arrests, investigations and the people and offices behind them. Follow the file.</p></div>'
@@ -208,7 +221,7 @@ main = (head('The Box Docket // Accountability news', '') +
  f'<section class="panel" id="latp"><h2>Latest filings</h2><div class="cols" id="rest"></div><p><button id="more" class="button-link">Show more</button></p><noscript><p class="small">This page needs JavaScript to list files. The History page works without it.</p></noscript></section>'
  f'<section class="panel"><p class="small"><a href="sources.html">Where the files come from</a></p></section>' + FOOT +
  f'<script>(function(){{var s="{boot}";var el=document.getElementById("t"),i=0;(function n(){{el.textContent=s.slice(0,i)+(i%2?"_":"");if(i<s.length){{i++;setTimeout(n,16)}}else el.innerHTML=el.textContent.replace(/_$/,"")+\'<span class="cursor">_</span>\'}})()}})();</script>' + APP + '</body></html>')
-files = {'index.html': main}
+files = {'index.html': main, 'recent.json': DATA}
 days = sorted(byday, reverse=True)
 for day in days:
     its = sorted(byday[day], key=eff, reverse=True); idx = days.index(day)
